@@ -12,7 +12,8 @@ classes fitting the category, the nearest. Aliases "@manual" keep the given
 position (open areas without a point, e.g. Tempelhofer Feld, or fountains the
 tiles lack; positions from Wikidata). Sights without a match are left out and
 reported. Tiles are cached in --cache. With --districts (a GeoJSON of named
-polygons), every sight gets the district it lies in.
+polygons), every sight gets the district it lies in; without one, an optional
+column "district" names it (towns without district outlines, e.g. Peine's villages).
 
 Usage: pip install mapbox-vector-tile
        python3 Tools/capture/locate_sights.py Tools/capture/berlin_sights.csv \
@@ -231,15 +232,19 @@ def main():
             "id": row["id"], "name": row["name"], **english(row), "category": row["category"],
             "latitude": round(lat, 6), "longitude": round(lon, 6), "radius": int(row["radius"]),
         })
+    given = {row["id"]: (row.get("district") or "").strip() for row in rows}
     for sight in found:
         if districts:
             sight["district"] = district_of(districts, sight["latitude"], sight["longitude"])
             if not sight["district"]:
                 print(f"OUTSIDE the districts: {sight['id']}", file=sys.stderr)
+        elif given.get(sight["id"]):
+            sight["district"] = given[sight["id"]]
     document = {
-        "source": "Curated list (Tools/capture/berlin_sights.csv), positions from OpenStreetMap "
+        "source": f"Curated list (Tools/capture/{args.sights.name}), positions from OpenStreetMap "
                   "points of interest via OpenFreeMap vector tiles (© OpenStreetMap contributors, ODbL); "
-                  "positions marked @manual from Wikidata (CC0)",
+                  "positions marked @manual from Wikidata (CC0) or the Wikipedia lists of listed monuments "
+                  "(Niedersächsischer Denkmalatlas)",
         "sights": found,
     }
     args.output.write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

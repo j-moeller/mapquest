@@ -329,6 +329,11 @@ achievements and remembrance texts by hand):
 python3 Tools/packages/build_packages.py            # version: today's date
 ```
 
+Per city it can also take several chronicles, choose one per district
+(`chronicle_by_district`: Duttenstedt and Essinghausen were Brunswick
+villages), make a part of a district (`districts`), and lay hand-written texts
+over the fetched ones (`<city>-manual.json`: Peine's English texts).
+
 It writes `Packages/<city>.sights.json` (a bundle of the city's packages),
 `Packages/parts/<id>.sights.json` (each on its own, to publish separately) and
 copies the bundles into the app (`App/MapQuest/Resources/Packages`, unless
@@ -343,9 +348,14 @@ copies the bundles into the app (`App/MapQuest/Resources/Packages`, unless
 | `mapquest.braunschweig` – Braunschweig | the two below | 40 | 32 | Braunschweig's chronicle |
 | `mapquest.braunschweig.churches` – Braunschweig churches | | 11 | 1 | chronicle |
 | `mapquest.braunschweig.remembrance` – Braunschweig remembers | | 4 places of remembrance | | 4 chapters, a walk |
+| `mapquest.peine` – Peine | the three below | 19 | 23 | two chronicles: Peine's, and the Brunswick villages' |
+| `mapquest.peine.duttenstedt` – Duttenstedt | | 4 (1 place of remembrance) | 1 | both chronicles |
+| `mapquest.peine.churches` – Peine churches | | 17 | 1 | both chronicles |
+| `mapquest.peine.remembrance` – Peine remembers | | 8 places of remembrance | | 2 chapters, a walk |
 
 Together: Berlin 184 sights and 102 achievements, Braunschweig 55 and 33 – as
-before packages. Licences: texts Wikipedia (CC BY-SA 4.0), photos Wikimedia
+before packages – and Peine 46 and 25 ([docs/07](07-peine-data.md)). Duttenstedt's
+church is in two parts (Duttenstedt, churches): the same ID, one sight. Licences: texts Wikipedia (CC BY-SA 4.0), photos Wikimedia
 Commons (per photo), facts Wikidata (CC0, hand-checked), positions
 OpenStreetMap (ODbL 1.0); achievements, chronicles and remembrance texts
 MapQuest. Tests (`SightPackageTests`, and the data tests reading the packages)

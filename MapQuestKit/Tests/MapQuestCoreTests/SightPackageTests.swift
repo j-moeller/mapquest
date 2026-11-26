@@ -240,16 +240,18 @@ final class SightPackageTests: XCTestCase {
     // MARK: MapQuest's packages
 
     func testMapQuestPackagesResolveWithoutIssues() throws {
-        let library = try TestPackages.library("berlin", "braunschweig")
+        let library = try TestPackages.library("berlin", "braunschweig", "peine")
         XCTAssertEqual(library.issues, [], "\(library.issues)")
         XCTAssertEqual(library.packages.map(\.id).sorted(), [
             "mapquest.berlin", "mapquest.berlin.churches", "mapquest.berlin.remembrance", "mapquest.berlin.transit",
             "mapquest.braunschweig", "mapquest.braunschweig.churches", "mapquest.braunschweig.remembrance",
+            "mapquest.peine", "mapquest.peine.churches", "mapquest.peine.duttenstedt", "mapquest.peine.remembrance",
         ])
-        XCTAssertEqual(library.catalog.count, 184 + 55)
-        XCTAssertEqual(library.regions.map(\.id), ["berlin", "braunschweig"])
+        XCTAssertEqual(library.catalog.count, 184 + 55 + 46)
+        XCTAssertEqual(library.regions.map(\.id), ["berlin", "braunschweig", "peine"])
         XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "braunschweig" }.count, 55)
-        XCTAssertEqual(library.achievements.entries.count, 102 + 33)
+        XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "peine" }.count, 46)
+        XCTAssertEqual(library.achievements.entries.count, 102 + 33 + 25)
         XCTAssertEqual(library.achievements.skipped, [])
         for package in library.packages {
             XCTAssertFalse(package.title(.de).isEmpty, package.id)

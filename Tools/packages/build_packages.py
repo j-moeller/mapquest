@@ -5,14 +5,18 @@ tools' source files in Packages/sources/<city>/:
   <city>-sights.json           Tools/capture/locate_sights.py
   <city>-sight-info[-de].json  Tools/capture/fetch_sight_info.py
   <city>-sight-history[-de].json  Tools/capture/fetch_sight_history.py
-  <city>-chronicle.json        eras and rulers (edited by hand)
+  <city>-chronicle.json        eras and rulers (edited by hand; one chronicle, or {"chronicles": […]})
+  <city>-manual.json           hand-written entries and facts laid over the fetched ones, field by field
+                               ({"entries": {id: {lang: {…}}}, "facts": {id: {year, sector, localized}}})
   <city>-achievements.json     achievements (edited by hand; title/description, de)
   <city>-remembrance[-de].json places of remembrance (edited by hand)
   <city>-stations.json         Tools/transit/build_stations.py (Berlin)
 
 Each city becomes several packages that compose: standalone parts (its churches,
-its places of remembrance with their walks, its transit) and the city package,
-which includes them and adds everything else. Written:
+its places of remembrance with their walks, its transit, a village) and the city
+package, which includes them and adds everything else. A sight may be in two
+parts (Duttenstedt's church is in Peine's churches and in Duttenstedt): the same
+ID is the same place. Written:
 
   Packages/<city>.sights.json         the city: a bundle of all its packages
   Packages/parts/<id>.sights.json     each package on its own
@@ -21,9 +25,12 @@ which includes them and adds everything else. Written:
 and checks them against Packages/schema/mapquest-sights-1.schema.json.
 
 Usage: python3 Tools/packages/build_packages.py [--version 2026.11.18] [--no-app]
+
+A package whose content is unchanged keeps the version it has in Packages/parts.
 """
 import argparse
 import datetime
+from collections import Counter
 import json
 import pathlib
 import shutil
@@ -68,6 +75,35 @@ CITIES = {
         "title": {"en": "Braunschweig", "de": "Braunschweig"},
         "summary": {"en": "Braunschweig's sights with their entries and history – from the Brunonen and Henry the Lion to Lower Saxony – achievements and places of remembrance.",
                     "de": "Braunschweigs Sehenswürdigkeiten mit Einträgen und Geschichte – von den Brunonen und Heinrich dem Löwen bis Niedersachsen –, Erfolgen und Gedenkorten."},
+    },
+    "peine": {
+        "name": {"en": "Peine"},
+        # Essinghausen and Duttenstedt were Brunswick villages until 1974: their own rulers.
+        "chronicle_by_district": {"Duttenstedt": "braunschweiger-land", "Essinghausen": "braunschweiger-land"},
+        # No English articles: the English texts are written by hand (peine-manual.json).
+        "english_history_only_from_english": True,
+        "parts": [
+            {"suffix": "duttenstedt", "title": {"en": "Duttenstedt", "de": "Duttenstedt"},
+             "summary": {"en": "A thousand years of Duttenstedt: its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg and the war memorial – a Brunswick village until 1974, with its own rulers.",
+                         "de": "Tausend Jahre Duttenstedt: die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg und das Kriegerdenkmal – bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."},
+             "districts": {"Duttenstedt"}, "achievements": {"pe-district-duttenstedt"}},
+            {"suffix": "churches", "title": {"en": "Peine churches", "de": "Peiner Kirchen"},
+             "summary": {"en": "St. James's in the town and the churches and chapels of Peine's villages, from Schwicheldt's tower of 1185 to the chapel of Röhrse.",
+                         "de": "St. Jakobi in der Stadt und die Kirchen und Kapellen der Peiner Dörfer, vom Schwicheldter Turm von 1185 bis zur Kapelle in Röhrse."},
+             "categories": {"church"}, "achievements": {"pe-churches"}},
+            {"suffix": "remembrance", "title": {"en": "Peine remembers", "de": "Peine erinnert"},
+             "summary": {"en": "Peine's places of remembrance – the synagogue's site, the Jewish cemetery and the war memorials of the town and its villages – as a short history, with a walk. Outside the game.",
+                         "de": "Peines Gedenkorte – die Stelle der Synagoge, der jüdische Friedhof und die Kriegerdenkmäler der Stadt und ihrer Dörfer – als kurze Geschichte, mit einem Spaziergang. Außerhalb des Spiels."},
+             "remembrance": True},
+        ],
+        "license": ("Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of "
+                    "places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); "
+                    "photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the "
+                    "Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; "
+                    "achievements, chronicles and remembrance texts: MapQuest"),
+        "title": {"en": "Peine", "de": "Peine"},
+        "summary": {"en": "Peine and its villages: the castle hill and the old town, St. James's and the village churches, manors, old borders and the steel of the \"Peiner Träger\" – with history from Peine's castle lords and the bishops of Hildesheim to Lower Saxony, achievements and places of remembrance.",
+                    "de": "Peine und seine Dörfer: Burgberg und Altstadt, St. Jakobi und die Dorfkirchen, Güter, alte Grenzen und der Stahl der „Peiner Träger“ – mit Geschichte von den Burgherren und den Hildesheimer Bischöfen bis Niedersachsen, Erfolgen und Gedenkorten."},
     },
 }
 REMEMBRANCE = {"memorial", "cemetery"}
@@ -137,15 +173,26 @@ def city_content(city):
             for lang, suffix in (("en", ""), ("de", "-de"))}
     history = {lang: (load(src / f"{city}-sight-history{suffix}.json") or {"entries": {}})["entries"]
                for lang, suffix in (("en", ""), ("de", "-de"))}
-    chronicle = load(src / f"{city}-chronicle.json")
+    chronicle_file = load(src / f"{city}-chronicle.json")
+    chronicles = (chronicle_file.get("chronicles") if chronicle_file and "chronicles" in chronicle_file
+                  else [chronicle_file] if chronicle_file else [])
+    manual = load(src / f"{city}-manual.json") or {}
+    by_district = CITIES[city].get("chronicle_by_district", {})
     achievements = (load(src / f"{city}-achievements.json") or {"achievements": []})["achievements"]
     remembrance = {lang: load(src / f"{city}-remembrance{suffix}.json") for lang, suffix in (("en", ""), ("de", "-de"))}
     stations = load(src / f"{city}-stations.json")
 
+    # Entries credited to the same article (a list of monuments, a village's article) are not
+    # about it: the article's Wikidata item is not the place's (else they would all be merged).
+    shared = {title for title, n in Counter(e["title"] for e in info["en"].values()).items() if n > 1}
+    english_history_only = CITIES[city].get("english_history_only_from_english", False)
     items = {}
     for s in sights:
         en = history["en"].get(s["id"])
         de = history["de"].get(s["id"])
+        own_article = info["en"].get(s["id"], {}).get("title") not in shared
+        if en and not own_article:
+            en = {**en, "wikidata": None}
         sight = {
             "id": s["id"], "name": s["name"], "names": {"en": s["nameEn"]} if s.get("nameEn") else None,
             "category": s["category"], "latitude": s["latitude"], "longitude": s["longitude"],
@@ -153,16 +200,44 @@ def city_content(city):
         }
         if en and en.get("wikidata"):
             sight["wikidata"] = en["wikidata"].rsplit("/", 1)[-1]
+        if s.get("district") in by_district:
+            sight["chronicle"] = by_district[s["district"]]
         entry = {lang: prune(info[lang][s["id"]]) for lang in ("en", "de") if s["id"] in info[lang]}
+        # The English facts' history is from the article of the English entry: German where there is no
+        # English article. Cities that write their English by hand leave it out unless written.
+        german_in_english = entry.get("en", {}).get("language") == "de"
+        # Hand-written entries, field by field over the fetched ones (text, title, …).
+        for lang, fields in manual.get("entries", {}).get(s["id"], {}).items():
+            entry[lang] = {**entry.get(lang, {}), **fields}
+        for lang, fields in entry.items():
+            if not fields.get("text"):
+                raise SystemExit(f"{city}: {s['id']} has no {lang} text (write it in {city}-manual.json)")
         if entry:
             sight["entry"] = entry
+        facts = None
         if en:
             localized_facts = {"en": facts_texts(en)}
+            if english_history_only and german_in_english:
+                localized_facts["en"].pop("history", None)
             if de:
                 localized_facts["de"] = facts_texts(de)
-            sight["facts"] = clean({"year": en.get("year"), "sector": en.get("sector"), "wikidata": en.get("wikidata"),
-                                    "localized": {k: v for k, v in localized_facts.items() if v}})
+            facts = {"year": en.get("year"), "sector": en.get("sector"), "wikidata": en.get("wikidata"),
+                     "localized": localized_facts}
+        extra = manual.get("facts", {}).get(s["id"])
+        if extra:
+            facts = facts or {"localized": {}}
+            facts.update({k: v for k, v in extra.items() if k != "localized"})
+            for lang, fields in extra.get("localized", {}).items():
+                facts["localized"][lang] = {**facts["localized"].get(lang, {}), **fields}
+        if facts:
+            facts["localized"] = {k: clean(prune(v)) for k, v in facts["localized"].items() if v}
+            facts["localized"] = {k: v for k, v in facts["localized"].items() if v}
+            sight["facts"] = clean(facts)
         items[s["id"]] = clean(sight)
+    unknown = set(manual.get("entries", {})) | set(manual.get("facts", {}))
+    unknown -= set(items)
+    if unknown:
+        raise SystemExit(f"{city}-manual.json names sights that are not in the list: {', '.join(sorted(unknown))}")
 
     def achievement(a):
         de = a.get("de") or {}
@@ -200,15 +275,15 @@ def city_content(city):
                                 "longitude": s["longitude"], "radius": s.get("radius"), "district": s.get("district")})
                          for s in stations["stations"]],
         }
-    return items, [achievement(a) for a in achievements], chronicle, guide, transit
+    return items, [achievement(a) for a in achievements], chronicles, guide, transit
 
 
-def package(pid, version, title, summary, region, chronicle, sights=None, achievements=None, includes=None,
-            remembrance=None, transit=None):
+def package(pid, version, title, summary, region, chronicles, sights=None, achievements=None, includes=None,
+            remembrance=None, transit=None, license=LICENSE):
     return clean({
         "id": pid, "version": version, "title": title, "summary": summary, "publisher": PUBLISHER,
-        "license": LICENSE, "language": "de", "region": region, "includes": includes,
-        "chronicles": [chronicle] if chronicle and sights else None,
+        "license": license, "language": "de", "region": region, "includes": includes,
+        "chronicles": chronicles if chronicles and sights else None,
         "sights": sights, "achievements": achievements, "remembrance": remembrance, "transit": transit,
     })
 
@@ -249,13 +324,15 @@ def main():
     args = parser.parse_args()
     app = ROOT / "App" / "MapQuest" / "Resources" / "Packages"
     for city, config in CITIES.items():
-        sights, achievements, chronicle, guide, transit = city_content(city)
+        sights, achievements, chronicles, guide, transit = city_content(city)
         region = clean({"id": city, "name": config["name"], "bounds": bounds(city)})
         taken_sights, taken_achievements, packages = set(), set(), []
         for part in config["parts"]:
             pid = f"mapquest.{city}.{part['suffix']}"
             if part.get("remembrance"):
                 members = [s for s in sights.values() if s["category"] in REMEMBRANCE]
+            elif part.get("districts"):
+                members = [s for s in sights.values() if s.get("district") in part["districts"]]
             else:
                 members = [s for s in sights.values() if s["category"] in part.get("categories", set())]
             if part.get("transit"):
@@ -265,17 +342,24 @@ def main():
                 own = [a for a in achievements if a["id"] in part.get("achievements", set())]
             taken_sights |= {s["id"] for s in members}
             taken_achievements |= {a["id"] for a in own}
-            packages.append(package(pid, args.version, part["title"], part["summary"], region, chronicle,
+            packages.append(package(pid, args.version, part["title"], part["summary"], region, chronicles,
                                     sights=members or None, achievements=own or None,
                                     remembrance=guide if part.get("remembrance") else None,
-                                    transit=transit if part.get("transit") else None))
+                                    transit=transit if part.get("transit") else None,
+                                    license=config.get("license", LICENSE)))
         main_package = package(
-            f"mapquest.{city}", args.version, config["title"], config["summary"], region, chronicle,
+            f"mapquest.{city}", args.version, config["title"], config["summary"], region, chronicles,
             sights=[s for s in sights.values() if s["id"] not in taken_sights],
             achievements=[a for a in achievements if a["id"] not in taken_achievements],
-            includes=[p["id"] for p in packages],
+            includes=[p["id"] for p in packages], license=config.get("license", LICENSE),
         )
         packages.insert(0, main_package)
+        # A package whose content did not change keeps its version (installed copies stay current).
+        for p in packages:
+            previous = load(ROOT / "Packages" / "parts" / f"{p['id']}.sights.json")
+            if previous and {**previous, "version": None, "format": None, "formatVersion": None} == \
+                    {**p, "version": None, "format": None, "formatVersion": None}:
+                p["version"] = previous["version"]
         write(ROOT / "Packages" / f"{city}.sights.json", packages)
         for p in packages:
             write(ROOT / "Packages" / "parts" / f"{p['id']}.sights.json", [p])

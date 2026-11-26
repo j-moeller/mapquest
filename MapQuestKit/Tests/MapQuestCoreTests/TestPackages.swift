@@ -30,9 +30,10 @@ enum TestPackages {
 
     static func berlin() throws -> SightLibrary { try library("berlin") }
     static func braunschweig() throws -> SightLibrary { try library("braunschweig") }
+    static func peine() throws -> SightLibrary { try library("peine") }
 
     static func chronicle(_ id: String) throws -> Chronicle {
-        let library = try library("berlin", "braunschweig")
+        let library = try library("berlin", "braunschweig", "peine")
         guard let chronicle = library.chronicles[id] else { throw CocoaError(.fileNoSuchFile) }
         return chronicle
     }

@@ -1,0 +1,47 @@
+id;name;category;lat;lon;radius;aliases;name_en;district
+jakobikirche-peine;St.-Jakobi-Kirche;church;52.322213;10.227349;40;@manual;St. James's Church;Kernstadt
+altes-rathaus-peine;Altes Rathaus;government;52.323075;10.226073;30;@manual;Old Town Hall;Kernstadt
+burg-peine;Burg Peine;palace;52.323727;10.223819;60;@manual;Peine Castle;Kernstadt
+amtsgericht-peine;Amtsgericht Peine;government;52.32407;10.223476;35;@manual;Peine District Court;Kernstadt
+weinhandlung-euling;Weinhandlung Euling;landmark;52.323701;10.224611;25;@manual;Euling Wine Merchant's;Kernstadt
+kreismuseum-peine;Kreismuseum Peine;museum;52.324858;10.225402;30;@manual;Peine District Museum;Kernstadt
+heilige-engel-peine;Zu den heiligen Engeln;church;52.324302;10.222278;40;@manual;Church of the Holy Angels;Kernstadt
+horst-kapelle;Horst-Kapelle;church;52.318612;10.21506;25;@manual;Horst Chapel;Kernstadt
+stadtwache-peine;Stadtwache;landmark;52.327217;10.199376;25;@manual;Town Watch House;Kernstadt
+herzberg-peine;Herzberg;park;52.335015;10.226234;120;@manual;;Kernstadt
+wasserturm-peine;Wasserturm am Friedrich-Ebert-Platz;landmark;52.317209;10.231572;25;@manual;Water Tower on Friedrich-Ebert-Platz;Kernstadt
+sundernbruecke;Sundernbrücke;bridge;52.341521;10.218023;30;@manual;Sundern Bridge;Kernstadt
+peiner-walzwerk;Peiner Walzwerk;landmark;52.316097;10.241957;80;@manual;Peine Rolling Mill;Kernstadt
+brauerei-haerke;Brauerei Härke;landmark;52.321294;10.230365;40;@manual;Härke Brewery;Kernstadt
+geschaeftshaus-fels;Geschäftshaus Fels;landmark;52.321963;10.227552;25;@manual;Fels Building;Kernstadt
+synagoge-peine;Gedenkstätte Synagoge;memorial;52.32339;10.231614;30;@manual;Synagogue Memorial;Kernstadt
+juedischer-friedhof-peine;Jüdischer Friedhof;cemetery;52.327904;10.199441;40;@manual;Jewish Cemetery;Kernstadt
+gedenkstaette-kastanienallee;Gedenkstätte an der Kastanienallee;memorial;52.333294;10.230213;35;@manual;Memorial on Kastanienallee;Kernstadt
+germania-peine;Germania-Denkmal;memorial;52.324859;10.233078;20;@manual;Germania Memorial;Kernstadt
+eisengiesser-peine;Eisengießer-Denkmal;memorial;52.316071;10.242413;20;@manual;Iron Founder Memorial;Kernstadt
+kirche-voehrum;Kirche Vöhrum;church;52.342366;10.185614;35;@manual;Vöhrum Church;Vöhrum
+st-josef-voehrum;St. Josef;church;52.343497;10.177717;35;@manual;St. Joseph's Church;Vöhrum
+kirche-eixe;Kirche Eixe;church;52.351704;10.182401;30;@manual;Eixe Church;Eixe
+eixer-see;Eixer See;park;52.347695;10.199481;150;@manual;Lake Eixe;Eixe
+wendesser-moor;Wendesser Moor;park;52.3607;10.2254;200;@manual;Wendesse Moor;Wendesse
+woltersche-muehle;Woltersche Mühle;landmark;52.360909;10.249519;30;@manual;Wolters' Windmill;Stederdorf
+gedenkkapelle-stederdorf;Gedenkkapelle Stederdorf;memorial;52.348865;10.24908;20;@manual;Stederdorf Memorial Chapel;Stederdorf
+st-godehard-rosenthal;St. Godehard;church;52.300991;10.170554;35;@manual;St. Godehard's Church;Rosenthal
+gut-rosenthal;Gut Rosenthal;palace;52.303224;10.175713;80;@manual;Rosenthal Manor;Rosenthal
+st-annen-berkum;St.-Annen-Kirche;church;52.306504;10.189417;30;@manual;St. Anne's Church;Berkum
+michaelskirche-schwicheldt;Michaelskirche;church;52.307591;10.153211;35;@manual;St. Michael's Church;Schwicheldt
+gut-schwicheldt;Gut Schwicheldt;palace;52.308406;10.154727;50;@manual;Schwicheldt Manor;Schwicheldt
+st-georg-schmedenstedt;St. Georg;church;52.27572;10.28758;35;@manual;St. George's Church;Schmedenstedt
+alter-kirchturm-schmedenstedt;Alter Kirchturm;landmark;52.267993;10.291251;25;@manual;Old Church Tower;Schmedenstedt
+johanniskirche-dungelbeck;Johanniskirche;church;52.296574;10.27164;30;@manual;St. John's Church;Dungelbeck
+heilig-kreuz-dungelbeck;Heilig Kreuz;church;52.28953;10.27822;35;@manual;Holy Cross Church;Dungelbeck
+liebfrauenkirche-woltorf;Liebfrauenkirche;church;52.305002;10.31399;35;@manual;Church of Our Lady;Woltorf
+st-marien-handorf;St.-Marien-Kirche;church;52.293572;10.210966;35;@manual;St. Mary's Church;Handorf
+kriegerdenkmal-handorf;Kriegerdenkmal Handorf;memorial;52.2935;10.210763;20;@manual;Handorf War Memorial;Handorf
+kapelle-roehrse;Kapelle Röhrse;church;52.363265;10.16951;20;@manual;Röhrse Chapel;Röhrse
+kapelle-essinghausen;Kapelle Essinghausen;church;52.331321;10.277368;25;@manual;Essinghausen Chapel;Essinghausen
+grenzsteine-1815;Grenzsteine von 1815;monument;52.330711;10.255885;30;@manual;Boundary Stones of 1815;Essinghausen
+johanniskirche-duttenstedt;St.-Johannis-Kirche;church;52.344985;10.296701;35;@manual;St. John's Church;Duttenstedt
+burg-duttenstedt;Burg Duttenstedt;palace;52.343769;10.297076;45;@manual;Duttenstedt Castle;Duttenstedt
+pfarrhaus-duttenstedt;Altes Pfarrhaus;landmark;52.345309;10.296413;25;@manual;Old Rectory;Duttenstedt
+kriegerdenkmal-duttenstedt;Kriegerdenkmal Duttenstedt;memorial;52.345077;10.296384;15;@manual;Duttenstedt War Memorial;Duttenstedt

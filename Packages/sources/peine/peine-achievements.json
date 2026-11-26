@@ -1,0 +1,413 @@
+{
+ "about": "Achievements in Peine and its villages (Tools/packages/build_packages.py puts them into the Peine packages). Places of remembrance are in none.",
+ "achievements": [
+  {
+   "id": "pe-first-capture",
+   "group": "milestones",
+   "title": "First Find in Peine",
+   "symbol": "camera.fill",
+   "description": "Capture your first sight in Peine or one of its villages.",
+   "de": {
+    "title": "Erster Fund in Peine",
+    "description": "Fang deine erste Sehenswürdigkeit in Peine oder einem seiner Dörfer ein."
+   },
+   "rule": {
+    "count": 1
+   }
+  },
+  {
+   "id": "pe-captures-10",
+   "group": "milestones",
+   "title": "Fuhse Wanderer",
+   "symbol": "figure.walk",
+   "description": "Capture ten sights in Peine.",
+   "de": {
+    "title": "Fuhsewanderer",
+    "description": "Fang zehn Sehenswürdigkeiten in Peine ein."
+   },
+   "rule": {
+    "count": 10
+   }
+  },
+  {
+   "id": "pe-captures-25",
+   "group": "milestones",
+   "title": "Knows Peine",
+   "symbol": "map.fill",
+   "description": "Capture 25 sights in Peine and its villages.",
+   "de": {
+    "title": "Peine-Kenner",
+    "description": "Fang 25 Sehenswürdigkeiten in Peine und seinen Dörfern ein."
+   },
+   "rule": {
+    "count": 25
+   }
+  },
+  {
+   "id": "pe-all-sights",
+   "group": "milestones",
+   "title": "All of Peine",
+   "symbol": "crown.fill",
+   "description": "Capture every sight of Peine, from the castle hill to the last village chapel.",
+   "de": {
+    "title": "Ganz Peine",
+    "description": "Fang alle Sehenswürdigkeiten Peines ein, vom Burgberg bis zur letzten Dorfkapelle."
+   },
+   "rule": {
+    "all": true
+   }
+  },
+  {
+   "id": "pe-churches",
+   "group": "collections",
+   "title": "Steeples of Peine",
+   "symbol": "bell.fill",
+   "description": "Every church and chapel: St. James's in the town, the village churches with their medieval towers, and the timber-framed chapels.",
+   "de": {
+    "title": "Kirchtürme von Peine",
+    "description": "Jede Kirche und Kapelle: St. Jakobi in der Stadt, die Dorfkirchen mit ihren mittelalterlichen Türmen und die Fachwerkkapellen."
+   },
+   "rule": {
+    "categories": [
+     "church"
+    ]
+   }
+  },
+  {
+   "id": "pe-castles",
+   "group": "collections",
+   "title": "Castles and Manors",
+   "symbol": "shield.fill",
+   "description": "Peine Castle and the manors of Rosenthal, Schwicheldt and Duttenstedt – where castles once stood.",
+   "de": {
+    "title": "Burgen und Güter",
+    "description": "Die Burg Peine und die Güter in Rosenthal, Schwicheldt und Duttenstedt – wo einst Burgen standen."
+   },
+   "rule": {
+    "categories": [
+     "palace"
+    ]
+   }
+  },
+  {
+   "id": "pe-green",
+   "group": "collections",
+   "title": "Green Peine",
+   "symbol": "leaf.fill",
+   "description": "The Herzberg, the lake at Eixe and the Wendesse moor.",
+   "de": {
+    "title": "Grünes Peine",
+    "description": "Der Herzberg, der Eixer See und das Wendesser Moor."
+   },
+   "rule": {
+    "categories": [
+     "park"
+    ]
+   }
+  },
+  {
+   "id": "pe-old-town",
+   "group": "stories",
+   "title": "Around the Market",
+   "symbol": "building.2.fill",
+   "description": "Peine's old town between the market and the castle hill: the town hall, St. James's, the castle, the court, the museum and the houses Anton van Norden built.",
+   "de": {
+    "title": "Rund um den Markt",
+    "description": "Peines Altstadt zwischen Markt und Burgberg: Rathaus, St. Jakobi, Burg, Amtsgericht, Museum und die Häuser von Anton van Norden."
+   },
+   "rule": {
+    "sights": [
+     "altes-rathaus-peine",
+     "jakobikirche-peine",
+     "burg-peine",
+     "amtsgericht-peine",
+     "weinhandlung-euling",
+     "kreismuseum-peine",
+     "heilige-engel-peine",
+     "geschaeftshaus-fels"
+    ]
+   }
+  },
+  {
+   "id": "pe-amthof",
+   "group": "stories",
+   "title": "On the Castle Hill",
+   "symbol": "key.fill",
+   "description": "The Amthof, where Peine Castle stood: its remains, the court and the wine merchant's house above the old casemates.",
+   "de": {
+    "title": "Auf dem Burgberg",
+    "description": "Der Amthof, wo die Burg Peine stand: ihre Reste, das Amtsgericht und die Weinhandlung über den alten Kasematten."
+   },
+   "rule": {
+    "sights": [
+     "burg-peine",
+     "amtsgericht-peine",
+     "weinhandlung-euling"
+    ]
+   }
+  },
+  {
+   "id": "pe-steel",
+   "group": "stories",
+   "title": "Ore and Steel",
+   "symbol": "flame.fill",
+   "description": "Peine's steel: the rolling mill of the “Peiner Träger”, and the lake dug for sand to fill the old iron-ore mine.",
+   "de": {
+    "title": "Erz und Stahl",
+    "description": "Peines Stahl: das Walzwerk der „Peiner Träger“ und der See, aus dem Sand für das alte Eisenerzbergwerk kam."
+   },
+   "rule": {
+    "sights": [
+     "peiner-walzwerk",
+     "eixer-see"
+    ]
+   }
+  },
+  {
+   "id": "pe-borders",
+   "group": "stories",
+   "title": "On the Border",
+   "symbol": "signpost.right.and.left.fill",
+   "description": "Old borders around Peine: the bridge of 1775 between Hildesheim and Brunswick-Lüneburg, the stones of 1815 between Hanover and Brunswick, and Woltorf, a village divided until 1941.",
+   "de": {
+    "title": "An der Grenze",
+    "description": "Alte Grenzen um Peine: die Brücke von 1775 zwischen Hildesheim und Braunschweig-Lüneburg, die Steine von 1815 zwischen Hannover und Braunschweig und Woltorf, bis 1941 ein geteiltes Dorf."
+   },
+   "rule": {
+    "sights": [
+     "sundernbruecke",
+     "grenzsteine-1815",
+     "liebfrauenkirche-woltorf"
+    ]
+   }
+  },
+  {
+   "id": "pe-brunswick-side",
+   "group": "stories",
+   "title": "On the Brunswick Side",
+   "symbol": "flag.fill",
+   "description": "Essinghausen and Duttenstedt were Brunswick villages until 1974: the stones on the old border, Essinghausen's chapel, and Duttenstedt's church, rectory and castle site.",
+   "de": {
+    "title": "Auf braunschweigischer Seite",
+    "description": "Essinghausen und Duttenstedt waren bis 1974 braunschweigische Dörfer: die Steine an der alten Grenze, die Kapelle in Essinghausen und in Duttenstedt Kirche, Pfarrhaus und Burgstelle."
+   },
+   "rule": {
+    "sights": [
+     "grenzsteine-1815",
+     "kapelle-essinghausen",
+     "johanniskirche-duttenstedt",
+     "pfarrhaus-duttenstedt",
+     "burg-duttenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-oberg",
+   "group": "stories",
+   "title": "The Lords of Oberg",
+   "symbol": "shield.lefthalf.filled",
+   "description": "The noble family of Oberg: their castle and manor in Duttenstedt and the church that was their burial place, their manor in Schwicheldt and the church nave a Count Oberg helped pay for.",
+   "de": {
+    "title": "Die Herren von Oberg",
+    "description": "Das Adelsgeschlecht von Oberg: ihre Burg und ihr Gut in Duttenstedt und die Kirche, die ihre Grablege war, ihr Gut in Schwicheldt und das Kirchenschiff, das ein Graf von Oberg mitbezahlte."
+   },
+   "rule": {
+    "sights": [
+     "burg-duttenstedt",
+     "johanniskirche-duttenstedt",
+     "gut-schwicheldt",
+     "michaelskirche-schwicheldt"
+    ]
+   }
+  },
+  {
+   "id": "pe-old-towers",
+   "group": "stories",
+   "title": "Medieval Stones",
+   "symbol": "building.columns.fill",
+   "description": "Village churches that kept their medieval towers – Schwicheldt's of 1185, Dungelbeck's, Woltorf's, Rosenthal's, Berkum's apse – and the lone tower of a vanished village near Schmedenstedt.",
+   "de": {
+    "title": "Mittelalterliche Steine",
+    "description": "Dorfkirchen, die ihre mittelalterlichen Türme behalten haben – Schwicheldts von 1185, Dungelbecks, Woltorfs, Rosenthals, Berkums Apsis – und der einsame Turm eines verschwundenen Dorfes bei Schmedenstedt."
+   },
+   "rule": {
+    "sights": [
+     "michaelskirche-schwicheldt",
+     "johanniskirche-dungelbeck",
+     "liebfrauenkirche-woltorf",
+     "st-godehard-rosenthal",
+     "st-annen-berkum",
+     "alter-kirchturm-schmedenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-timber",
+   "group": "stories",
+   "title": "Timber Frames",
+   "symbol": "square.split.diagonal.2x2.fill",
+   "description": "Peine's timber-framed buildings: the town watch house of 1662, the Horst chapel, the old town hall behind its stone façade, the museum's Glück-auf-Haus, the manor of Schwicheldt and the chapel of Röhrse.",
+   "de": {
+    "title": "Fachwerk",
+    "description": "Peines Fachwerkbauten: die Stadtwache von 1662, die Horst-Kapelle, das Alte Rathaus hinter seiner steinernen Fassade, das Glück-auf-Haus des Kreismuseums, das Gut Schwicheldt und die Kapelle in Röhrse."
+   },
+   "rule": {
+    "sights": [
+     "stadtwache-peine",
+     "horst-kapelle",
+     "altes-rathaus-peine",
+     "gut-schwicheldt",
+     "kapelle-roehrse",
+     "kreismuseum-peine"
+    ]
+   }
+  },
+  {
+   "id": "pe-architect-van-norden",
+   "group": "architects",
+   "title": "Anton van Norden",
+   "symbol": "pencil.and.ruler.fill",
+   "description": "The buildings of Peine's town architect Anton van Norden: the Art Nouveau Fels building, the Härke brewery and the Art Deco wine merchant's house on the castle hill.",
+   "de": {
+    "title": "Anton van Norden",
+    "description": "Die Bauten des Peiner Stadtbaurats Anton van Norden: das Jugendstil-Geschäftshaus Fels, die Brauerei Härke und die Art-déco-Weinhandlung auf dem Burgberg."
+   },
+   "rule": {
+    "architect": "Anton van Norden"
+   }
+  },
+  {
+   "id": "pe-architect-hase",
+   "group": "architects",
+   "title": "Conrad Wilhelm Hase",
+   "symbol": "pencil.and.ruler",
+   "description": "Two churches by Hanover's great church architect: the Catholic Church of the Holy Angels in Peine and St. Godehard's in Rosenthal.",
+   "de": {
+    "title": "Conrad Wilhelm Hase",
+    "description": "Zwei Kirchen des großen hannoverschen Kirchenbaumeisters: die katholische Kirche Zu den heiligen Engeln in Peine und St. Godehard in Rosenthal."
+   },
+   "rule": {
+    "architect": "Conrad Wilhelm Hase"
+   }
+  },
+  {
+   "id": "pe-style-gothic-revival",
+   "group": "styles",
+   "title": "Gothic Revival",
+   "symbol": "arrowtriangle.up.fill",
+   "description": "The brick and sandstone churches of the 19th century in Gothic forms: St. James's, Duttenstedt, Handorf, Essinghausen and more.",
+   "de": {
+    "title": "Neugotik",
+    "description": "Die Kirchen des 19. Jahrhunderts aus Backstein und Sandstein in gotischen Formen: St. Jakobi, Duttenstedt, Handorf, Essinghausen und mehr."
+   },
+   "rule": {
+    "styles": [
+     "Gothic Revival"
+    ]
+   }
+  },
+  {
+   "id": "pe-district-kernstadt",
+   "group": "districts",
+   "title": "The Town",
+   "symbol": "mappin.and.ellipse",
+   "description": "Every sight of Peine's town centre and its quarters, from Telgte to the Südstadt.",
+   "de": {
+    "title": "Die Kernstadt",
+    "description": "Jede Sehenswürdigkeit der Peiner Kernstadt und ihrer Viertel, von Telgte bis zur Südstadt."
+   },
+   "rule": {
+    "district": "Kernstadt"
+   }
+  },
+  {
+   "id": "pe-district-duttenstedt",
+   "group": "districts",
+   "title": "Duttenstedt",
+   "symbol": "house.lodge.fill",
+   "description": "A thousand years of Duttenstedt: its church of 1897, the old rectory and the site of the castle of the lords of Oberg.",
+   "de": {
+    "title": "Duttenstedt",
+    "description": "Tausend Jahre Duttenstedt: die Kirche von 1897, das alte Pfarrhaus und die Stelle der Burg der Herren von Oberg."
+   },
+   "rule": {
+    "district": "Duttenstedt"
+   }
+  },
+  {
+   "id": "pe-district-voehrum-eixe",
+   "group": "districts",
+   "title": "Vöhrum and Eixe",
+   "symbol": "mappin.and.ellipse",
+   "description": "The villages on the Fuhse in the north-west: Vöhrum's two churches, Eixe's church and its lake.",
+   "de": {
+    "title": "Vöhrum und Eixe",
+    "description": "Die Dörfer an der Fuhse im Nordwesten: die beiden Kirchen in Vöhrum, die Kirche in Eixe und der Eixer See."
+   },
+   "rule": {
+    "sights": [
+     "kirche-voehrum",
+     "st-josef-voehrum",
+     "kirche-eixe",
+     "eixer-see"
+    ]
+   }
+  },
+  {
+   "id": "pe-era-hildesheim",
+   "group": "eras",
+   "title": "The Bishops' Peine",
+   "symbol": "shield.lefthalf.filled",
+   "description": "Built while Peine belonged to the prince-bishops of Hildesheim, 1260–1802.",
+   "de": {
+    "title": "Das bischöfliche Peine",
+    "description": "Erbaut, als Peine den Fürstbischöfen von Hildesheim gehörte, 1260–1802."
+   },
+   "rule": {
+    "era": "pe-hildesheim"
+   }
+  },
+  {
+   "id": "pe-era-hanover",
+   "group": "eras",
+   "title": "Kingdom of Hanover",
+   "symbol": "crown.fill",
+   "description": "Built while Peine belonged to the Kingdom of Hanover, 1813–1866.",
+   "de": {
+    "title": "Königreich Hannover",
+    "description": "Erbaut, als Peine zum Königreich Hannover gehörte, 1813–1866."
+   },
+   "rule": {
+    "era": "pe-hanover"
+   }
+  },
+  {
+   "id": "pe-era-empire",
+   "group": "eras",
+   "title": "Growing with Steel",
+   "symbol": "gearshape.2.fill",
+   "description": "Built in the German Empire, 1871–1918, when steel made Peine grow.",
+   "de": {
+    "title": "Mit dem Stahl gewachsen",
+    "description": "Erbaut im Kaiserreich, 1871–1918, als der Stahl Peine wachsen ließ."
+   },
+   "rule": {
+    "era": "pe-empire"
+   }
+  },
+  {
+   "id": "pe-era-weimar",
+   "group": "eras",
+   "title": "The Twenties",
+   "symbol": "building.fill",
+   "description": "Built in the Weimar Republic, 1918–1933: Anton van Norden's brewery and wine merchant's house.",
+   "de": {
+    "title": "Die Zwanziger",
+    "description": "Erbaut in der Weimarer Republik, 1918–1933: Anton van Nordens Brauerei und Weinhandlung."
+   },
+   "rule": {
+    "era": "pe-weimar"
+   }
+  }
+ ]
+}

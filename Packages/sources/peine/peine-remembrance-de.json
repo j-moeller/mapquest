@@ -1,0 +1,66 @@
+{
+ "about": "Places of remembrance in Peine, as a short history and as a walk. They are not part of the game. Each place of remembrance (category memorial or cemetery in peine-sights.json) is in exactly one chapter.",
+ "chapters": [
+  {
+   "id": "pe-jewish",
+   "title": "Die Peiner Juden",
+   "years": "1714–1945",
+   "text": "In Peine gab es seit der Frühen Neuzeit eine jüdische Gemeinde; ab 1714 hatte sie eine Synagoge am Damm 12, 1907 weihte sie eine größere neue. Unter der NS-Diktatur wurden die Peiner Juden entrechtet, verfolgt, vertrieben und ermordet; im Novemberpogrom 1938 wurde ihre Synagoge zerstört.",
+   "places": [
+    {
+     "sight": "synagoge-peine",
+     "remembers": "Die Neue Synagoge, 1907 geweiht und im Novemberpogrom 1938 zerstört. Ihre Trümmer liegen unter der Aufschüttung dieser Gedenkstätte."
+    },
+    {
+     "sight": "juedischer-friedhof-peine",
+     "remembers": "Der Friedhof der jüdischen Gemeinde Peines, seit 1728 bezeugt, mit etwa 35 Grabsteinen und einem Gedenkstein von 1957 für die Opfer des Nationalsozialismus."
+    }
+   ]
+  },
+  {
+   "id": "pe-war",
+   "title": "Der Krieg und seine Toten",
+   "years": "1870–1945",
+   "text": "Peine und seine Dörfer erinnern an die Männer, die sie im Krieg 1870/71 und in den beiden Weltkriegen verloren haben, mit Denkmälern in der Stadt, am Stahlwerk und an den Dorfkirchen. Die Gedenkstätte an der Kastanienallee erinnert zudem an die Verbrechen im Nationalsozialismus.",
+   "places": [
+    {
+     "sight": "gedenkstaette-kastanienallee",
+     "remembers": "Joseph Enselings Gefallenendenkmal von 1937 für die Toten der Weltkriege und, ihm gegenüber, ein Mahnmal der 1990er Jahre für die Gräuel des Nationalsozialismus."
+    },
+    {
+     "sight": "germania-peine",
+     "remembers": "Als Siegessymbol nach dem Deutsch-Französischen Krieg errichtet, erinnert die Germania heute an die gefallenen Soldaten Peines."
+    },
+    {
+     "sight": "eisengiesser-peine",
+     "remembers": "Die im Ersten und Zweiten Weltkrieg gefallenen Mitarbeiter der Ilseder Hütte, in der Gestalt eines Eisengießers."
+    },
+    {
+     "sight": "gedenkkapelle-stederdorf",
+     "remembers": "Die Stederdorfer Toten des Zweiten Weltkriegs, in einer kleinen Steinkapelle in der Kirchhofmauer; daneben das Denkmal für die des Ersten."
+    },
+    {
+     "sight": "kriegerdenkmal-handorf",
+     "remembers": "Die in beiden Weltkriegen gefallenen Soldaten aus Handorf, betrauert von der Bronzefigur einer Frau."
+    },
+    {
+     "sight": "kriegerdenkmal-duttenstedt",
+     "remembers": "Die im Ersten Weltkrieg gefallenen Männer aus Duttenstedt; zu beiden Seiten die Namen der Gefallenen des Zweiten."
+    }
+   ]
+  }
+ ],
+ "tours": [
+  {
+   "id": "pe-town-walk",
+   "title": "Erinnern in der Stadt",
+   "text": "Von der Stelle der Synagoge an der Germania vorbei zur Gedenkstätte an der Kastanienallee am Herzberg, dann nach Westen zum jüdischen Friedhof in Telgte.",
+   "stops": [
+    "synagoge-peine",
+    "germania-peine",
+    "gedenkstaette-kastanienallee",
+    "juedischer-friedhof-peine"
+   ]
+  }
+ ]
+}

@@ -16,7 +16,7 @@ import Foundation
 ///   packages it includes (transitively) – the Berlin churches package's "all
 ///   churches" never counts Braunschweig's, the Berlin package's milestones count
 ///   everything Berlin includes.
-/// * **Regions**: each package names its region; the app groups by it.
+/// * **Regions**: each package names its region; the app groups by it (regions by ID).
 public struct SightLibrary: Sendable {
     public enum Severity: String, Sendable { case warning, error }
 
@@ -321,7 +321,8 @@ public struct SightLibrary: Sendable {
                 SightPackage.Bounds(south: first.latitude, west: first.longitude, north: first.latitude, east: first.longitude)
             ) { $0.union(.init(south: $1.latitude, west: $1.longitude, north: $1.latitude, east: $1.longitude)) }
         }
-        self.regions = regions
+        // A stable order, whichever package is newer.
+        self.regions = regions.sorted { $0.id < $1.id }
         self.issues = issues
     }
 

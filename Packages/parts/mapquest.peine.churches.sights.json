@@ -1,0 +1,2005 @@
+{
+ "format": "mapquest-sights",
+ "formatVersion": 1,
+ "id": "mapquest.peine.churches",
+ "version": "2026.11.26",
+ "title": {
+  "en": "Peine churches",
+  "de": "Peiner Kirchen"
+ },
+ "summary": {
+  "en": "St. James's in the town and the churches and chapels of Peine's villages, from Schwicheldt's tower of 1185 to the chapel of Röhrse.",
+  "de": "St. Jakobi in der Stadt und die Kirchen und Kapellen der Peiner Dörfer, vom Schwicheldter Turm von 1185 bis zur Kapelle in Röhrse."
+ },
+ "publisher": "MapQuest",
+ "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
+ "language": "de",
+ "region": {
+  "id": "peine",
+  "name": {
+   "en": "Peine"
+  },
+  "bounds": {
+   "south": 52.258,
+   "west": 10.1177,
+   "north": 52.3745,
+   "east": 10.3479
+  }
+ },
+ "chronicles": [
+  {
+   "id": "peine",
+   "name": {
+    "en": "Peine"
+   },
+   "eras": [
+    {
+     "id": "pe-lordship",
+     "name": {
+      "de": "Burg und Herrschaft Peine",
+      "en": "Peine Castle and its lords"
+     },
+     "years": {
+      "en": "1130–1260"
+     },
+     "start": "1130-01",
+     "monarchy": true,
+     "summary": {
+      "en": "A castle, probably guarding a ford of the Fuhse; its lords are recorded from 1130. Around 1220 Gunzelin von Wolfenbüttel founds the town south of the castle, which receives town rights in 1223.",
+      "de": "Eine Burg, die wohl eine Furt der Fuhse schützt; ihre Herren sind seit 1130 bezeugt. Um 1220 gründet Gunzelin von Wolfenbüttel südlich der Burg die Stadt, die 1223 Stadtrecht erhält."
+     }
+    },
+    {
+     "id": "pe-hildesheim",
+     "name": {
+      "de": "Hochstift Hildesheim",
+      "en": "Prince-Bishopric of Hildesheim"
+     },
+     "years": {
+      "en": "1260–1802"
+     },
+     "start": "1260-01",
+     "monarchy": true,
+     "summary": {
+      "en": "From 1260 castle, town and county belong to the bishops of Hildesheim. The castle becomes the seat of their Amt Peine, in the 17th century a fortress; until 1428 Peine mints the bishopric's coins.",
+      "de": "Ab 1260 gehören Burg, Stadt und Grafschaft den Bischöfen von Hildesheim. Die Burg wird Sitz ihres Amtes Peine, im 17. Jahrhundert eine Festung; bis 1428 prägt Peine die Münzen des Hochstifts."
+     }
+    },
+    {
+     "id": "pe-prussia-early",
+     "name": {
+      "de": "Preußen",
+      "en": "Prussia"
+     },
+     "years": {
+      "en": "1802–1807"
+     },
+     "start": "1802-08",
+     "monarchy": true,
+     "summary": {
+      "en": "The prince-bishopric is secularised: Peine comes to Prussia.",
+      "de": "Das Hochstift wird säkularisiert: Peine kommt an Preußen."
+     }
+    },
+    {
+     "id": "pe-westphalia",
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "years": {
+      "en": "1807–1813"
+     },
+     "start": "1807-08",
+     "monarchy": true,
+     "summary": {
+      "en": "Napoleon makes his brother Jérôme king of a new Kingdom of Westphalia, Peine included.",
+      "de": "Napoleon macht seinen Bruder Jérôme zum König eines neuen Königreichs Westphalen, zu dem auch Peine gehört."
+     }
+    },
+    {
+     "id": "pe-hanover",
+     "name": {
+      "de": "Königreich Hannover",
+      "en": "Kingdom of Hanover"
+     },
+     "years": {
+      "en": "1813–1866"
+     },
+     "start": "1813-11",
+     "monarchy": true,
+     "summary": {
+      "en": "After Napoleon's defeat Peine comes to Hanover – a kingdom from 1814 –, for good in 1815. In 1858 Gerhard Lucas Meyer founds the Ilseder Hütte, based in Peine: the start of Peine's steel.",
+      "de": "Nach Napoleons Niederlage kommt Peine an Hannover – ab 1814 ein Königreich –, endgültig 1815. 1858 gründet Gerhard Lucas Meyer die Ilseder Hütte mit Sitz in Peine: der Anfang des Peiner Stahls."
+     }
+    },
+    {
+     "id": "pe-prussia",
+     "name": {
+      "de": "Königreich Preußen",
+      "en": "Kingdom of Prussia"
+     },
+     "years": {
+      "en": "1866–1871"
+     },
+     "start": "1866-09",
+     "monarchy": true,
+     "summary": {
+      "en": "Prussia annexes the Kingdom of Hanover; Peine becomes part of the Prussian Province of Hanover.",
+      "de": "Preußen annektiert das Königreich Hannover; Peine gehört nun zur preußischen Provinz Hannover."
+     }
+    },
+    {
+     "id": "pe-empire",
+     "name": {
+      "de": "Deutsches Kaiserreich",
+      "en": "German Empire"
+     },
+     "years": {
+      "en": "1871–1918"
+     },
+     "start": "1871-01",
+     "monarchy": true,
+     "summary": {
+      "en": "Peine grows with its steel: the rolling mill founded in 1872 makes the heavy girders known as \"Peiner Träger\". In 1885 the town becomes the seat of the new district of Peine.",
+      "de": "Peine wächst mit seinem Stahl: Das 1872 gegründete Walzwerk stellt die schweren Träger her, die als „Peiner Träger“ bekannt werden. 1885 wird die Stadt Sitz des neuen Kreises Peine."
+     }
+    },
+    {
+     "id": "pe-weimar",
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The Kaiser abdicates; Peine is a town of steelworkers in the Free State of Prussia, part of the Weimar Republic.",
+      "de": "Der Kaiser dankt ab; Peine ist eine Stadt der Stahlarbeiter im Freistaat Preußen, Teil der Weimarer Republik."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "pe-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazi dictatorship persecutes Peine's Jews; their synagogue is destroyed in 1938. From 1939 an iron ore mine is sunk at Telgte; from 1943 it mines ore for the war.",
+      "de": "Die NS-Diktatur verfolgt die Peiner Juden; ihre Synagoge wird 1938 zerstört. Ab 1939 wird in Telgte ein Eisenerzbergwerk abgeteuft, ab 1943 fördert es Erz für den Krieg."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "pe-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "years": {
+      "en": "1945–1946"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "On 10 April 1945 Peine surrenders to the advancing US Army and is spared further shelling; it then lies in the British zone.",
+      "de": "Am 10. April 1945 ergibt sich Peine der vorrückenden US-Armee und bleibt so von weiterem Beschuss verschont; danach liegt es in der britischen Zone."
+     }
+    },
+    {
+     "id": "pe-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "Peine in Lower Saxony. In 1974 the villages around it become part of the town, among them Duttenstedt and Essinghausen.",
+      "de": "Peine in Niedersachsen. 1974 werden die Dörfer ringsum Teil der Stadt, darunter Duttenstedt und Essinghausen."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "pe-lordship",
+     "name": "Herren von Peine",
+     "names": {
+      "en": "Lords of Peine"
+     },
+     "start": "1130-01",
+     "title": {
+      "de": "Ministerialen, Herren der Burg",
+      "en": "Ministeriales, lords of the castle"
+     },
+     "reign": {
+      "de": "ab 1130 bezeugt",
+      "en": "recorded from 1130"
+     }
+    },
+    {
+     "era": "pe-lordship",
+     "name": "Gunzelin von Wolfenbüttel",
+     "start": "1201-01",
+     "title": {
+      "de": "Truchsess Kaiser Ottos IV., Herr von Peine",
+      "en": "Seneschal of Emperor Otto IV, lord of Peine"
+     },
+     "reign": {
+      "de": "um 1200–1260",
+      "en": "c. 1200–1260"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Otto I. von Braunschweig-Lüneburg",
+     "names": {
+      "en": "Otto I of Brunswick-Lüneburg"
+     },
+     "start": "1260-01",
+     "title": {
+      "de": "Bischof von Hildesheim",
+      "en": "Bishop of Hildesheim"
+     },
+     "reign": {
+      "en": "1260–1279"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Fürstbischöfe von Hildesheim",
+     "names": {
+      "en": "Prince-bishops of Hildesheim"
+     },
+     "start": "1279-07",
+     "title": {
+      "de": "Landesherren des Hochstifts",
+      "en": "Rulers of the prince-bishopric"
+     },
+     "reign": {
+      "en": "1279–1802"
+     }
+    },
+    {
+     "era": "pe-prussia-early",
+     "name": "Friedrich Wilhelm III.",
+     "names": {
+      "en": "Frederick William III"
+     },
+     "start": "1802-08",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1797–1840"
+     }
+    },
+    {
+     "era": "pe-westphalia",
+     "name": "Jérôme Bonaparte",
+     "start": "1807-08",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     },
+     "reign": {
+      "en": "1807–1813"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg III.",
+     "names": {
+      "en": "George III"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "König von Großbritannien, ab 1814 König von Hannover",
+      "en": "King of Great Britain, from 1814 King of Hanover"
+     },
+     "reign": {
+      "en": "1760–1820"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg IV.",
+     "names": {
+      "en": "George IV"
+     },
+     "start": "1820-01",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1820–1830"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Wilhelm IV.",
+     "names": {
+      "en": "William IV"
+     },
+     "start": "1830-06",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1830–1837"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "start": "1837-06",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1837–1851"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg V.",
+     "names": {
+      "en": "George V"
+     },
+     "start": "1851-11",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1851–1866"
+     }
+    },
+    {
+     "era": "pe-prussia",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "start": "1866-09",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1861–1888"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "reign": {
+      "en": "1871–1888"
+     },
+     "start": "1871-01",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Friedrich III.",
+     "names": {
+      "en": "Frederick III"
+     },
+     "reign": {
+      "en": "1888"
+     },
+     "start": "1888-03",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm II.",
+     "names": {
+      "en": "Wilhelm II"
+     },
+     "reign": {
+      "en": "1888–1918"
+     },
+     "start": "1888-06",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Friedrich Ebert",
+     "reign": {
+      "en": "1918–1925"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Paul von Hindenburg",
+     "reign": {
+      "en": "1925–1934"
+     },
+     "start": "1925-05",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-nazi",
+     "name": "Adolf Hitler",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-01",
+     "title": {
+      "de": "Reichskanzler und Diktator",
+      "en": "Reich Chancellor and dictator"
+     }
+    },
+    {
+     "era": "pe-occupation",
+     "name": "Alliierte Militärregierung",
+     "names": {
+      "en": "Allied military government"
+     },
+     "start": "1945-04",
+     "title": {
+      "de": "Besatzungsmacht, erst US-amerikanisch, dann britisch",
+      "en": "Occupying power, first American, then British"
+     },
+     "reign": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braunschweiger-land",
+   "name": {
+    "de": "Braunschweiger Land",
+    "en": "Brunswick countryside"
+   },
+   "eras": [
+    {
+     "id": "bsl-westphalia",
+     "monarchy": true,
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "start": "1806-11",
+     "summary": {
+      "en": "Napoleon ends the duchy of Brunswick; its villages belong to the Kingdom of Westphalia under his brother Jérôme.",
+      "de": "Napoleon beendet das Herzogtum Braunschweig; seine Dörfer gehören zum Königreich Westphalen unter seinem Bruder Jérôme."
+     },
+     "years": {
+      "en": "1806–1813"
+     }
+    },
+    {
+     "id": "bsl-duchy",
+     "monarchy": true,
+     "name": {
+      "de": "Herzogtum Braunschweig",
+      "en": "Duchy of Brunswick"
+     },
+     "start": "1813-11",
+     "summary": {
+      "en": "The Duchy of Brunswick is restored. Duttenstedt, Essinghausen and the Brunswick part of Woltorf belong to it – around 1850 to its Amt Vechelde, later to the district of Braunschweig: border villages next to Hanoverian, from 1866 Prussian, Peine.",
+      "de": "Das Herzogtum Braunschweig wird wiederhergestellt. Duttenstedt, Essinghausen und der braunschweigische Teil Woltorfs gehören dazu – um 1850 zu seinem Amt Vechelde, später zum Kreis Braunschweig: Grenzdörfer neben dem hannoverschen, ab 1866 preußischen Peine."
+     },
+     "years": {
+      "en": "1813–1918"
+     }
+    },
+    {
+     "id": "bsl-free-state",
+     "name": {
+      "de": "Freistaat Braunschweig",
+      "en": "Free State of Brunswick"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The duke abdicates; the villages belong to the Free State of Brunswick.",
+      "de": "Der Herzog dankt ab; die Dörfer gehören zum Freistaat Braunschweig."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "bsl-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazis rule the state of Brunswick from 1933; their dictatorship ends in war and destruction.",
+      "de": "Die Nationalsozialisten regieren das Land Braunschweig ab 1933; ihre Diktatur endet in Krieg und Zerstörung."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "bsl-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "American, then British troops occupy the region.",
+      "de": "Amerikanische, dann britische Truppen besetzen die Region."
+     },
+     "years": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "id": "bsl-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "The district of Braunschweig in Lower Saxony; on 1 March 1974 Duttenstedt and Essinghausen become part of the town of Peine.",
+      "de": "Der Landkreis Braunschweig in Niedersachsen; am 1. März 1974 werden Duttenstedt und Essinghausen Teil der Stadt Peine."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "bsl-westphalia",
+     "name": "Jérôme Bonaparte",
+     "reign": {
+      "en": "1807–1813"
+     },
+     "start": "1806-11",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Friedrich Wilhelm, der Schwarze Herzog",
+     "names": {
+      "en": "Frederick William, the Black Duke"
+     },
+     "reign": {
+      "en": "1813–1815"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Karl II.",
+     "names": {
+      "en": "Charles II"
+     },
+     "reign": {
+      "en": "1815–1830"
+     },
+     "start": "1815-07",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Wilhelm",
+     "names": {
+      "en": "William"
+     },
+     "reign": {
+      "en": "1830–1884"
+     },
+     "start": "1830-09",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Albrecht von Preußen",
+     "names": {
+      "en": "Albert of Prussia"
+     },
+     "reign": {
+      "en": "1885–1906"
+     },
+     "start": "1885-10",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Johann Albrecht zu Mecklenburg",
+     "names": {
+      "en": "John Albert of Mecklenburg"
+     },
+     "reign": {
+      "en": "1907–1913"
+     },
+     "start": "1907-06",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "reign": {
+      "en": "1913–1918"
+     },
+     "start": "1913-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-free-state",
+     "name": "Ministerpräsidenten des Freistaats",
+     "names": {
+      "en": "Minister-presidents of the Free State"
+     },
+     "reign": {
+      "en": "1918–1933"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Chefs der Landesregierung",
+      "en": "Heads of the state government"
+     }
+    },
+    {
+     "era": "bsl-nazi",
+     "name": "Dietrich Klagges",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-05",
+     "title": {
+      "de": "Ministerpräsident des Landes Braunschweig (NSDAP)",
+      "en": "Minister-President of Brunswick (NSDAP)"
+     }
+    },
+    {
+     "era": "bsl-occupation",
+     "name": "Britische Militärregierung",
+     "names": {
+      "en": "British military government"
+     },
+     "reign": {
+      "en": "1945–1946"
+     },
+     "start": "1945-05",
+     "title": {
+      "de": "Besatzungsmacht",
+      "en": "Occupying power"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "id": "jakobikirche-peine",
+   "name": "St.-Jakobi-Kirche",
+   "names": {
+    "en": "St. James's Church"
+   },
+   "category": "church",
+   "latitude": 52.322213,
+   "longitude": 10.227349,
+   "radius": 40,
+   "district": "Kernstadt",
+   "wikidata": "Q2316172",
+   "entry": {
+    "en": {
+     "title": "St.-Jakobi-Kirche (Peine)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/St.-Jakobi-Kirche_(Peine)",
+     "text": "St. James's (St.-Jakobi-Kirche) is the main Lutheran church of Peine. The Gothic Revival church was built in 1896–99 of squared sandstone to designs by Eberhard Hillebrand of Hanover, with a square west tower and a rectangular choir; Alexander Linnemann designed its rich painted decoration and stained-glass windows.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg/960px-St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "St.-Jakobi-Kirche (Peine)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/St.-Jakobi-Kirche_(Peine)",
+     "text": "Die St.-Jakobi-Kirche ist die evangelisch-lutherische Hauptkirche der niedersächsischen Kreisstadt Peine. Die neugotische Saalkirche wurde von 1896 bis 1899 nach Plänen von Eberhard Hillebrand erbaut. Die reiche Ausmalung und die Bildfenster entwarf Alexander Linnemann.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg/960px-St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Jakobi-Kirche_von_1899_in_Peine_IMG_2557.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1896,
+    "wikidata": "https://www.wikidata.org/wiki/Q2316172",
+    "localized": {
+     "en": {
+      "built": "1896–1899",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "architects": [
+       "Eberhard Hillebrand",
+       "Alexander Linnemann (paintings and windows)"
+      ]
+     },
+     "de": {
+      "built": "1896–1899",
+      "styles": [
+       "Neugotik"
+      ],
+      "architects": [
+       "Eberhard Hillebrand",
+       "Alexander Linnemann (Ausmalung und Fenster)"
+      ],
+      "history": "Spätestens im ersten Viertel des 13. Jahrhunderts entstand die erste Peiner Jakobus-Kirche am Marktplatz. Wie die Pfarrkirchen der Stadt Hildesheim, deren Rat Peine damals unterstand, wurde St. Jakobi 1542 lutherisch.\n\nBeim großen Stadtbrand von 1557 wurde die alte Kirche vernichtet. Beim Wiederaufbau der Stadt beschloss man, den Marktplatz zu vergrößern. Die neue Jakobikirche wurde einige hundert Meter südöstlich am heutigen Standort errichtet. Bis auf den Turm musste auch dieses Gebäude schon 1692 durch einen Neubau ersetzt werden, eine schlichte Barockkirche mit Tonnengewölbe, die aus statischen Gründen 1726 vierzehn Stützpfeiler erhielt. Wegen Baufälligkeit, aber auch aus Repräsentationswillen, wurde diese Kirche 1895 abgerissen. In den folgenden Jahren entstand der heutige Bau, der am 19. März 1899 feierlich eingeweiht wurde."
+     }
+    }
+   }
+  },
+  {
+   "id": "heilige-engel-peine",
+   "name": "Zu den heiligen Engeln",
+   "names": {
+    "en": "Church of the Holy Angels"
+   },
+   "category": "church",
+   "latitude": 52.324302,
+   "longitude": 10.222278,
+   "radius": 40,
+   "district": "Kernstadt",
+   "wikidata": "Q1621397",
+   "entry": {
+    "en": {
+     "title": "Hl. Engel (Peine)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Hl._Engel_(Peine)",
+     "text": "The Church of the Holy Angels (Zu den heiligen Engeln) is Peine's Catholic parish church on Von-Ketteler-Platz: a Gothic Revival brick hall church with three aisles and a west tower. It was built in 1866–68 to designs by Conrad Wilhelm Hase, on the site of the church of the Capuchin friary that stood by the castle from 1669 to 1829, for the Catholics who came to Peine with industry; its parish, in the deanery of Braunschweig of the Diocese of Hildesheim, also takes in the Catholic churches of Dungelbeck, Edemissen, Hämelerwald, Telgte and Vöhrum.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Peine_Kirche_kath.jpg/960px-Peine_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    },
+    "de": {
+     "title": "Hl. Engel (Peine)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Hl._Engel_(Peine)",
+     "text": "Hl. Engel oder Zu den heiligen Engeln ist das Patrozinium der katholischen Pfarrkirche von Peine (Von-Ketteler-Platz 1). Ihre gleichnamige Pfarrgemeinde gehört zum Dekanat Braunschweig im Bistum Hildesheim, zu ihr gehören heute auch die katholischen Kirchen in Dungelbeck, Edemissen, Hämelerwald, Telgte und Vöhrum.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Peine_Kirche_kath.jpg/960px-Peine_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1866,
+    "wikidata": "https://www.wikidata.org/wiki/Q1621397",
+    "localized": {
+     "en": {
+      "built": "1866–1868",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "architects": [
+       "Conrad Wilhelm Hase"
+      ]
+     },
+     "de": {
+      "built": "1866–1868",
+      "styles": [
+       "Neugotik"
+      ],
+      "architects": [
+       "Conrad Wilhelm Hase"
+      ],
+      "history": "Aufgrund wechselnder Machtverhältnisse im Zeitalter der Konfessionalisierung war Peine seit der Reformation eine lutherische Stadt mit Spuren von bischöflich-hildesheimischen Rekatholisierungsbestrebungen. Zu diesen gehörte das Kapuzinerkloster am Gelände der Burg Peine, das von 1669 bis 1829 bestand und den Einwohnern der Stadt Seelsorge und Gottesdienst bot. Noch bis zu seinem Tod 1832 übernahm der letzte Obere des Klosters die Seelsorge in Peine, ab 1833 übernahmen Diözesanpriester die Tätigkeit in der bereits 1830 neu errichteten Pfarrei zu Peine.\n\nEine größere Zahl von Katholiken kam erst mit den Migrationsbewegungen im Zuge der Industrialisierung gegen Mitte des 19. Jahrhunderts nach Peine. An der Stelle der zum Abbruch verkauften alten Klosterkirche konnte eine repräsentative neugotische Pfarrkirche errichtet werden. Am 15. Mai 1866 erfolgte ihre Grundsteinlegung, und am 25. März 1868 ihre Konsekration durch Bischof Eduard Jakob Wedekin.\n\nAm 1. November 2006 wurde das Dekanat Peine aufgelöst, seine Kirchengemeinden gehören seitdem zum Dekanat Braunschweig. Zu diesem Zeitpunkt kamen zur Pfarrgemeinde Hl. Engel auch die Kirchen in Dungelbeck, Edemissen, Hämelerwald und Vöhrum hinzu."
+     }
+    }
+   }
+  },
+  {
+   "id": "horst-kapelle",
+   "name": "Horst-Kapelle",
+   "names": {
+    "en": "Horst Chapel"
+   },
+   "category": "church",
+   "latitude": 52.318612,
+   "longitude": 10.21506,
+   "radius": 25,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800."
+    }
+   },
+   "facts": {
+    "year": 1739,
+    "localized": {
+     "en": {
+      "built": "1739–1740"
+     },
+     "de": {
+      "built": "1739–1740"
+     }
+    }
+   }
+  },
+  {
+   "id": "kirche-voehrum",
+   "name": "Kirche Vöhrum",
+   "names": {
+    "en": "Vöhrum Church"
+   },
+   "category": "church",
+   "latitude": 52.342366,
+   "longitude": 10.185614,
+   "radius": 35,
+   "district": "Vöhrum",
+   "wikidata": "Q105281105",
+   "entry": {
+    "en": {
+     "title": "Kirche Vöhrum",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Kirche_V%C3%B6hrum",
+     "text": "Vöhrum's Lutheran church is a rendered hall church with a flat ceiling, decorative quoins and a rectangular choir; its west tower is hung with slate in its upper storeys and ends in a curved, kinked spire. The village's first church, recorded in 1370, still stands close by – as a house.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kirche_in_V%C3%B6hrum_IMG_4878.jpg/960px-Kirche_in_V%C3%B6hrum_IMG_4878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirche_in_V%C3%B6hrum_IMG_4878.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Kirche Vöhrum",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Kirche_V%C3%B6hrum",
+     "text": "Die evangelisch-lutherische denkmalgeschützte Kirche Vöhrum steht in Vöhrum, einem Ortsteil von Peine im Landkreis Peine in Niedersachsen. Die Kirchengemeinde gehört zum Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kirche_in_V%C3%B6hrum_IMG_4878.jpg/960px-Kirche_in_V%C3%B6hrum_IMG_4878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirche_in_V%C3%B6hrum_IMG_4878.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "wikidata": "https://www.wikidata.org/wiki/Q105281105"
+   }
+  },
+  {
+   "id": "st-josef-voehrum",
+   "name": "St. Josef",
+   "names": {
+    "en": "St. Joseph's Church"
+   },
+   "category": "church",
+   "latitude": 52.343497,
+   "longitude": 10.177717,
+   "radius": 35,
+   "district": "Vöhrum",
+   "wikidata": "Q17326296",
+   "entry": {
+    "en": {
+     "title": "St. Josef (Vöhrum)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/St._Josef_(V%C3%B6hrum)",
+     "text": "St. Joseph's is the Catholic church of Vöhrum, on Burgdorfer Straße, named after St. Joseph of Nazareth, patron of workers. After the Second World War refugees and expellees from the east made Vöhrum's Catholics so many that they first worshipped in an emergency chapel in a timber-framed farmhouse of 1668; the present church was built in 1959–60 and consecrated in May 1960. It belongs to the parish of the Holy Angels in Peine.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/V%C3%B6hrum_Kirche_kath.jpg/960px-V%C3%B6hrum_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C3%B6hrum_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    },
+    "de": {
+     "title": "St. Josef (Vöhrum)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/St._Josef_(V%C3%B6hrum)",
+     "text": "Die Kirche Sankt Josef ist die katholische Kirche in Vöhrum, einem Stadtteil der Kreisstadt Peine in Niedersachsen. Sie gehört zur Pfarrgemeinde „Zu den heiligen Engeln“ mit Sitz in Peine, im Dekanat Braunschweig des Bistums Hildesheim. Die nach dem heiligen Josef von Nazaret benannte Kirche befindet sich in der Burgdorfer Straße 7.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/V%C3%B6hrum_Kirche_kath.jpg/960px-V%C3%B6hrum_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C3%B6hrum_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1959,
+    "wikidata": "https://www.wikidata.org/wiki/Q17326296",
+    "localized": {
+     "en": {
+      "built": "1959–1960"
+     },
+     "de": {
+      "built": "1959–1960",
+      "history": "1370 wurde erstmals eine Kirche in Vöhrum urkundlich erwähnt. Im 16. Jahrhundert wurde in Vöhrum die Reformation eingeführt, und die Einwohner und die Vöhrumer Kirche wurden evangelisch-lutherisch. 1543 nahm der damals in Vöhrum amtierende Geistliche den lutherischen Glauben an.\n\nInfolge des Zweiten Weltkriegs vergrößerte sich die Zahl der Katholiken um Peine durch den Zuzug von Flüchtlingen und Heimatvertriebenen aus den Ostgebieten des Deutschen Reiches so stark, dass sich in Vöhrum eine katholische Kirchengemeinde bildete. Zunächst gehörten die Katholiken in Vöhrum zur Kirchengemeinde in Peine. Bereits ab 1946 wurden in Vöhrum katholische Kirchenbücher geführt. Ende 1947 wurde Vöhrum Sitz einer neugegründeten Pfarrvikarie, ihre Gottesdienste fanden zunächst in der evangelischen Kirche statt. Erster Priester war Johannes Nögel.\n\nAm 31. Oktober 1948 erfolgte in Vöhrum durch Bischof Joseph Godehard Machens die Benediktion einer katholischen Notkapelle an der Kirchvorderner Straße, bereits unter dem Patrozinium des heiligen Josef, dem Schutzpatron der Arbeiter. Die Notkapelle war in einem 1668 erbauten Fachwerkhaus eines Bauernhofes, des „Aselmann’schen Hofes“, eingerichtet worden.\n\nDa die Bausubstanz der Notkapelle nicht mehr ausreichend war, wurde die heutige Kirche erbaut. Am 14. Juni 1959 erfolgte durch den damaligen Vöhrumer Pastor Thomas Meuffels der erste Spatenstich, am 6. Oktober des gleichen Jahres konnte das Richtfest gefeiert werden. Am 1. April 1960 wurde in Vöhrum eine katholische Kirchengemeinde eingerichtet. Am 30. April und 1. Mai 1960 wurde die Kirche durch Weihbischof Heinrich Pachowiak eingeweiht. Damals gehörten neben Vöhrum auch die Ortschaften Eixe, Hämelerwald, Röhrse und Sievershausen zum Einzugsgebiet der Kirche."
+     }
+    }
+   }
+  },
+  {
+   "id": "kirche-eixe",
+   "name": "Kirche Eixe",
+   "names": {
+    "en": "Eixe Church"
+   },
+   "category": "church",
+   "latitude": 52.351704,
+   "longitude": 10.182401,
+   "radius": 30,
+   "district": "Eixe",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Eixe",
+     "text": "The church in Eixe is a long rendered building with a polygonal apse and a ridge turret. It was probably built as a timber-framed chapel at the end of the 17th century; in the 19th century the nave was lengthened, rebuilt in solid masonry and rendered.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kapelle_in_Eixe_%28Peine%29_IMG_4033.jpg/960px-Kapelle_in_Eixe_%28Peine%29_IMG_4033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_in_Eixe_(Peine)_IMG_4033.jpg",
+      "artist": "losch / Losch at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Eixe",
+     "text": "Die Kirche in Eixe ist ein verputzter langrechteckiger Bau mit polygonalem Chorschluss und Dachreiter. Sie wurde wohl Ende des 17. Jahrhunderts als Fachwerkkapelle errichtet; im 19. Jahrhundert wurde das Schiff verlängert, massiv ausgebaut und verputzt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kapelle_in_Eixe_%28Peine%29_IMG_4033.jpg/960px-Kapelle_in_Eixe_%28Peine%29_IMG_4033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_in_Eixe_(Peine)_IMG_4033.jpg",
+      "artist": "losch / Losch at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1690,
+    "localized": {
+     "en": {
+      "built": "late 17th century, rebuilt 19th century"
+     },
+     "de": {
+      "built": "Ende des 17. Jahrhunderts, Umbau im 19. Jahrhundert"
+     }
+    }
+   }
+  },
+  {
+   "id": "st-godehard-rosenthal",
+   "name": "St. Godehard",
+   "names": {
+    "en": "St. Godehard's Church"
+   },
+   "category": "church",
+   "latitude": 52.300991,
+   "longitude": 10.170554,
+   "radius": 35,
+   "district": "Rosenthal",
+   "wikidata": "Q100387457",
+   "entry": {
+    "en": {
+     "title": "St. Godehard (Rosenthal)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/St._Godehard_(Rosenthal)",
+     "text": "St. Godehard's is the Lutheran church of Rosenthal: a brick hall church with a transept and a polygonal apse, built in 1890 by the Hanover architect Conrad Wilhelm Hase, who kept the older west tower of rubble stone.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rosenthal_Kirche_01.jpg/960px-Rosenthal_Kirche_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosenthal_Kirche_01.jpg",
+      "artist": "Sebman81",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "St. Godehard (Rosenthal)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/St._Godehard_(Rosenthal)",
+     "text": "Die evangelisch-lutherische denkmalgeschützte Kirche St. Godehard steht in Rosenthal, einer Ortschaft der Stadt Peine im Landkreis Peine in Niedersachsen. Die Kirchengemeinde gehört zum Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rosenthal_Kirche_01.jpg/960px-Rosenthal_Kirche_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosenthal_Kirche_01.jpg",
+      "artist": "Sebman81",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1890,
+    "wikidata": "https://www.wikidata.org/wiki/Q100387457",
+    "localized": {
+     "en": {
+      "built": "1890",
+      "architects": [
+       "Conrad Wilhelm Hase"
+      ]
+     },
+     "de": {
+      "built": "1890",
+      "architects": [
+       "Conrad Wilhelm Hase"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "st-annen-berkum",
+   "name": "St.-Annen-Kirche",
+   "names": {
+    "en": "St. Anne's Church"
+   },
+   "category": "church",
+   "latitude": 52.306504,
+   "longitude": 10.189417,
+   "radius": 30,
+   "district": "Berkum",
+   "wikidata": "Q102741384",
+   "entry": {
+    "en": {
+     "title": "St. Anna (Berkum)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/St._Anna_(Berkum)",
+     "text": "St. Anne's stands on the south side of Berkum: a rendered hall church with a recessed apse under a hipped roof with a ridge turret. The lower part of the apse probably dates from the second half of the 13th century and its upper part was added in timber framing; the rest of the church was remodelled in the middle of the 18th century.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pfarrkirche_zu_Berkum_%28Peine%29_IMG_9318.jpg/960px-Pfarrkirche_zu_Berkum_%28Peine%29_IMG_9318.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_zu_Berkum_(Peine)_IMG_9318.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "St. Anna (Berkum)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/St._Anna_(Berkum)",
+     "text": "Die evangelisch-lutherische, denkmalgeschützte St.-Annen-Kirche steht an der Südseite des Dorfes Berkum, einem Ortsteil der Stadt Peine im Landkreis Peine in Niedersachsen. Die Kirchengemeinde Berkum ist Teil des Kirchengemeindeverbandes Berkum-Handorf-Rosenthal-Schwicheldt. Er gehört zum Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pfarrkirche_zu_Berkum_%28Peine%29_IMG_9318.jpg/960px-Pfarrkirche_zu_Berkum_%28Peine%29_IMG_9318.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_zu_Berkum_(Peine)_IMG_9318.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1750,
+    "wikidata": "https://www.wikidata.org/wiki/Q102741384",
+    "localized": {
+     "en": {
+      "built": "apse 13th century, rebuilt mid-18th century"
+     },
+     "de": {
+      "built": "Apsis 13. Jahrhundert, Umbau Mitte des 18. Jahrhunderts"
+     }
+    }
+   }
+  },
+  {
+   "id": "michaelskirche-schwicheldt",
+   "name": "Michaelskirche",
+   "names": {
+    "en": "St. Michael's Church"
+   },
+   "category": "church",
+   "latitude": 52.307591,
+   "longitude": 10.153211,
+   "radius": 35,
+   "district": "Schwicheldt",
+   "wikidata": "Q100777532",
+   "entry": {
+    "en": {
+     "title": "Michaelskirche (Schwicheldt)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Michaelskirche_(Schwicheldt)",
+     "text": "St. Michael's in Schwicheldt is a hall church with a west tower. The rubble-stone tower was built in 1185 – the year Schwicheldt became a parish of its own – and raised by a belfry in the first half of the 14th century. The Gothic Revival nave was built to designs by Karl Emanuel Müller of Brunswick and consecrated in 1843; Count Hilmar von Oberg, owner of the manor in Schwicheldt, paid part of its cost. Since 2001 the church has borne the name of the archangel Michael.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kirche_in_Schwicheldt_%28Peine%29_IMG_5117.jpg/960px-Kirche_in_Schwicheldt_%28Peine%29_IMG_5117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirche_in_Schwicheldt_(Peine)_IMG_5117.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Michaelskirche (Schwicheldt)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Michaelskirche_(Schwicheldt)",
+     "text": "Die evangelisch-lutherische denkmalgeschützte Michaelskirche steht in Schwicheldt, einem Dorf und Ortsteil der Stadt Peine im Landkreis Peine in Niedersachsen. Die Kirchengemeinde gehört zum Kirchengemeindeverband Berkum-Handorf-Rosenthal-Schwicheldt im Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kirche_in_Schwicheldt_%28Peine%29_IMG_5117.jpg/960px-Kirche_in_Schwicheldt_%28Peine%29_IMG_5117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirche_in_Schwicheldt_(Peine)_IMG_5117.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1843,
+    "wikidata": "https://www.wikidata.org/wiki/Q100777532",
+    "localized": {
+     "en": {
+      "built": "tower 1185, nave 1843",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "architects": [
+       "Karl Emanuel Müller"
+      ]
+     },
+     "de": {
+      "built": "Turm 1185, Langhaus 1843",
+      "styles": [
+       "Neugotik"
+      ],
+      "architects": [
+       "Karl Emanuel Müller"
+      ],
+      "history": "1837 ersuchte die Gemeinde das Landeskirchenamt Hannover um die Erlaubnis, eine neue Kirche zu bauen. 1838 wurde die Erlaubnis erteilt. Einen Teil der Baukosten übernahm Hilmar Ludwig Wilhelm Graf von Oberg, Besitzer des Gutshofes in Schwicheldt. Die Pläne für den Neubau der neugotischen Kirche entwarf der Architekt Karl Emanuel Müller aus Braunschweig. Der mittelalterliche Kirchturm aus Bruchsteinen blieb erhalten. Im September 1843 wurde die neue Kirche eingeweiht. Sie erhielt im September 2001 den Namen des Erzengels Michael."
+     }
+    }
+   }
+  },
+  {
+   "id": "st-georg-schmedenstedt",
+   "name": "St. Georg",
+   "names": {
+    "en": "St. George's Church"
+   },
+   "category": "church",
+   "latitude": 52.27572,
+   "longitude": 10.28758,
+   "radius": 35,
+   "district": "Schmedenstedt",
+   "wikidata": "Q100673436",
+   "entry": {
+    "en": {
+     "title": "St. Georg (Schmedenstedt)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/St._Georg_(Schmedenstedt)",
+     "text": "St. George's is the Lutheran church of Schmedenstedt, a village first recorded in 1166 and for a time the seat of an archdeaconry of the Diocese of Hildesheim.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/St.Georgskirche_IMG_3386.jpg/960px-St.Georgskirche_IMG_3386.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Georgskirche_IMG_3386.jpg",
+      "artist": "losch",
+      "license": "Attribution"
+     }
+    },
+    "de": {
+     "title": "St. Georg (Schmedenstedt)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/St._Georg_(Schmedenstedt)",
+     "text": "Die evangelisch-lutherische denkmalgeschützte Kirche St. Georg steht in Schmedenstedt, einem Dorf und Ortsteil der Stadt Peine im Landkreis Peine in Niedersachsen. Die Kirchengemeinde gehört zum Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/St.Georgskirche_IMG_3386.jpg/960px-St.Georgskirche_IMG_3386.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Georgskirche_IMG_3386.jpg",
+      "artist": "losch",
+      "license": "Attribution"
+     }
+    }
+   },
+   "facts": {
+    "wikidata": "https://www.wikidata.org/wiki/Q100673436"
+   }
+  },
+  {
+   "id": "johanniskirche-dungelbeck",
+   "name": "Johanniskirche",
+   "names": {
+    "en": "St. John's Church"
+   },
+   "category": "church",
+   "latitude": 52.296574,
+   "longitude": 10.27164,
+   "radius": 30,
+   "district": "Dungelbeck",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Dungelbeck",
+     "text": "St. John's in Dungelbeck is a hall church with a polygonal apse and a west tower. Nave and apse were built of brick in 1894; the rendered Romanesque west tower probably dates from the second half of the 12th century. Dungelbeck is one of the oldest settlements in the district of Peine, first recorded in 1053.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/St.Johannis-Kirche_in_Dungelbeck_%28Peine%29_IMG_4828.jpg/960px-St.Johannis-Kirche_in_Dungelbeck_%28Peine%29_IMG_4828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Johannis-Kirche_in_Dungelbeck_(Peine)_IMG_4828.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Dungelbeck",
+     "text": "Die Johanniskirche in Dungelbeck ist eine Saalkirche mit polygonaler Apsis und Westturm. Langhaus und Apsis wurden 1894 in Ziegelbauweise errichtet; der verputzte romanische Westturm stammt wohl aus der zweiten Hälfte des 12. Jahrhunderts. Dungelbeck gehört zu den ältesten Siedlungen im Landkreis Peine und wird 1053 erstmals urkundlich erwähnt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/St.Johannis-Kirche_in_Dungelbeck_%28Peine%29_IMG_4828.jpg/960px-St.Johannis-Kirche_in_Dungelbeck_%28Peine%29_IMG_4828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Johannis-Kirche_in_Dungelbeck_(Peine)_IMG_4828.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1894,
+    "localized": {
+     "en": {
+      "built": "1894, Romanesque tower 12th century"
+     },
+     "de": {
+      "built": "1894, romanischer Turm 12. Jahrhundert"
+     }
+    }
+   }
+  },
+  {
+   "id": "heilig-kreuz-dungelbeck",
+   "name": "Heilig Kreuz",
+   "names": {
+    "en": "Holy Cross Church"
+   },
+   "category": "church",
+   "latitude": 52.28953,
+   "longitude": 10.27822,
+   "radius": 35,
+   "district": "Dungelbeck",
+   "wikidata": "Q17123643",
+   "entry": {
+    "en": {
+     "title": "Heilig Kreuz (Dungelbeck)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Heilig_Kreuz_(Dungelbeck)",
+     "text": "Holy Cross is the Catholic church of Dungelbeck. It stands on the Escheberg, about 400 metres outside the village on the road to Schmedenstedt, where the parish – founded around 1960, when refugees and expellees had greatly increased the number of Catholics – first worshipped in the hall of a forest inn. It bought the inn's buildings and built the church in 1969–70 to designs by Josef Fehlig. It belongs to the parish of the Holy Angels in Peine.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Dungelbeck_Kirche_kath.jpg/960px-Dungelbeck_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dungelbeck_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    },
+    "de": {
+     "title": "Heilig Kreuz (Dungelbeck)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Heilig_Kreuz_(Dungelbeck)",
+     "text": "Die Kirche Heilig Kreuz ist die katholische Kirche in Dungelbeck, einem Stadtteil der Kreisstadt Peine in Niedersachsen. Sie gehört zur Pfarrgemeinde „Zu den heiligen Engeln“ mit Sitz in Peine, im Dekanat Braunschweig des Bistums Hildesheim. Die nach dem Kreuz Jesu benannte Kirche befindet sich am Escheberg, etwa 400 Meter außerhalb des Ortes, an der Bundesstraße 65 in Richtung Schmedenstedt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Dungelbeck_Kirche_kath.jpg/960px-Dungelbeck_Kirche_kath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dungelbeck_Kirche_kath.jpg",
+      "artist": "Kirchenfan",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1969,
+    "wikidata": "https://www.wikidata.org/wiki/Q17123643",
+    "localized": {
+     "en": {
+      "built": "1969–1970",
+      "architects": [
+       "Josef Fehlig"
+      ]
+     },
+     "de": {
+      "built": "1969–1970",
+      "architects": [
+       "Josef Fehlig"
+      ],
+      "history": "Infolge des Zweiten Weltkriegs vergrößerte sich die Zahl der Katholiken in dem seit der Reformation evangelischen Gebiet um Peine durch den Zuzug von Flüchtlingen und Heimatvertriebenen aus den Ostgebieten des Deutschen Reiches erheblich.\n\nUm 1960 wurde, zunächst unter dem Patrozinium „Christkönig“ die Kirchengemeinde gegründet. Ihre Gottesdienste fanden zunächst im Saal der Waldwirtschaft „Escheberg“ statt.\n\nNach Schließung der Gaststätte wurden ihre Gebäude von der Kirche erworben und die heutige Heilig-Kreuz-Kirche erbaut. Der Saal der Waldwirtschaft wurde abgerissen, das ehemalige Gasthaus steht heute noch. Am 27. September 1969 erfolgte die Grundsteinlegung der Kirche, und am 12. Dezember 1970 durch Bischof Heinrich Maria Janssen ihre Konsekration.\n\nSeit dem 1. November 2006 gehört die Kirche zur Pfarrgemeinde „Zu den heiligen Engeln“ in Peine, die selbstständige Pfarrgemeinde „Hl. Kreuz“ in Dungelbeck wurde in diesem Zusammenhang aufgehoben. Bereits in den letzten Jahren vor der Zusammenlegung war die Kirche von Peine aus seelsorglich mitbetreut worden. Ebenfalls seit dem 1. November 2006 gehört die Kirche zum Dekanat Braunschweig. Zuvor gehörte sie zum Dekanat Peine, das zu diesem Zeitpunkt aufgelöst wurde."
+     }
+    }
+   }
+  },
+  {
+   "id": "liebfrauenkirche-woltorf",
+   "name": "Liebfrauenkirche",
+   "names": {
+    "en": "Church of Our Lady"
+   },
+   "category": "church",
+   "latitude": 52.305002,
+   "longitude": 10.31399,
+   "radius": 35,
+   "district": "Woltorf",
+   "wikidata": "Q105761181",
+   "entry": {
+    "en": {
+     "title": "Liebfrauenkirche (Woltorf)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liebfrauenkirche_(Woltorf)",
+     "text": "The Church of Our Lady is the Lutheran church of Woltorf: a brick hall church with sandstone dressings of 1852–54, framed by buttresses with pinnacles and finials and lit by large pointed windows. Its square west tower of rubble stone probably dates from the first half of the 13th century. Until 1941 Woltorf was a divided village: the border between Brunswick and the Prussian province of Hanover ran through it.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Liebfrauen-Kirche_in_Woltorf_%28Peine%29_IMG_7607.jpg/960px-Liebfrauen-Kirche_in_Woltorf_%28Peine%29_IMG_7607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Liebfrauen-Kirche_in_Woltorf_(Peine)_IMG_7607.jpg",
+      "artist": "losch / Losch at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liebfrauenkirche (Woltorf)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liebfrauenkirche_(Woltorf)",
+     "text": "Die evangelisch-lutherische, denkmalgeschützte Liebfrauenkirche steht in Woltorf, einem Stadtteil von Peine im Landkreis Peine in Niedersachsen. Die Kirche gehört zur Emmauskirchengemeinde im Kirchenkreis Peine im Sprengel Hildesheim-Göttingen der Evangelisch-lutherischen Landeskirche Hannovers.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Liebfrauen-Kirche_in_Woltorf_%28Peine%29_IMG_7607.jpg/960px-Liebfrauen-Kirche_in_Woltorf_%28Peine%29_IMG_7607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Liebfrauen-Kirche_in_Woltorf_(Peine)_IMG_7607.jpg",
+      "artist": "losch / Losch at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1852,
+    "wikidata": "https://www.wikidata.org/wiki/Q105761181",
+    "localized": {
+     "en": {
+      "built": "1852–1854, tower 13th century"
+     },
+     "de": {
+      "built": "1852–1854, Turm 13. Jahrhundert"
+     }
+    }
+   }
+  },
+  {
+   "id": "st-marien-handorf",
+   "name": "St.-Marien-Kirche",
+   "names": {
+    "en": "St. Mary's Church"
+   },
+   "category": "church",
+   "latitude": 52.293572,
+   "longitude": 10.210966,
+   "radius": 35,
+   "district": "Handorf",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+     "text": "St. Mary's in Handorf is a cruciform Gothic Revival brick church, built in 1862–65 to designs by the Hanover architect G. Droste. Handorf has been a parish of its own since 1302.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/St.Marien-Kirche_in_Handorf_%28Peine%29_IMG_4863.jpg/960px-St.Marien-Kirche_in_Handorf_%28Peine%29_IMG_4863.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Marien-Kirche_in_Handorf_(Peine)_IMG_4863.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+     "text": "Die St.-Marien-Kirche in Handorf ist eine kreuzförmige neugotische Saalkirche aus Backstein, 1862–1865 nach Plänen des hannoverschen Architekten G. Droste erbaut. Handorf ist seit 1302 eine eigene Pfarre.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/St.Marien-Kirche_in_Handorf_%28Peine%29_IMG_4863.jpg/960px-St.Marien-Kirche_in_Handorf_%28Peine%29_IMG_4863.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.Marien-Kirche_in_Handorf_(Peine)_IMG_4863.jpg",
+      "artist": "Losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1862,
+    "localized": {
+     "en": {
+      "built": "1862–1865",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "architects": [
+       "G. Droste"
+      ]
+     },
+     "de": {
+      "built": "1862–1865",
+      "styles": [
+       "Neugotik"
+      ],
+      "architects": [
+       "G. Droste"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "kapelle-roehrse",
+   "name": "Kapelle Röhrse",
+   "names": {
+    "en": "Röhrse Chapel"
+   },
+   "category": "church",
+   "latitude": 52.363265,
+   "longitude": 10.16951,
+   "radius": 20,
+   "district": "Röhrse",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#R%C3%B6hrse",
+     "text": "The chapel in the centre of Röhrse is a timber-framed building with brick infill on a stone base, with small-paned windows under a hipped roof and a copper ridge turret with a pyramid cap and a weathercock. It was built in 1839; there was probably a chapel here as early as 1534.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/R%C3%B6hrse_Kapelle_02.jpg/960px-R%C3%B6hrse_Kapelle_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6hrse_Kapelle_02.jpg",
+      "artist": "Sebman81",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#R%C3%B6hrse",
+     "text": "Die Kapelle im Ortskern von Röhrse ist ein Fachwerkbau in Ständerbauweise mit Ziegelmauerwerk auf Natursteinsockel, mit Sprossenfenstern unter einem Walmdach; auf dem First sitzt ein Dachreiter aus Kupferblech mit Pyramidenhaube und Wetterhahn. Sie wurde 1839 gebaut; eine Kapelle stand hier vermutlich schon 1534.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/R%C3%B6hrse_Kapelle_02.jpg/960px-R%C3%B6hrse_Kapelle_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6hrse_Kapelle_02.jpg",
+      "artist": "Sebman81",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1839,
+    "localized": {
+     "en": {
+      "built": "1839"
+     },
+     "de": {
+      "built": "1839"
+     }
+    }
+   }
+  },
+  {
+   "id": "kapelle-essinghausen",
+   "name": "Kapelle Essinghausen",
+   "names": {
+    "en": "Essinghausen Chapel"
+   },
+   "category": "church",
+   "latitude": 52.331321,
+   "longitude": 10.277368,
+   "radius": 25,
+   "district": "Essinghausen",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+     "text": "The chapel in the east of Essinghausen is a single-aisled Gothic Revival brick building on a stone base. Pointed windows, each of two lancets with a circle above, articulate its long sides; base, cornices and doorway are of dressed stone, and the recessed choir has a large window with an oculus above. A weathercock crowns its slate-covered polygonal turret. In front of the chapel stands an obelisk to the men of the village killed in the Franco-Prussian War of 1870–71.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kapelle_Essinghausen.jpg/960px-Kapelle_Essinghausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_Essinghausen.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+     "text": "Die Kapelle im Osten von Essinghausen ist ein einschiffiger neugotischer Ziegelbau auf Natursteinsockel. Spitzbogenfenster mit je zwei Lanzetten und einem Kreis gliedern die Längsseiten; Sockel, Gesimse und das Eingangsportal sind aus Naturwerkstein, der eingezogene Chor hat ein großes Fenster mit einem Okulus darüber. Den schiefergedeckten polygonalen Dachreiter krönt ein Wetterhahn. Vor der Kapelle steht ein Obelisk für die Gefallenen des Deutsch-Französischen Krieges 1870/71.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kapelle_Essinghausen.jpg/960px-Kapelle_Essinghausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_Essinghausen.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "localized": {
+     "en": {
+      "styles": [
+       "Gothic Revival"
+      ]
+     },
+     "de": {
+      "styles": [
+       "Neugotik"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "johanniskirche-duttenstedt",
+   "name": "St.-Johannis-Kirche",
+   "names": {
+    "en": "St. John's Church"
+   },
+   "category": "church",
+   "latitude": 52.344985,
+   "longitude": 10.296701,
+   "radius": 35,
+   "district": "Duttenstedt",
+   "wikidata": "Q1267991",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Duttenstedt",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "St. John's (St.-Johannis-Kirche) is the Lutheran church of Duttenstedt. It was built in 1897–98 in Gothic Revival forms, of brick with sandstone reveals and gables: a hall of three bays, continued in the west by a tower with a pointed spire and in the east by a recessed rectangular choir with a large tracery window. It replaced a small village church that bore the year 1677 over its north door and was pulled down in 1897 because it had become unsafe. A communion service about 300 years old came from the old church; its altar, the “Duttenstedt Altar”, a fine example of early Lutheran church art after Flemish models, is kept in the Herzog Anton Ulrich Museum in Braunschweig.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg/960px-St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Johannis-Kirche_in_Duttenstedt_(Peine).jpg",
+      "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Duttenstedt",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "Duttenstedt liegt im altsächsischen Gebiet, das von Karl dem Großen um 800 ins Frankenreich eingegliedert und christianisiert wurde. Über die ältere Kirchengeschichte des Ortes ist nichts bekannt, doch dürfte die Familie von Oberg, die später das Patronatsrecht über die Kirche ausübte und sie als Grablege nutzte, schon im Mittelalter hier eine Eigenkirche besessen haben.\n\nMitte des 16. Jahrhunderts wurde im Herzogtum Braunschweig-Lüneburg die lutherische Reformation eingeführt. Die alte kleine Dorfkirche, die 1897 wegen Baufälligkeit abgerissen wurde, stammte laut einer Jahreszahl am Nordeingang aus dem Jahr 1677. Von ihrer Ausstattung befindet sich ein 300 Jahre altes Abendmahlsgeschirr in der heutigen Kirche. Der Duttenstedter Altar, ein wertvolles Beispiel früher lutherischer Kirchenkunst nach flämischen Vorlagen, wird im Herzog Anton Ulrich-Museum in Braunschweig aufbewahrt.\n\nIn den Jahren 1897/98 wurde die heutige Kirche in neugotischen Formen aus Backstein mit Sandsteinlaibungen und -giebeln erbaut. Die dreijochige Halle wird im Westen von einem spitzhaubengekrönten Turm, im Osten von einem eingezogenen Rechteckchor mit großem Maßwerkfenster fortgesetzt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg/960px-St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Johannis-Kirche_in_Duttenstedt_(Peine).jpg",
+      "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1897,
+    "wikidata": "https://www.wikidata.org/wiki/Q1267991",
+    "localized": {
+     "en": {
+      "built": "1897–1898",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "history": "Duttenstedt was first mentioned in a charter of Emperor Otto II in 973. The von Oberg family, who held jurisdiction in the village from 1387 and owned the manor and the castle before it, later held the patronage of the church and used it as their burial place; they probably had a church of their own here already in the Middle Ages. The Lutheran Reformation came in the middle of the 16th century, under the dukes of Brunswick. Duttenstedt belonged to the district of Braunschweig until it became part of Peine on 1 March 1974. In 1982 the village and its church, with the villagers taking part, were the setting of the science-fiction television film “Im Zeichen des Kreuzes” (In the Sign of the Cross); the church was its central location."
+     },
+     "de": {
+      "built": "1897–1898",
+      "styles": [
+       "Neugotik"
+      ],
+      "history": "Erste Erwähnung fand der Ort in einer Urkunde des Kaiser Otto II. im Jahr 973. Seit 1387 übte die Familie von Oberg die Gerichtsbarkeit in Duttenstedt aus, in deren Besitz sich auch das Rittergut und vorangegangene Burg Duttenstedt befand.\n\nAnlässlich der Gebietsreform wurde Duttenstedt am 1. März 1974 ein Ortsteil der Stadt Peine und mit Essinghausen zur Ortschaft Essinghausen/Duttenstedt zusammengeschlossen. Zuvor gehörte es zum Landkreis Braunschweig.\n\nIm Jahre 1982 wurde in Duttenstedt unter Beteiligung der Einwohnerschaft der Science-Fiction-Fernsehfilm Im Zeichen des Kreuzes gedreht; zentraler Handlungsort war die St. Johannes-Kirche. Der Film enthält auch Luftaufnahmen des Ortes, die von einem Hubschrauber aus gedreht wurden."
+     }
+    }
+   }
+  }
+ ],
+ "achievements": [
+  {
+   "id": "pe-churches",
+   "group": "collections",
+   "symbol": "bell.fill",
+   "title": {
+    "en": "Steeples of Peine",
+    "de": "Kirchtürme von Peine"
+   },
+   "description": {
+    "en": "Every church and chapel: St. James's in the town, the village churches with their medieval towers, and the timber-framed chapels.",
+    "de": "Jede Kirche und Kapelle: St. Jakobi in der Stadt, die Dorfkirchen mit ihren mittelalterlichen Türmen und die Fachwerkkapellen."
+   },
+   "rule": {
+    "categories": [
+     "church"
+    ]
+   }
+  }
+ ]
+}

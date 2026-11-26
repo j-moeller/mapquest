@@ -29,6 +29,12 @@ With --german it also writes the German entries: the German articles' introducti
 
 Overrides (id;German article title, or "-" for none) fix sights whose name is no
 article and whose search finds a neighbouring one (they skip the position check).
+Two optional columns: "section" takes the text from that section of the German
+article instead of its introduction (a village church described in the village's
+article) – "-" for none: the text is written by hand (build_packages.py's
+<city>-manual.json) and the article is the source credited, e.g. a list of
+monuments –, "photo" names the Commons file to show instead of the lead image.
+--place is added to the full-text search (default Berlin).
 """
 import argparse
 import csv
@@ -125,10 +131,13 @@ def pick(sight: dict, titles: list[str], coordinates: dict, redirects: dict, for
     return None
 
 
+PLACE = "Berlin"
+
+
 def search_article(sight: dict):
     """Fallback for names that are not article titles: a full-text search."""
     titles = []
-    for query in (sight["name"], f'{sight["name"]} Berlin'):
+    for query in (sight["name"], f'{sight["name"]} {PLACE}'):
         result = api("de.wikipedia.org", action="query", list="search", srsearch=query, srlimit="8", srnamespace="0")
         titles += [hit["title"] for hit in result["query"]["search"] if hit["title"] not in titles]
         coordinates, redirects = coordinates_of(titles)
@@ -173,6 +182,19 @@ def clean(text: str) -> str:
             break
         result.append(paragraph)
     return "\n\n".join(result)
+
+
+def section_text(title: str, section: str) -> str:
+    """The plain text of one section of a German article (its paragraphs, without subsections)."""
+    data = api("de.wikipedia.org", action="query", titles=title, redirects="1", prop="extracts",
+               explaintext="1", exsectionformat="wiki")
+    text = next((p.get("extract", "") for p in data["query"].get("pages", []) if not p.get("missing")), "")
+    match = re.search(r"^(=+)\s*" + re.escape(section) + r"\s*\1\s*$", text, re.M)
+    if not match:
+        return ""
+    rest = text[match.end():]
+    following = re.search(r"^=+\s*[^=\n]+\s*=+\s*$", rest, re.M)
+    return clean(rest[:following.start()] if following else rest)
 
 
 def photo_name(page: dict) -> str | None:
@@ -224,16 +246,23 @@ def main():
     parser.add_argument("--aliases", type=pathlib.Path, help="the sight list with aliases (id;…;aliases), e.g. berlin_sights.csv")
     parser.add_argument("--german", type=pathlib.Path,
                         help="also write the German entries (the German introductions; English where there is no German article)")
+    parser.add_argument("--place", default="Berlin", help="added to the full-text search for sights (default Berlin)")
     args = parser.parse_args()
-    global CACHE
+    global CACHE, PLACE
+    PLACE = args.place
     if args.cache:
         args.cache.mkdir(parents=True, exist_ok=True)
         CACHE = args.cache
     sights = json.loads(args.sights.read_text(encoding="utf-8"))["sights"]
-    overrides = {}
+    overrides, sections, photos = {}, {}, {}
     if args.overrides and args.overrides.exists():
         with open(args.overrides, encoding="utf-8") as f:
-            overrides = {row["id"]: row["article"] for row in csv.DictReader(f, delimiter=";")}
+            for row in csv.DictReader(f, delimiter=";"):
+                overrides[row["id"]] = row["article"]
+                if (row.get("section") or "").strip():
+                    sections[row["id"]] = row["section"].strip()
+                if (row.get("photo") or "").strip():
+                    photos[row["id"]] = row["photo"].strip()
     aliases = {}
     if args.aliases and args.aliases.exists():
         with open(args.aliases, encoding="utf-8") as f:
@@ -277,7 +306,7 @@ def main():
                      exintro="1", explaintext="1", exlimit="20", piprop="name", pilimit="50", inprop="url")
 
     # 5. Photos (German lead image first: German Wikipedia only uses free images).
-    image_names = set()
+    image_names = set(photos.values())
     for sight_id, (title, _) in matches.items():
         for page in (de_pages.get(title), en_pages.get(en_titles.get(sight_id, ""))):
             if page and photo_name(page):
@@ -295,15 +324,21 @@ def main():
         # English, unless its introduction is a stub next to a much longer German one.
         en_text = clean(en.get("extract", "")) if en else ""
         de_text = clean(de.get("extract", "")) if de else ""
+        by_hand = sections.get(sight["id"]) == "-"
+        if sight["id"] in sections and de:
+            # A section of the German article describes it (the English article, if any, is about something else).
+            de_text = "" if by_hand else section_text(title, sections[sight["id"]])
+            en, en_text = None, ""
         stub = len(en_text) < 200 and len(de_text) > 2 * len(en_text)
         source = en if en_text and not stub else de
-        text = clean(source.get("extract", "")) if source else ""
-        if not text:
+        text = (de_text if source is de else en_text) if source else ""
+        if not text and not by_hand:
             missing.append(sight["id"])
             continue
-        image = None
-        for page in (de, en):
-            if page and photo_name(page) in images:
+        image = images.get(photos[sight["id"]]) if sight["id"] in photos else None
+        # From a section (or by hand), the article is about something else: only a named photo.
+        for page in (de, en) if sight["id"] not in sections else ():
+            if image is None and page and photo_name(page) in images:
                 image = images[photo_name(page)]
                 break
         entries[sight["id"]] = {

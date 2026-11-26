@@ -1,0 +1,2360 @@
+{
+ "format": "mapquest-sights",
+ "formatVersion": 1,
+ "id": "mapquest.peine",
+ "version": "2026.11.26",
+ "title": {
+  "en": "Peine",
+  "de": "Peine"
+ },
+ "summary": {
+  "en": "Peine and its villages: the castle hill and the old town, St. James's and the village churches, manors, old borders and the steel of the \"Peiner Träger\" – with history from Peine's castle lords and the bishops of Hildesheim to Lower Saxony, achievements and places of remembrance.",
+  "de": "Peine und seine Dörfer: Burgberg und Altstadt, St. Jakobi und die Dorfkirchen, Güter, alte Grenzen und der Stahl der „Peiner Träger“ – mit Geschichte von den Burgherren und den Hildesheimer Bischöfen bis Niedersachsen, Erfolgen und Gedenkorten."
+ },
+ "publisher": "MapQuest",
+ "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
+ "language": "de",
+ "region": {
+  "id": "peine",
+  "name": {
+   "en": "Peine"
+  },
+  "bounds": {
+   "south": 52.258,
+   "west": 10.1177,
+   "north": 52.3745,
+   "east": 10.3479
+  }
+ },
+ "includes": [
+  "mapquest.peine.duttenstedt",
+  "mapquest.peine.churches",
+  "mapquest.peine.remembrance"
+ ],
+ "chronicles": [
+  {
+   "id": "peine",
+   "name": {
+    "en": "Peine"
+   },
+   "eras": [
+    {
+     "id": "pe-lordship",
+     "name": {
+      "de": "Burg und Herrschaft Peine",
+      "en": "Peine Castle and its lords"
+     },
+     "years": {
+      "en": "1130–1260"
+     },
+     "start": "1130-01",
+     "monarchy": true,
+     "summary": {
+      "en": "A castle, probably guarding a ford of the Fuhse; its lords are recorded from 1130. Around 1220 Gunzelin von Wolfenbüttel founds the town south of the castle, which receives town rights in 1223.",
+      "de": "Eine Burg, die wohl eine Furt der Fuhse schützt; ihre Herren sind seit 1130 bezeugt. Um 1220 gründet Gunzelin von Wolfenbüttel südlich der Burg die Stadt, die 1223 Stadtrecht erhält."
+     }
+    },
+    {
+     "id": "pe-hildesheim",
+     "name": {
+      "de": "Hochstift Hildesheim",
+      "en": "Prince-Bishopric of Hildesheim"
+     },
+     "years": {
+      "en": "1260–1802"
+     },
+     "start": "1260-01",
+     "monarchy": true,
+     "summary": {
+      "en": "From 1260 castle, town and county belong to the bishops of Hildesheim. The castle becomes the seat of their Amt Peine, in the 17th century a fortress; until 1428 Peine mints the bishopric's coins.",
+      "de": "Ab 1260 gehören Burg, Stadt und Grafschaft den Bischöfen von Hildesheim. Die Burg wird Sitz ihres Amtes Peine, im 17. Jahrhundert eine Festung; bis 1428 prägt Peine die Münzen des Hochstifts."
+     }
+    },
+    {
+     "id": "pe-prussia-early",
+     "name": {
+      "de": "Preußen",
+      "en": "Prussia"
+     },
+     "years": {
+      "en": "1802–1807"
+     },
+     "start": "1802-08",
+     "monarchy": true,
+     "summary": {
+      "en": "The prince-bishopric is secularised: Peine comes to Prussia.",
+      "de": "Das Hochstift wird säkularisiert: Peine kommt an Preußen."
+     }
+    },
+    {
+     "id": "pe-westphalia",
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "years": {
+      "en": "1807–1813"
+     },
+     "start": "1807-08",
+     "monarchy": true,
+     "summary": {
+      "en": "Napoleon makes his brother Jérôme king of a new Kingdom of Westphalia, Peine included.",
+      "de": "Napoleon macht seinen Bruder Jérôme zum König eines neuen Königreichs Westphalen, zu dem auch Peine gehört."
+     }
+    },
+    {
+     "id": "pe-hanover",
+     "name": {
+      "de": "Königreich Hannover",
+      "en": "Kingdom of Hanover"
+     },
+     "years": {
+      "en": "1813–1866"
+     },
+     "start": "1813-11",
+     "monarchy": true,
+     "summary": {
+      "en": "After Napoleon's defeat Peine comes to Hanover – a kingdom from 1814 –, for good in 1815. In 1858 Gerhard Lucas Meyer founds the Ilseder Hütte, based in Peine: the start of Peine's steel.",
+      "de": "Nach Napoleons Niederlage kommt Peine an Hannover – ab 1814 ein Königreich –, endgültig 1815. 1858 gründet Gerhard Lucas Meyer die Ilseder Hütte mit Sitz in Peine: der Anfang des Peiner Stahls."
+     }
+    },
+    {
+     "id": "pe-prussia",
+     "name": {
+      "de": "Königreich Preußen",
+      "en": "Kingdom of Prussia"
+     },
+     "years": {
+      "en": "1866–1871"
+     },
+     "start": "1866-09",
+     "monarchy": true,
+     "summary": {
+      "en": "Prussia annexes the Kingdom of Hanover; Peine becomes part of the Prussian Province of Hanover.",
+      "de": "Preußen annektiert das Königreich Hannover; Peine gehört nun zur preußischen Provinz Hannover."
+     }
+    },
+    {
+     "id": "pe-empire",
+     "name": {
+      "de": "Deutsches Kaiserreich",
+      "en": "German Empire"
+     },
+     "years": {
+      "en": "1871–1918"
+     },
+     "start": "1871-01",
+     "monarchy": true,
+     "summary": {
+      "en": "Peine grows with its steel: the rolling mill founded in 1872 makes the heavy girders known as \"Peiner Träger\". In 1885 the town becomes the seat of the new district of Peine.",
+      "de": "Peine wächst mit seinem Stahl: Das 1872 gegründete Walzwerk stellt die schweren Träger her, die als „Peiner Träger“ bekannt werden. 1885 wird die Stadt Sitz des neuen Kreises Peine."
+     }
+    },
+    {
+     "id": "pe-weimar",
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The Kaiser abdicates; Peine is a town of steelworkers in the Free State of Prussia, part of the Weimar Republic.",
+      "de": "Der Kaiser dankt ab; Peine ist eine Stadt der Stahlarbeiter im Freistaat Preußen, Teil der Weimarer Republik."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "pe-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazi dictatorship persecutes Peine's Jews; their synagogue is destroyed in 1938. From 1939 an iron ore mine is sunk at Telgte; from 1943 it mines ore for the war.",
+      "de": "Die NS-Diktatur verfolgt die Peiner Juden; ihre Synagoge wird 1938 zerstört. Ab 1939 wird in Telgte ein Eisenerzbergwerk abgeteuft, ab 1943 fördert es Erz für den Krieg."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "pe-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "years": {
+      "en": "1945–1946"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "On 10 April 1945 Peine surrenders to the advancing US Army and is spared further shelling; it then lies in the British zone.",
+      "de": "Am 10. April 1945 ergibt sich Peine der vorrückenden US-Armee und bleibt so von weiterem Beschuss verschont; danach liegt es in der britischen Zone."
+     }
+    },
+    {
+     "id": "pe-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "Peine in Lower Saxony. In 1974 the villages around it become part of the town, among them Duttenstedt and Essinghausen.",
+      "de": "Peine in Niedersachsen. 1974 werden die Dörfer ringsum Teil der Stadt, darunter Duttenstedt und Essinghausen."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "pe-lordship",
+     "name": "Herren von Peine",
+     "names": {
+      "en": "Lords of Peine"
+     },
+     "start": "1130-01",
+     "title": {
+      "de": "Ministerialen, Herren der Burg",
+      "en": "Ministeriales, lords of the castle"
+     },
+     "reign": {
+      "de": "ab 1130 bezeugt",
+      "en": "recorded from 1130"
+     }
+    },
+    {
+     "era": "pe-lordship",
+     "name": "Gunzelin von Wolfenbüttel",
+     "start": "1201-01",
+     "title": {
+      "de": "Truchsess Kaiser Ottos IV., Herr von Peine",
+      "en": "Seneschal of Emperor Otto IV, lord of Peine"
+     },
+     "reign": {
+      "de": "um 1200–1260",
+      "en": "c. 1200–1260"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Otto I. von Braunschweig-Lüneburg",
+     "names": {
+      "en": "Otto I of Brunswick-Lüneburg"
+     },
+     "start": "1260-01",
+     "title": {
+      "de": "Bischof von Hildesheim",
+      "en": "Bishop of Hildesheim"
+     },
+     "reign": {
+      "en": "1260–1279"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Fürstbischöfe von Hildesheim",
+     "names": {
+      "en": "Prince-bishops of Hildesheim"
+     },
+     "start": "1279-07",
+     "title": {
+      "de": "Landesherren des Hochstifts",
+      "en": "Rulers of the prince-bishopric"
+     },
+     "reign": {
+      "en": "1279–1802"
+     }
+    },
+    {
+     "era": "pe-prussia-early",
+     "name": "Friedrich Wilhelm III.",
+     "names": {
+      "en": "Frederick William III"
+     },
+     "start": "1802-08",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1797–1840"
+     }
+    },
+    {
+     "era": "pe-westphalia",
+     "name": "Jérôme Bonaparte",
+     "start": "1807-08",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     },
+     "reign": {
+      "en": "1807–1813"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg III.",
+     "names": {
+      "en": "George III"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "König von Großbritannien, ab 1814 König von Hannover",
+      "en": "King of Great Britain, from 1814 King of Hanover"
+     },
+     "reign": {
+      "en": "1760–1820"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg IV.",
+     "names": {
+      "en": "George IV"
+     },
+     "start": "1820-01",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1820–1830"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Wilhelm IV.",
+     "names": {
+      "en": "William IV"
+     },
+     "start": "1830-06",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1830–1837"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "start": "1837-06",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1837–1851"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg V.",
+     "names": {
+      "en": "George V"
+     },
+     "start": "1851-11",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1851–1866"
+     }
+    },
+    {
+     "era": "pe-prussia",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "start": "1866-09",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1861–1888"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "reign": {
+      "en": "1871–1888"
+     },
+     "start": "1871-01",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Friedrich III.",
+     "names": {
+      "en": "Frederick III"
+     },
+     "reign": {
+      "en": "1888"
+     },
+     "start": "1888-03",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm II.",
+     "names": {
+      "en": "Wilhelm II"
+     },
+     "reign": {
+      "en": "1888–1918"
+     },
+     "start": "1888-06",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Friedrich Ebert",
+     "reign": {
+      "en": "1918–1925"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Paul von Hindenburg",
+     "reign": {
+      "en": "1925–1934"
+     },
+     "start": "1925-05",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-nazi",
+     "name": "Adolf Hitler",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-01",
+     "title": {
+      "de": "Reichskanzler und Diktator",
+      "en": "Reich Chancellor and dictator"
+     }
+    },
+    {
+     "era": "pe-occupation",
+     "name": "Alliierte Militärregierung",
+     "names": {
+      "en": "Allied military government"
+     },
+     "start": "1945-04",
+     "title": {
+      "de": "Besatzungsmacht, erst US-amerikanisch, dann britisch",
+      "en": "Occupying power, first American, then British"
+     },
+     "reign": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braunschweiger-land",
+   "name": {
+    "de": "Braunschweiger Land",
+    "en": "Brunswick countryside"
+   },
+   "eras": [
+    {
+     "id": "bsl-westphalia",
+     "monarchy": true,
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "start": "1806-11",
+     "summary": {
+      "en": "Napoleon ends the duchy of Brunswick; its villages belong to the Kingdom of Westphalia under his brother Jérôme.",
+      "de": "Napoleon beendet das Herzogtum Braunschweig; seine Dörfer gehören zum Königreich Westphalen unter seinem Bruder Jérôme."
+     },
+     "years": {
+      "en": "1806–1813"
+     }
+    },
+    {
+     "id": "bsl-duchy",
+     "monarchy": true,
+     "name": {
+      "de": "Herzogtum Braunschweig",
+      "en": "Duchy of Brunswick"
+     },
+     "start": "1813-11",
+     "summary": {
+      "en": "The Duchy of Brunswick is restored. Duttenstedt, Essinghausen and the Brunswick part of Woltorf belong to it – around 1850 to its Amt Vechelde, later to the district of Braunschweig: border villages next to Hanoverian, from 1866 Prussian, Peine.",
+      "de": "Das Herzogtum Braunschweig wird wiederhergestellt. Duttenstedt, Essinghausen und der braunschweigische Teil Woltorfs gehören dazu – um 1850 zu seinem Amt Vechelde, später zum Kreis Braunschweig: Grenzdörfer neben dem hannoverschen, ab 1866 preußischen Peine."
+     },
+     "years": {
+      "en": "1813–1918"
+     }
+    },
+    {
+     "id": "bsl-free-state",
+     "name": {
+      "de": "Freistaat Braunschweig",
+      "en": "Free State of Brunswick"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The duke abdicates; the villages belong to the Free State of Brunswick.",
+      "de": "Der Herzog dankt ab; die Dörfer gehören zum Freistaat Braunschweig."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "bsl-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazis rule the state of Brunswick from 1933; their dictatorship ends in war and destruction.",
+      "de": "Die Nationalsozialisten regieren das Land Braunschweig ab 1933; ihre Diktatur endet in Krieg und Zerstörung."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "bsl-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "American, then British troops occupy the region.",
+      "de": "Amerikanische, dann britische Truppen besetzen die Region."
+     },
+     "years": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "id": "bsl-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "The district of Braunschweig in Lower Saxony; on 1 March 1974 Duttenstedt and Essinghausen become part of the town of Peine.",
+      "de": "Der Landkreis Braunschweig in Niedersachsen; am 1. März 1974 werden Duttenstedt und Essinghausen Teil der Stadt Peine."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "bsl-westphalia",
+     "name": "Jérôme Bonaparte",
+     "reign": {
+      "en": "1807–1813"
+     },
+     "start": "1806-11",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Friedrich Wilhelm, der Schwarze Herzog",
+     "names": {
+      "en": "Frederick William, the Black Duke"
+     },
+     "reign": {
+      "en": "1813–1815"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Karl II.",
+     "names": {
+      "en": "Charles II"
+     },
+     "reign": {
+      "en": "1815–1830"
+     },
+     "start": "1815-07",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Wilhelm",
+     "names": {
+      "en": "William"
+     },
+     "reign": {
+      "en": "1830–1884"
+     },
+     "start": "1830-09",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Albrecht von Preußen",
+     "names": {
+      "en": "Albert of Prussia"
+     },
+     "reign": {
+      "en": "1885–1906"
+     },
+     "start": "1885-10",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Johann Albrecht zu Mecklenburg",
+     "names": {
+      "en": "John Albert of Mecklenburg"
+     },
+     "reign": {
+      "en": "1907–1913"
+     },
+     "start": "1907-06",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "reign": {
+      "en": "1913–1918"
+     },
+     "start": "1913-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-free-state",
+     "name": "Ministerpräsidenten des Freistaats",
+     "names": {
+      "en": "Minister-presidents of the Free State"
+     },
+     "reign": {
+      "en": "1918–1933"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Chefs der Landesregierung",
+      "en": "Heads of the state government"
+     }
+    },
+    {
+     "era": "bsl-nazi",
+     "name": "Dietrich Klagges",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-05",
+     "title": {
+      "de": "Ministerpräsident des Landes Braunschweig (NSDAP)",
+      "en": "Minister-President of Brunswick (NSDAP)"
+     }
+    },
+    {
+     "era": "bsl-occupation",
+     "name": "Britische Militärregierung",
+     "names": {
+      "en": "British military government"
+     },
+     "reign": {
+      "en": "1945–1946"
+     },
+     "start": "1945-05",
+     "title": {
+      "de": "Besatzungsmacht",
+      "en": "Occupying power"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "id": "altes-rathaus-peine",
+   "name": "Altes Rathaus",
+   "names": {
+    "en": "Old Town Hall"
+   },
+   "category": "government",
+   "latitude": 52.323075,
+   "longitude": 10.226073,
+   "radius": 30,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Old Town Hall on the market square is a two-storey timber-framed building with a solid main façade towards the market. The rendered façade, with sandstone dressings, projecting side bays and an attic, bears the inscription “Anno 1876” in the panels of its crown; the weather vane is dated 1872. An octagonal lantern with a carillon sits on the low hipped roof.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Peine_Altes_Rathaus_2010.jpg/960px-Peine_Altes_Rathaus_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Das Alte Rathaus am Markt ist ein zweigeschossiger Fachwerkbau mit massiver Hauptfassade zum Markt. Die verputzte Fassade mit Sandsteingliederungen, Seitenrisaliten und einer Attika trägt in den Brüstungsfeldern der Bekrönung die Inschrift „Anno 1876“; die Wetterfahne ist auf 1872 datiert. Auf dem flachen Walmdach sitzt eine achteckige Laterne mit Glockenspiel.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Peine_Altes_Rathaus_2010.jpg/960px-Peine_Altes_Rathaus_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1876,
+    "localized": {
+     "en": {
+      "built": "inscribed 1876"
+     },
+     "de": {
+      "built": "Inschrift 1876"
+     }
+    }
+   }
+  },
+  {
+   "id": "burg-peine",
+   "name": "Burg Peine",
+   "names": {
+    "en": "Peine Castle"
+   },
+   "category": "palace",
+   "latitude": 52.323727,
+   "longitude": 10.223819,
+   "radius": 60,
+   "district": "Kernstadt",
+   "wikidata": "Q19969738",
+   "entry": {
+    "en": {
+     "title": "Burg Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Burg_Peine",
+     "text": "Peine Castle, probably built in the 12th century to guard a ford of the Fuhse, was turned into a fortress in the 17th century. After it had fallen into decay, its buildings were pulled down in the early 19th century to make way for administrative buildings, so only a few remains survive: parts of the curtain wall, the foundations of the gatehouse, the vaulted casemates of around 1659/60 and the two-arched bridge over the moat. Since 2000 its reshaped ramparts and moats have been a park, the Burgpark.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg/960px-Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg",
+      "artist": "Axel Hindemith",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    },
+    "de": {
+     "title": "Burg Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Burg_Peine",
+     "text": "Die Burg Peine war eine etwa im 12. Jahrhundert erbaute Burganlage in Peine im heutigen Niedersachsen, die im 17. Jahrhundert zur Festung ausgebaut wurde. Nach Verfall wurden die Burggebäude Anfang des 19. Jahrhunderts zur Errichtung von Verwaltungsbauten abgerissen, so dass sich von Burg und Festung nur wenige bauliche Reste erhalten haben. Seit dem Jahre 2000 dienen umgestaltete Wälle und Gräben als Parkanlage.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg/960px-Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg",
+      "artist": "Axel Hindemith",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1130,
+    "wikidata": "https://www.wikidata.org/wiki/Q19969738",
+    "localized": {
+     "en": {
+      "built": "12th century, fortress c. 1660",
+      "history": "The castle, which probably guarded a ford of the Fuhse, is thought to date from the 12th century. It is known first through Berthold of Peine, who witnessed a charter of the later Emperor Lothair III at Brunswick in 1130 – probably a ministerialis, and perhaps the castle's builder. His son Ludolf appears in a charter of Henry the Lion in 1154. After Henry's fall Ludolf, or his son of the same name, went over to the Hohenstaufen; Henry later stormed the castles of his disloyal followers, Peine among them, around 1193, and Ludolf rebuilt it as early as 1194. Around 1220 Gunzelin von Wolfenbüttel founded the town south of the castle; from 1260 castle, town and county belonged to the bishops of Hildesheim, and the castle became the seat of their Amt Peine."
+     },
+     "de": {
+      "built": "12. Jahrhundert, Festung um 1660",
+      "history": "Die Entstehung der Burg, die wahrscheinlich eine Furt an der Fuhse schützte, wird im 12. Jahrhundert vermutet. Eine historische Überlieferung liegt nur durch die Nennung eines Berthold von Peine im Jahr 1130 vor, der eine durch den späteren Kaiser Lothar III. auf dem Reichstag in Braunschweig erlassene Urkunde als Zeuge bestätigte. Wahrscheinlich handelte es sich bei Berthold von Peine um einen Ministerialen, der auch als Erbauer der Burg Peine in Betracht kommt. Sein Sohn Ludolf wird 1154 in einer Urkunde Heinrichs des Löwen erwähnt. Nach Heinrichs Fall schloss sich Ludolf oder sein gleichnamiger Sohn den Staufern an. Später stürmte Heinrich die Burgen seiner abgefallenen Gefolgsleute, darunter die Burg Peine um 1193. Bereits 1194 baute Ludolf seine zerstörte Burg wieder auf."
+     }
+    }
+   }
+  },
+  {
+   "id": "amtsgericht-peine",
+   "name": "Amtsgericht Peine",
+   "names": {
+    "en": "Peine District Court"
+   },
+   "category": "government",
+   "latitude": 52.32407,
+   "longitude": 10.223476,
+   "radius": 35,
+   "district": "Kernstadt",
+   "wikidata": "Q480956",
+   "entry": {
+    "en": {
+     "title": "Amtsgericht Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Amtsgericht_Peine",
+     "text": "Peine's district court (Amtsgericht) sits on the site of the old castle, the Amthof. Its main building of 1895 is a three-storey rendered building with brick dressings and a central projection, joined to a prison wing in the same style; next to it stands the older court building of around 1820, a single-storey rendered building with a central projection and a flight of steps. The court is one of eight in the district of the regional court of Hildesheim.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg/960px-Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg",
+      "artist": "Axel Hindemith",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    },
+    "de": {
+     "title": "Amtsgericht Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Amtsgericht_Peine",
+     "text": "Das Amtsgericht Peine ist eines von acht Amtsgerichten im Bezirk des Landgerichtes Hildesheim. Es hat seinen Sitz in Peine in Niedersachsen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg/960px-Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Burg_Peine_Wassergraben_Br%C3%BCcke_Kasematte_Escarpe.jpg",
+      "artist": "Axel Hindemith",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1895,
+    "wikidata": "https://www.wikidata.org/wiki/Q480956",
+    "localized": {
+     "en": {
+      "built": "1895"
+     },
+     "de": {
+      "built": "1895",
+      "history": "Nach der Revolution von 1848 wurden im Königreich Hannover die Rechtsprechung von der Verwaltung getrennt und die Patrimonialgerichtsbarkeit abgeschafft.\n\nDas Amtsgericht wurde daraufhin mit der Verordnung vom 7. August 1852 die Bildung der Amtsgerichte und unteren Verwaltungsbehörden betreffend als königlich hannoversches Amtsgericht gegründet.\n\nEs umfasste das Amt Peine, das Amt Hohenhameln zu Peine und die Stadt Peine.\n\nDas Amtsgericht war dem Obergericht Hildesheim untergeordnet. 1859 wurde das Amtsgericht Steinbrück aufgelöst und die Gemeinden Groß Lafferde, Klein Lafferde und Lengede aus dessen Sprengel kamen zum Amtsgericht Peine.\n\nMit der Annexion Hannovers durch Preußen wurde es zu einem preußischen Amtsgericht in der Provinz Hannover.\n\nSein Gerichtsbezirk umfasste ab der Neuordnung aufgrund der Reichsjustizgesetze 1879 Stadt und Amt Peine. Es war nun dem Landgericht Hildesheim nachgeordnet. Am Gericht bestanden 1880 zwei Richterstellen. Das Amtsgericht war damit ein mittelgroßes Amtsgericht im Landgerichtsbezirk."
+     }
+    }
+   }
+  },
+  {
+   "id": "weinhandlung-euling",
+   "name": "Weinhandlung Euling",
+   "names": {
+    "en": "Euling Wine Merchant's"
+   },
+   "category": "landmark",
+   "latitude": 52.323701,
+   "longitude": 10.224611,
+   "radius": 25,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller."
+    }
+   },
+   "facts": {
+    "year": 1929,
+    "localized": {
+     "en": {
+      "built": "1929",
+      "styles": [
+       "Art Deco"
+      ],
+      "architects": [
+       "Anton van Norden"
+      ]
+     },
+     "de": {
+      "built": "1929",
+      "styles": [
+       "Art déco"
+      ],
+      "architects": [
+       "Anton van Norden"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "kreismuseum-peine",
+   "name": "Kreismuseum Peine",
+   "names": {
+    "en": "Peine District Museum"
+   },
+   "category": "museum",
+   "latitude": 52.324858,
+   "longitude": 10.225402,
+   "radius": 30,
+   "district": "Kernstadt",
+   "wikidata": "Q76636468",
+   "entry": {
+    "en": {
+     "title": "Kreismuseum Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Kreismuseum_Peine",
+     "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste."
+    },
+    "de": {
+     "title": "Kreismuseum Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Kreismuseum_Peine",
+     "text": "Das Kreismuseum Peine, anfangs auch Heimatmuseum des Landkreises Peine, ist ein Museum für Heimatkunde und Alltagskultur des Landkreises Peine."
+    }
+   },
+   "facts": {
+    "wikidata": "https://www.wikidata.org/wiki/Q76636468",
+    "localized": {
+     "en": {
+      "opened": "1988"
+     },
+     "de": {
+      "opened": "1988",
+      "history": "Nachdem in den Jahren zuvor schon Schätze aus dem Stadtarchiv und Magazin in den Korridoren des Kreishauses Peine ausgestellt wurden, wurde zum 100-jährigen Jubiläum des Landkreises Peine 1985 ein Museumsfest ausgerichtet und die Gründung eines Heimatmuseums beschlossen, welches im Jahre 1988 als Heimatmuseum des Landkreises Peine seine Tätigkeit aufnahm.\n\nSeinen Sitz hat das Museum im „Glück-auf-Haus“, einem alten, in Fachwerk errichteten historischen Wohnhaus des ehemaligen Peiner Ratsherrn Heinrich Köning. Von dessen Sohn Balthasar Köning zeugt ein im Stil des Barock gestaltetes Epitaph im Eingangsbereich. Vor dem Museumseingang in der Stederdorfer Straße 17 in 31224 Peine befindet sich eine der vier Stahlskulpturen „Polumo“ (Wolke) des hannoverschen Künstlers Hans-Jürgen Breuste.\n\nDie heute als Kreismuseum Peine bekannte Institution vermittelt durch Ausstellungen lebendige Einblicke in die Peiner Geschichte und die Darstellung des alltäglichen Lebens und zählt neben Kunstausstellungen sowie Vorträgen auch Kreativkurse der Jugendkulturschule zu seinem Angebot.\n\nLeiterin des Museums war für nahezu drei Jahrzehnte, von 1988 bis zu ihrem Ruhestand 2017, Dr. Ulrika Evers, welcher Dr. Doreen Götzky als Direktorin nachfolgte."
+     }
+    }
+   }
+  },
+  {
+   "id": "stadtwache-peine",
+   "name": "Stadtwache",
+   "names": {
+    "en": "Town Watch House"
+   },
+   "category": "landmark",
+   "latitude": 52.327217,
+   "longitude": 10.199376,
+   "radius": 25,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt."
+    }
+   },
+   "facts": {
+    "year": 1662,
+    "localized": {
+     "en": {
+      "built": "1662, moved 1867"
+     },
+     "de": {
+      "built": "1662, 1867 versetzt"
+     }
+    }
+   }
+  },
+  {
+   "id": "herzberg-peine",
+   "name": "Herzberg",
+   "category": "park",
+   "latitude": 52.335015,
+   "longitude": 10.226234,
+   "radius": 120,
+   "district": "Kernstadt",
+   "wikidata": "Q1615068",
+   "entry": {
+    "en": {
+     "title": "Herzberg (Peine)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Herzberg_(Peine)",
+     "text": "The Herzberg is a town forest in the north of Peine, a rise of 80.5 metres, first recorded as a field name in 1702. The town bought a first 25.5 hectares here in 1896 and laid out a park from 1897; in 1911 Wilhelm Krasnapolsky (1834–1912), who grew up in Peine and became a wealthy merchant in the Netherlands, gave 30,000 gold marks to plant its trees – a memorial stone on the Krasnapolsky-Weg remembers him. From there a path leads up to the water tower of 1908, built like a castle with a battlemented parapet. According to legend, a giant on his travels emptied the sand of the Lüneburg Heath out of his boots here, just before Peine, and rested his head on it, leaving the heart-shaped hill.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Wasserturm_Herzberg_Peine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_Herzberg_Peine.JPG",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain"
+     }
+    },
+    "de": {
+     "title": "Herzberg (Peine)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Herzberg_(Peine)",
+     "text": "Der Herzberg ist ein Stadtwald in der Kreisstadt Peine, Niedersachsen.\n\nAls Flurbezeichnung wurde der Herzberg, eine 80,5 m ü. NHN hohe Erhebung im Norden der Kernstadt, bereits 1702 urkundlich erwähnt. Im Jahr 1896 erwarb dort die Stadt Peine ein erstes Gelände von etwa 25,5 Hektar und ließ ab 1897 einen Park angelegen.\n\nIm Jahr 1911 stiftete Wilhelm Krasnapolsky (1834–1912) 30.000 Goldmark für die Aufforstung. Der in Peine aufgewachsene Nachfahre polnischer Einwanderer wanderte 1856 nach Abschluss seiner Schneiderlehre in die Niederlande aus, wo er als Kaufmann reich wurde. An dem Krasnapolsky-Weg am sogenannten Liebesgrund erinnert ein Gedenkstein an ihn. Von dort führt ein Weg auf die Anhöhe mit dem 1908 gebauten Wasserturm im Stil der Burgenromantik.\n\nHeute grenzt der Herzberg im Nordosten an ein Gewerbegebiet und lärmgeschützt an die Bundesautobahn 2. Im Westen führt die Sundernstraße zum Eixer See. An der Kastanienallee im Süden liegt ein Rondell mit zwei Mahnmalen für die Opfer der beiden Weltkriege und der nationalsozialistischen Gewaltherrschaft.\n\nNach der Sage entstand der Herzberg mit Sand aus der Lüneburger Heide, dessen sich der reisende Riese aus seinen Stiefeln an Ort und Stelle -kurz vor Peine- entledigte, um anschließend rastend seinen Kopf darauf abzulegen, was einen herzförmigen Abdruck hinterließ, welcher heute als der Herzberg bekannt ist.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Wasserturm_Herzberg_Peine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_Herzberg_Peine.JPG",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain"
+     }
+    }
+   },
+   "facts": {
+    "year": 1897,
+    "wikidata": "https://www.wikidata.org/wiki/Q1615068",
+    "localized": {
+     "en": {
+      "built": "park from 1897, water tower 1908"
+     },
+     "de": {
+      "built": "Park ab 1897, Wasserturm 1908"
+     }
+    }
+   }
+  },
+  {
+   "id": "wasserturm-peine",
+   "name": "Wasserturm am Friedrich-Ebert-Platz",
+   "names": {
+    "en": "Water Tower on Friedrich-Ebert-Platz"
+   },
+   "category": "landmark",
+   "latitude": 52.317209,
+   "longitude": 10.231572,
+   "radius": 25,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The water tower on Friedrich-Ebert-Platz in the Südstadt is a slender round brick tower under an octagonal conical roof, built around 1880. Pointed windows below an arched frieze run round its upper half.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg/960px-Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Der Wasserturm am Friedrich-Ebert-Platz in der Südstadt ist ein schlanker runder Ziegelturm mit achteckigem Kegeldach, um 1880 errichtet. In seiner oberen Hälfte laufen spitzbogige Fenster unter einem Bogenfries um.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg/960px-Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_am_Friedrich-Ebert-Platz_in_Peine_IMG_5411.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1880,
+    "localized": {
+     "en": {
+      "built": "c. 1880"
+     },
+     "de": {
+      "built": "um 1880"
+     }
+    }
+   }
+  },
+  {
+   "id": "sundernbruecke",
+   "name": "Sundernbrücke",
+   "names": {
+    "en": "Sundern Bridge"
+   },
+   "category": "bridge",
+   "latitude": 52.341521,
+   "longitude": 10.218023,
+   "radius": 30,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“."
+    }
+   },
+   "facts": {
+    "year": 1775,
+    "localized": {
+     "en": {
+      "built": "1775"
+     },
+     "de": {
+      "built": "1775"
+     }
+    }
+   }
+  },
+  {
+   "id": "peiner-walzwerk",
+   "name": "Peiner Walzwerk",
+   "names": {
+    "en": "Peine Rolling Mill"
+   },
+   "category": "landmark",
+   "latitude": 52.316097,
+   "longitude": 10.241957,
+   "radius": 80,
+   "district": "Kernstadt",
+   "wikidata": "Q1638205",
+   "entry": {
+    "en": {
+     "title": "Peiner Träger",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Peiner_Tr%C3%A4ger",
+     "text": "The Peine rolling mill, founded in 1872 and taken over by the Ilseder Hütte in 1880, rolled the heavy girders that made “Peiner Träger” a byword in building – among them the wide-flange girder patented in 1914. Today Peiner Träger GmbH, part of the Salzgitter group, makes about a million tonnes of steel a year in an electric arc furnace and rolls it into girders sold for building projects all over the world. At the works entrance on Gerhard-Lucas-Meyer-Straße stand its listed buildings: the dark-brick gatehouse with a clock tower and the villa-like administration building of around 1905 with a corner tower, extended in 1919–22 by Emil Lorenz.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg/960px-Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Peiner Träger",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Peiner_Tr%C3%A4ger",
+     "text": "Die Peiner Träger GmbH ist ein deutsches Stahlwerk in Peine und gehört zur Salzgitter-Gruppe.\n\nDas Peiner Stahlwerk produziert per Elektrolichtbogenofen jährlich rund eine Million Tonnen Stahl, der in der Schweren Trägerstraße und der Universalmittelträgerstraße zu klein- und großformatigen Trägern verarbeitet wird, die für verschiedenste Bauprojekte in alle Welt verkauft werden. Die Mitarbeiterzahl betrug im Jahr 2019 etwa 770.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg/960px-Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pf%C3%B6rtnerhaus_der_Peiner_Tr%C3%A4ger_GmbH_in_Peine_IMG_5432.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1872,
+    "wikidata": "https://www.wikidata.org/wiki/Q1638205",
+    "localized": {
+     "en": {
+      "built": "works founded 1872"
+     },
+     "de": {
+      "built": "Werk gegründet 1872",
+      "history": "Die Aktiengesellschaft Ilseder Hütte mit Sitz in Peine, damals zugehörig zum Königreich Hannover, wurde 1858 von Gerhard Lucas Meyer gegründet. Ausschlaggebend hierfür waren die in Bülten, Lengede und Döhren im Nordharz aufgefundenen Eisenerzvorkommen. Aus ihnen sollte im neu errichteten Hochofenwerk Ilsede Roheisen gewonnen werden. Grundbesitzer und Kaufleute der Region zeichneten den größten Teil der Aktien. 1880 wurde die 1872 gegründete Aktiengesellschaft Peiner Walzwerk in Peine erworben. Dort wurden 1881 das Thomasstahlwerk, in Peine bekannt durch seine „braune Wolke“, und 1900 der Siemens-Martin-Ofen fertiggestellt, um die schrittweise erweiterten Walzwerke mit Vormaterial zu versorgen. Diese produzierten schwere Träger, darunter auch den 1914 patentierten Breitflanschträger. Um die Versorgung mit Kohle für die Erschmelzung des Roheisens sicherzustellen, wurden 1921 in Herne und Minden Steinkohlebergwerke erworben.\n\nWährend des Zweiten Weltkriegs gab es nur selten Angriffe auf die Werksanlagen. Die größten Ausfälle waren durch den Mangel an geschultem Personal und die unzureichende Versorgung mit Kohle, Gas und Strom zurückzuführen. Zeitweise wurden Rohlinge für die Herstellung von Flugabwehrgeschützen produziert. Am 10. April 1945 kapitulierte Peine vor den vorrückenden Truppen der US-Armee und ersparte somit sowohl der Stadt als auch dem Werk Zerstörungen durch weitere Kriegshandlungen."
+     }
+    }
+   }
+  },
+  {
+   "id": "brauerei-haerke",
+   "name": "Brauerei Härke",
+   "names": {
+    "en": "Härke Brewery"
+   },
+   "category": "landmark",
+   "latitude": 52.321294,
+   "longitude": 10.230365,
+   "radius": 40,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Härke, founded in 1890, was Peine's brewery. Its listed brewery building by the Werderpark was built from 1927 to designs by Anton van Norden, the town's architect; an Expressionist brick garage building from before 1924 belongs to the complex. After its insolvency, Einbecker Brauhaus took the brewery over in 2013; brewing in Peine ended at the end of 2023.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/PE_Braumanufaktur_Haerke.JPG/960px-PE_Braumanufaktur_Haerke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:PE_Braumanufaktur_Haerke.JPG",
+      "artist": "TeWeBs",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Härke, 1890 gegründet, war die Peiner Brauerei. Ihr denkmalgeschütztes Brauereigebäude am Werderpark entstand ab 1927 nach Plänen des Peiner Stadtbaurats Anton van Norden; zur Anlage gehört ein expressionistisch gestalteter Garagenbau aus Backstein von vor 1924. Nach der Insolvenz übernahm 2013 die Einbecker Brauhaus AG die Brauerei; Ende 2023 endete das Brauen in Peine.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/PE_Braumanufaktur_Haerke.JPG/960px-PE_Braumanufaktur_Haerke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:PE_Braumanufaktur_Haerke.JPG",
+      "artist": "TeWeBs",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1927,
+    "localized": {
+     "en": {
+      "built": "from 1927",
+      "architects": [
+       "Anton van Norden"
+      ]
+     },
+     "de": {
+      "built": "ab 1927",
+      "architects": [
+       "Anton van Norden"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "geschaeftshaus-fels",
+   "name": "Geschäftshaus Fels",
+   "names": {
+    "en": "Fels Building"
+   },
+   "category": "landmark",
+   "latitude": 52.321963,
+   "longitude": 10.227552,
+   "radius": 25,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels."
+    }
+   },
+   "facts": {
+    "localized": {
+     "en": {
+      "styles": [
+       "Art Nouveau"
+      ],
+      "architects": [
+       "Anton van Norden"
+      ],
+      "commissionedBy": [
+       "Louis Fels"
+      ]
+     },
+     "de": {
+      "styles": [
+       "Jugendstil"
+      ],
+      "architects": [
+       "Anton van Norden"
+      ],
+      "commissionedBy": [
+       "Louis Fels"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "eixer-see",
+   "name": "Eixer See",
+   "names": {
+    "en": "Lake Eixe"
+   },
+   "category": "park",
+   "latitude": 52.347695,
+   "longitude": 10.199481,
+   "radius": 150,
+   "district": "Eixe",
+   "wikidata": "Q18333314",
+   "entry": {
+    "en": {
+     "title": "Eixer See",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Eixer_See",
+     "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings."
+    },
+    "de": {
+     "title": "Eixer See",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Eixer_See",
+     "text": "Der Eixer See ist ein Baggersee im Ortsteil Eixe in Peine, Niedersachsen. Es handelt sich um einen ehemaligen Kiesabbau, der zum Naherholungsgebiet weiterentwickelt und zum Baden freigegeben wurde."
+    }
+   },
+   "facts": {
+    "year": 1949,
+    "wikidata": "https://www.wikidata.org/wiki/Q18333314",
+    "localized": {
+     "en": {
+      "built": "dug from 1949"
+     },
+     "de": {
+      "built": "ab 1949 ausgebaggert",
+      "history": "Der See war 1949 ursprünglich angelegt worden, um Material zum Verfüllen von unterirdischen Hohlräumen der Grube Peine zu gewinnen, welche im Zuge eines Eisenerzbergbaus entstanden waren (→Alter Mann). Der im Nassabbau mit einem Grundsaugbagger gewonnene Sand wurde mit einer Anschlussbahn zum Zechengelände transportiert. Von einem Schachtbunker aus wurde der Sand in der Spültasse mit umlaufendem Wasser gemischt und über Rohrleitungen in die verlassenen Abbauhohlräume verspült."
+     }
+    }
+   }
+  },
+  {
+   "id": "wendesser-moor",
+   "name": "Wendesser Moor",
+   "names": {
+    "en": "Wendesse Moor"
+   },
+   "category": "park",
+   "latitude": 52.3607,
+   "longitude": 10.2254,
+   "radius": 200,
+   "district": "Wendesse",
+   "wikidata": "Q2559152",
+   "entry": {
+    "en": {
+     "title": "Wendesser Moor",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Wendesser_Moor",
+     "text": "The Wendesser Moor is a nature reserve of 63 hectares north of Peine, protected since 1973 and part of an EU bird sanctuary: fen and transition mire in a lowland, with moor ponds, reeds and sedges, purple moor-grass and cotton-grass meadows, willow scrub and remnants of swamp woodland. It is home to endangered rails – spotted crake, little crake and water rail – and to the red-necked grebe.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wendesser_Moor_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wendesser_Moor_-_03.jpg",
+      "artist": "Muschelschubser",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Wendesser Moor",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Wendesser_Moor",
+     "text": "Das Wendesser Moor ist ein Naturschutzgebiet in der niedersächsischen Stadt Peine im Landkreis Peine.\n\nDas Naturschutzgebiet mit dem Kennzeichen NSG BR 037 ist 63,2 Hektar groß. Es ist vollständig Bestandteil des gleichnamigen EU-Vogelschutzgebietes und fast vollständig vom Landschaftsschutzgebiet „Blumenhagener Moor, Schwarzwasserniederung, Wendesser Moor, Staatsforst Peine, Harrenkamp, Flotheniederung“ umgeben. Das Gebiet steht seit dem 2. Februar 1973 unter Naturschutz. Zuständige untere Naturschutzbehörde ist der Landkreis Peine.\n\nDas Naturschutzgebiet liegt nördlich des Stadtgebietes von Peine in einem Niederungs­bereich mit Nieder- und Übergangsmooren. Im Westen des Naturschutzgebietes befindet sich eine flache, ehemals abflusslose Talmulde. Hier besaß das Moor Ansätze zur Hochmoor­entwicklung. Die Niedermoorflächen werden zu einem Teil als Grünland genutzt. Im Zentrum sind Moorteiche mit Schilf-, Röhricht- und Riedgras­beständen, Flutrasen, Pfeifengras- und Wollgras­rasen, und Weiden-Sumpfgebüsche sowie Bruchwald­reste zu finden. Daneben kommen Hochstaudenfluren und Moorheiden vor.\n\nDas „Wendesser Moor“ ist u. a. Lebensraum der hochgradig gefährdeten Rallen­arten Tüpfelsumpfhuhn, Kleines Sumpfhuhn, Wasserralle sowie dem Rothalstaucher.\n\nDas Gebiet entwässert in Richtung des Schwarzwassers, einem rechten Nebengewässer der Fuhse.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wendesser_Moor_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wendesser_Moor_-_03.jpg",
+      "artist": "Muschelschubser",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1973,
+    "wikidata": "https://www.wikidata.org/wiki/Q2559152",
+    "localized": {
+     "en": {
+      "built": "protected since 1973"
+     },
+     "de": {
+      "built": "seit 1973 geschützt"
+     }
+    }
+   }
+  },
+  {
+   "id": "woltersche-muehle",
+   "name": "Woltersche Mühle",
+   "names": {
+    "en": "Wolters' Windmill"
+   },
+   "category": "landmark",
+   "latitude": 52.360909,
+   "longitude": 10.249519,
+   "radius": 30,
+   "district": "Stederdorf",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+     "text": "The Wolters windmill outside Stederdorf is a post mill: a wooden mill house on a trestle on which the whole mill turns into the wind. When it was restored in 1977 it got steel sails in place of the original wooden ones; its millstones and the rest of its machinery were restored.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Woltersche_M%C3%BChle_vor_Stederdorf_%28Peine%29_IMG_4820.jpg/960px-Woltersche_M%C3%BChle_vor_Stederdorf_%28Peine%29_IMG_4820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Woltersche_M%C3%BChle_vor_Stederdorf_(Peine)_IMG_4820.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+     "text": "Die Woltersche Mühle bei Stederdorf ist eine Bockwindmühle: ein Mühlenhaus in Holzbauweise auf einem Bockgerüst, mit dem sich die ganze Mühle in den Wind drehen lässt. Bei der Restaurierung 1977 erhielt sie Flügel aus Stahl statt der ursprünglichen hölzernen; ihr Mahlwerk und die übrige Technik im Inneren wurden restauriert.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Woltersche_M%C3%BChle_vor_Stederdorf_%28Peine%29_IMG_4820.jpg/960px-Woltersche_M%C3%BChle_vor_Stederdorf_%28Peine%29_IMG_4820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Woltersche_M%C3%BChle_vor_Stederdorf_(Peine)_IMG_4820.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   }
+  },
+  {
+   "id": "gut-rosenthal",
+   "name": "Gut Rosenthal",
+   "names": {
+    "en": "Rosenthal Manor"
+   },
+   "category": "palace",
+   "latitude": 52.303224,
+   "longitude": 10.175713,
+   "radius": 80,
+   "district": "Rosenthal",
+   "wikidata": "Q108209614",
+   "entry": {
+    "en": {
+     "title": "Burg Rosenthal (Peine)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Burg_Rosenthal_(Peine)",
+     "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives."
+    },
+    "de": {
+     "title": "Burg Rosenthal (Peine)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Burg_Rosenthal_(Peine)",
+     "text": "Die Burg Rosenthal ist eine hochmittelalterliche Burg des Bistums Hildesheim und spätere Gutsanlage im Ortsteil Rosenthal der Stadt Peine in Niedersachsen."
+    }
+   },
+   "facts": {
+    "year": 1854,
+    "wikidata": "https://www.wikidata.org/wiki/Q108209614",
+    "localized": {
+     "en": {
+      "built": "manor house 1854, castle c. 1240",
+      "architects": [
+       "Christian Heinrich Tramm"
+      ],
+      "commissionedBy": [
+       "Hahn, court bookseller of Hanover"
+      ]
+     },
+     "de": {
+      "built": "Herrenhaus 1854, Burg um 1240",
+      "architects": [
+       "Christian Heinrich Tramm"
+      ],
+      "commissionedBy": [
+       "Hofbuchhändler Hahn aus Hannover"
+      ],
+      "history": "Indirekt wird eine Burg Rosenthal erstmals 1205 bezeugt, als das gleichnamige Ministerialengeschlecht in einer Urkunde erwähnt wird. Die Burg wird ausdrücklich 1223 zum ersten Mal erwähnt, als Wilhelm von Rosenthal sie von der Gräfin Kunigunde von Wölpe zu Lehen hatte. Sie verkaufte die Burg für 50 Mark an Bischof Konrad II. von Hildesheim, der sie danach als Gegenburg zur Burg Peine ausbauen ließ. Westlich der Befestigung legte er die Gründungsstadt Rosenthal an. Es folgte eine kurze Blütezeit als bischöfliche Burg und Nebenresidenz zwischen 1230 und 1245. Nach Einnahme und Zerstörung während einer Fehde wurde die Burg im Jahre 1255 durch Herzog Albrecht I. von Braunschweig erobert und zerstört. Danach wurde die Burg offenbar nicht wieder aufgebaut, zumal Peine 1260 in den Besitz des Bistums Hildesheim kam und Rosenthal somit ihren Zweck als Gegenburg verlor.\n\nIn der Folge entstand an der Stelle der Burg ein Rittergut, das zwischen 1449 und 1696 im Besitz der Herren von Veltheim war. Die folgenden Besitzer waren die Freiherren von Wolff-Metternich, das Kloster St. Michael in Hildesheim und die Familie von Doetinchem de Rande. 1854 erwarben der hannoversche Hofbuchhändler und Verleger Heinrich Wilhelm Hahn der Jüngere und sein Schwiegersohn Carl von Thielen das Gut. Dessen Tochter Carla von Thielen heiratete den Freiherrn Hugo von Schütz zu Holzhausen. Ihre Nachfahren besitzen das Gut bis heute. Die damalige Bebauung wurde wegen Baufälligkeit abgerissen und durch das bestehende historistische Herrenhaus ersetzt, das nach Plänen von Christian Heinrich Tramm errichtet wurde."
+     }
+    }
+   }
+  },
+  {
+   "id": "gut-schwicheldt",
+   "name": "Gut Schwicheldt",
+   "names": {
+    "en": "Schwicheldt Manor"
+   },
+   "category": "palace",
+   "latitude": 52.308406,
+   "longitude": 10.154727,
+   "radius": 50,
+   "district": "Schwicheldt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
+     "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
+     "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg."
+    }
+   },
+   "facts": {
+    "year": 1760,
+    "localized": {
+     "en": {
+      "built": "c. 1760, gatehouse 1782"
+     },
+     "de": {
+      "built": "um 1760, Torhaus 1782"
+     }
+    }
+   }
+  },
+  {
+   "id": "alter-kirchturm-schmedenstedt",
+   "name": "Alter Kirchturm",
+   "names": {
+    "en": "Old Church Tower"
+   },
+   "category": "landmark",
+   "latitude": 52.267993,
+   "longitude": 10.291251,
+   "radius": 25,
+   "district": "Schmedenstedt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
+     "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
+     "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert."
+    }
+   },
+   "facts": {
+    "year": 1325,
+    "localized": {
+     "en": {
+      "built": "first half of the 14th century"
+     },
+     "de": {
+      "built": "erste Hälfte des 14. Jahrhunderts"
+     }
+    }
+   }
+  },
+  {
+   "id": "grenzsteine-1815",
+   "name": "Grenzsteine von 1815",
+   "names": {
+    "en": "Boundary Stones of 1815"
+   },
+   "category": "monument",
+   "latitude": 52.330711,
+   "longitude": 10.255885,
+   "radius": 30,
+   "district": "Essinghausen",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+     "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+     "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine."
+    }
+   },
+   "facts": {
+    "year": 1815,
+    "localized": {
+     "en": {
+      "built": "1815"
+     },
+     "de": {
+      "built": "1815"
+     }
+    }
+   }
+  }
+ ],
+ "achievements": [
+  {
+   "id": "pe-first-capture",
+   "group": "milestones",
+   "symbol": "camera.fill",
+   "title": {
+    "en": "First Find in Peine",
+    "de": "Erster Fund in Peine"
+   },
+   "description": {
+    "en": "Capture your first sight in Peine or one of its villages.",
+    "de": "Fang deine erste Sehenswürdigkeit in Peine oder einem seiner Dörfer ein."
+   },
+   "rule": {
+    "count": 1
+   }
+  },
+  {
+   "id": "pe-captures-10",
+   "group": "milestones",
+   "symbol": "figure.walk",
+   "title": {
+    "en": "Fuhse Wanderer",
+    "de": "Fuhsewanderer"
+   },
+   "description": {
+    "en": "Capture ten sights in Peine.",
+    "de": "Fang zehn Sehenswürdigkeiten in Peine ein."
+   },
+   "rule": {
+    "count": 10
+   }
+  },
+  {
+   "id": "pe-captures-25",
+   "group": "milestones",
+   "symbol": "map.fill",
+   "title": {
+    "en": "Knows Peine",
+    "de": "Peine-Kenner"
+   },
+   "description": {
+    "en": "Capture 25 sights in Peine and its villages.",
+    "de": "Fang 25 Sehenswürdigkeiten in Peine und seinen Dörfern ein."
+   },
+   "rule": {
+    "count": 25
+   }
+  },
+  {
+   "id": "pe-all-sights",
+   "group": "milestones",
+   "symbol": "crown.fill",
+   "title": {
+    "en": "All of Peine",
+    "de": "Ganz Peine"
+   },
+   "description": {
+    "en": "Capture every sight of Peine, from the castle hill to the last village chapel.",
+    "de": "Fang alle Sehenswürdigkeiten Peines ein, vom Burgberg bis zur letzten Dorfkapelle."
+   },
+   "rule": {
+    "all": true
+   }
+  },
+  {
+   "id": "pe-castles",
+   "group": "collections",
+   "symbol": "shield.fill",
+   "title": {
+    "en": "Castles and Manors",
+    "de": "Burgen und Güter"
+   },
+   "description": {
+    "en": "Peine Castle and the manors of Rosenthal, Schwicheldt and Duttenstedt – where castles once stood.",
+    "de": "Die Burg Peine und die Güter in Rosenthal, Schwicheldt und Duttenstedt – wo einst Burgen standen."
+   },
+   "rule": {
+    "categories": [
+     "palace"
+    ]
+   }
+  },
+  {
+   "id": "pe-green",
+   "group": "collections",
+   "symbol": "leaf.fill",
+   "title": {
+    "en": "Green Peine",
+    "de": "Grünes Peine"
+   },
+   "description": {
+    "en": "The Herzberg, the lake at Eixe and the Wendesse moor.",
+    "de": "Der Herzberg, der Eixer See und das Wendesser Moor."
+   },
+   "rule": {
+    "categories": [
+     "park"
+    ]
+   }
+  },
+  {
+   "id": "pe-old-town",
+   "group": "stories",
+   "symbol": "building.2.fill",
+   "title": {
+    "en": "Around the Market",
+    "de": "Rund um den Markt"
+   },
+   "description": {
+    "en": "Peine's old town between the market and the castle hill: the town hall, St. James's, the castle, the court, the museum and the houses Anton van Norden built.",
+    "de": "Peines Altstadt zwischen Markt und Burgberg: Rathaus, St. Jakobi, Burg, Amtsgericht, Museum und die Häuser von Anton van Norden."
+   },
+   "rule": {
+    "sights": [
+     "altes-rathaus-peine",
+     "jakobikirche-peine",
+     "burg-peine",
+     "amtsgericht-peine",
+     "weinhandlung-euling",
+     "kreismuseum-peine",
+     "heilige-engel-peine",
+     "geschaeftshaus-fels"
+    ]
+   }
+  },
+  {
+   "id": "pe-amthof",
+   "group": "stories",
+   "symbol": "key.fill",
+   "title": {
+    "en": "On the Castle Hill",
+    "de": "Auf dem Burgberg"
+   },
+   "description": {
+    "en": "The Amthof, where Peine Castle stood: its remains, the court and the wine merchant's house above the old casemates.",
+    "de": "Der Amthof, wo die Burg Peine stand: ihre Reste, das Amtsgericht und die Weinhandlung über den alten Kasematten."
+   },
+   "rule": {
+    "sights": [
+     "burg-peine",
+     "amtsgericht-peine",
+     "weinhandlung-euling"
+    ]
+   }
+  },
+  {
+   "id": "pe-steel",
+   "group": "stories",
+   "symbol": "flame.fill",
+   "title": {
+    "en": "Ore and Steel",
+    "de": "Erz und Stahl"
+   },
+   "description": {
+    "en": "Peine's steel: the rolling mill of the “Peiner Träger”, and the lake dug for sand to fill the old iron-ore mine.",
+    "de": "Peines Stahl: das Walzwerk der „Peiner Träger“ und der See, aus dem Sand für das alte Eisenerzbergwerk kam."
+   },
+   "rule": {
+    "sights": [
+     "peiner-walzwerk",
+     "eixer-see"
+    ]
+   }
+  },
+  {
+   "id": "pe-borders",
+   "group": "stories",
+   "symbol": "signpost.right.and.left.fill",
+   "title": {
+    "en": "On the Border",
+    "de": "An der Grenze"
+   },
+   "description": {
+    "en": "Old borders around Peine: the bridge of 1775 between Hildesheim and Brunswick-Lüneburg, the stones of 1815 between Hanover and Brunswick, and Woltorf, a village divided until 1941.",
+    "de": "Alte Grenzen um Peine: die Brücke von 1775 zwischen Hildesheim und Braunschweig-Lüneburg, die Steine von 1815 zwischen Hannover und Braunschweig und Woltorf, bis 1941 ein geteiltes Dorf."
+   },
+   "rule": {
+    "sights": [
+     "sundernbruecke",
+     "grenzsteine-1815",
+     "liebfrauenkirche-woltorf"
+    ]
+   }
+  },
+  {
+   "id": "pe-brunswick-side",
+   "group": "stories",
+   "symbol": "flag.fill",
+   "title": {
+    "en": "On the Brunswick Side",
+    "de": "Auf braunschweigischer Seite"
+   },
+   "description": {
+    "en": "Essinghausen and Duttenstedt were Brunswick villages until 1974: the stones on the old border, Essinghausen's chapel, and Duttenstedt's church, rectory and castle site.",
+    "de": "Essinghausen und Duttenstedt waren bis 1974 braunschweigische Dörfer: die Steine an der alten Grenze, die Kapelle in Essinghausen und in Duttenstedt Kirche, Pfarrhaus und Burgstelle."
+   },
+   "rule": {
+    "sights": [
+     "grenzsteine-1815",
+     "kapelle-essinghausen",
+     "johanniskirche-duttenstedt",
+     "pfarrhaus-duttenstedt",
+     "burg-duttenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-oberg",
+   "group": "stories",
+   "symbol": "shield.lefthalf.filled",
+   "title": {
+    "en": "The Lords of Oberg",
+    "de": "Die Herren von Oberg"
+   },
+   "description": {
+    "en": "The noble family of Oberg: their castle and manor in Duttenstedt and the church that was their burial place, their manor in Schwicheldt and the church nave a Count Oberg helped pay for.",
+    "de": "Das Adelsgeschlecht von Oberg: ihre Burg und ihr Gut in Duttenstedt und die Kirche, die ihre Grablege war, ihr Gut in Schwicheldt und das Kirchenschiff, das ein Graf von Oberg mitbezahlte."
+   },
+   "rule": {
+    "sights": [
+     "burg-duttenstedt",
+     "johanniskirche-duttenstedt",
+     "gut-schwicheldt",
+     "michaelskirche-schwicheldt"
+    ]
+   }
+  },
+  {
+   "id": "pe-old-towers",
+   "group": "stories",
+   "symbol": "building.columns.fill",
+   "title": {
+    "en": "Medieval Stones",
+    "de": "Mittelalterliche Steine"
+   },
+   "description": {
+    "en": "Village churches that kept their medieval towers – Schwicheldt's of 1185, Dungelbeck's, Woltorf's, Rosenthal's, Berkum's apse – and the lone tower of a vanished village near Schmedenstedt.",
+    "de": "Dorfkirchen, die ihre mittelalterlichen Türme behalten haben – Schwicheldts von 1185, Dungelbecks, Woltorfs, Rosenthals, Berkums Apsis – und der einsame Turm eines verschwundenen Dorfes bei Schmedenstedt."
+   },
+   "rule": {
+    "sights": [
+     "michaelskirche-schwicheldt",
+     "johanniskirche-dungelbeck",
+     "liebfrauenkirche-woltorf",
+     "st-godehard-rosenthal",
+     "st-annen-berkum",
+     "alter-kirchturm-schmedenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-timber",
+   "group": "stories",
+   "symbol": "square.split.diagonal.2x2.fill",
+   "title": {
+    "en": "Timber Frames",
+    "de": "Fachwerk"
+   },
+   "description": {
+    "en": "Peine's timber-framed buildings: the town watch house of 1662, the Horst chapel, the old town hall behind its stone façade, the museum's Glück-auf-Haus, the manor of Schwicheldt and the chapel of Röhrse.",
+    "de": "Peines Fachwerkbauten: die Stadtwache von 1662, die Horst-Kapelle, das Alte Rathaus hinter seiner steinernen Fassade, das Glück-auf-Haus des Kreismuseums, das Gut Schwicheldt und die Kapelle in Röhrse."
+   },
+   "rule": {
+    "sights": [
+     "stadtwache-peine",
+     "horst-kapelle",
+     "altes-rathaus-peine",
+     "gut-schwicheldt",
+     "kapelle-roehrse",
+     "kreismuseum-peine"
+    ]
+   }
+  },
+  {
+   "id": "pe-architect-van-norden",
+   "group": "architects",
+   "symbol": "pencil.and.ruler.fill",
+   "title": {
+    "en": "Anton van Norden"
+   },
+   "description": {
+    "en": "The buildings of Peine's town architect Anton van Norden: the Art Nouveau Fels building, the Härke brewery and the Art Deco wine merchant's house on the castle hill.",
+    "de": "Die Bauten des Peiner Stadtbaurats Anton van Norden: das Jugendstil-Geschäftshaus Fels, die Brauerei Härke und die Art-déco-Weinhandlung auf dem Burgberg."
+   },
+   "rule": {
+    "architect": "Anton van Norden"
+   }
+  },
+  {
+   "id": "pe-architect-hase",
+   "group": "architects",
+   "symbol": "pencil.and.ruler",
+   "title": {
+    "en": "Conrad Wilhelm Hase"
+   },
+   "description": {
+    "en": "Two churches by Hanover's great church architect: the Catholic Church of the Holy Angels in Peine and St. Godehard's in Rosenthal.",
+    "de": "Zwei Kirchen des großen hannoverschen Kirchenbaumeisters: die katholische Kirche Zu den heiligen Engeln in Peine und St. Godehard in Rosenthal."
+   },
+   "rule": {
+    "architect": "Conrad Wilhelm Hase"
+   }
+  },
+  {
+   "id": "pe-style-gothic-revival",
+   "group": "styles",
+   "symbol": "arrowtriangle.up.fill",
+   "title": {
+    "en": "Gothic Revival",
+    "de": "Neugotik"
+   },
+   "description": {
+    "en": "The brick and sandstone churches of the 19th century in Gothic forms: St. James's, Duttenstedt, Handorf, Essinghausen and more.",
+    "de": "Die Kirchen des 19. Jahrhunderts aus Backstein und Sandstein in gotischen Formen: St. Jakobi, Duttenstedt, Handorf, Essinghausen und mehr."
+   },
+   "rule": {
+    "styles": [
+     "Gothic Revival"
+    ]
+   }
+  },
+  {
+   "id": "pe-district-kernstadt",
+   "group": "districts",
+   "symbol": "mappin.and.ellipse",
+   "title": {
+    "en": "The Town",
+    "de": "Die Kernstadt"
+   },
+   "description": {
+    "en": "Every sight of Peine's town centre and its quarters, from Telgte to the Südstadt.",
+    "de": "Jede Sehenswürdigkeit der Peiner Kernstadt und ihrer Viertel, von Telgte bis zur Südstadt."
+   },
+   "rule": {
+    "district": "Kernstadt"
+   }
+  },
+  {
+   "id": "pe-district-voehrum-eixe",
+   "group": "districts",
+   "symbol": "mappin.and.ellipse",
+   "title": {
+    "en": "Vöhrum and Eixe",
+    "de": "Vöhrum und Eixe"
+   },
+   "description": {
+    "en": "The villages on the Fuhse in the north-west: Vöhrum's two churches, Eixe's church and its lake.",
+    "de": "Die Dörfer an der Fuhse im Nordwesten: die beiden Kirchen in Vöhrum, die Kirche in Eixe und der Eixer See."
+   },
+   "rule": {
+    "sights": [
+     "kirche-voehrum",
+     "st-josef-voehrum",
+     "kirche-eixe",
+     "eixer-see"
+    ]
+   }
+  },
+  {
+   "id": "pe-era-hildesheim",
+   "group": "eras",
+   "symbol": "shield.lefthalf.filled",
+   "title": {
+    "en": "The Bishops' Peine",
+    "de": "Das bischöfliche Peine"
+   },
+   "description": {
+    "en": "Built while Peine belonged to the prince-bishops of Hildesheim, 1260–1802.",
+    "de": "Erbaut, als Peine den Fürstbischöfen von Hildesheim gehörte, 1260–1802."
+   },
+   "rule": {
+    "era": "pe-hildesheim"
+   }
+  },
+  {
+   "id": "pe-era-hanover",
+   "group": "eras",
+   "symbol": "crown.fill",
+   "title": {
+    "en": "Kingdom of Hanover",
+    "de": "Königreich Hannover"
+   },
+   "description": {
+    "en": "Built while Peine belonged to the Kingdom of Hanover, 1813–1866.",
+    "de": "Erbaut, als Peine zum Königreich Hannover gehörte, 1813–1866."
+   },
+   "rule": {
+    "era": "pe-hanover"
+   }
+  },
+  {
+   "id": "pe-era-empire",
+   "group": "eras",
+   "symbol": "gearshape.2.fill",
+   "title": {
+    "en": "Growing with Steel",
+    "de": "Mit dem Stahl gewachsen"
+   },
+   "description": {
+    "en": "Built in the German Empire, 1871–1918, when steel made Peine grow.",
+    "de": "Erbaut im Kaiserreich, 1871–1918, als der Stahl Peine wachsen ließ."
+   },
+   "rule": {
+    "era": "pe-empire"
+   }
+  },
+  {
+   "id": "pe-era-weimar",
+   "group": "eras",
+   "symbol": "building.fill",
+   "title": {
+    "en": "The Twenties",
+    "de": "Die Zwanziger"
+   },
+   "description": {
+    "en": "Built in the Weimar Republic, 1918–1933: Anton van Norden's brewery and wine merchant's house.",
+    "de": "Erbaut in der Weimarer Republik, 1918–1933: Anton van Nordens Brauerei und Weinhandlung."
+   },
+   "rule": {
+    "era": "pe-weimar"
+   }
+  }
+ ]
+}

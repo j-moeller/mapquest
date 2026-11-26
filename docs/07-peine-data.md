@@ -54,3 +54,47 @@ download region. Where the LGLN buckets are is described in
 With the terrain model the line-of-sight layer's ID changes once more
 (`berlin-dgm30+braunschweig-dgm30+peine-dgm30`), so it is rebuilt once after
 the update.
+
+## Sights, history, achievements and remembrance
+
+Peine has its own game since the sight packages ([docs/09](09-sight-packages.md)):
+`mapquest.peine` with three parts – `mapquest.peine.duttenstedt`,
+`mapquest.peine.churches` and `mapquest.peine.remembrance` – in
+`Packages/peine.sights.json`. 46 places in the town and its villages, 8 of them
+places of remembrance, and 25 achievements. Duttenstedt is covered in depth:
+its church of 1897/98 with the story of the Duttenstedt Altar, the former
+rectory, the site of the castle of the lords of Oberg with its moat, and the war
+memorial. The Duttenstedt part also works on its own.
+
+| Data | Source | Licence | File (`Packages/sources/peine/`) |
+|---|---|---|---|
+| Sights | Curated list `Tools/capture/peine_sights.csv`. Places, positions, dates and descriptions come from Wikipedia's [list of monuments in Peine](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine) (as of 7 January 2023, after the Niedersächsischer Denkmalatlas), the lakes and moor from OpenStreetMap. Peine has no district outlines: each sight names its village (column `district`) | CC BY-SA 4.0 / ODbL 1.0 | `peine-sights.json` |
+| Entries | `Tools/capture/fetch_sight_info.py --place Peine`. The articles are listed in `peine_sight_articles.csv`; Duttenstedt's church is a section of the village article; places without an article credit the list of monuments and name a Commons photo | CC BY-SA 4.0, photos per entry | `peine-sight-info[-de].json` |
+| English | No Peine article has an English version, so the English texts are written by hand – translated from the German articles, or written after the list of monuments in both languages (the builder lays them over the fetched entries field by field and leaves German history out of the English facts) | CC BY-SA 4.0 | `peine-manual.json` |
+| History | Hand-checked facts `Tools/capture/peine_sight_history.csv` and German phrases `peine_sight_history_de.csv` (`fetch_sight_history.py --facts … --translations …`); the history sections of the German articles | CC0 / CC BY-SA 4.0 | `peine-sight-history[-de].json` |
+| Eras and rulers | Two chronicles. `peine` covers the town: the lords of the castle and Gunzelin von Wolfenbüttel, the prince-bishops of Hildesheim from 1260, Prussia, Westphalia, the kings of Hanover, Prussia and the Empire, Weimar, Nazi Germany, the occupation and Lower Saxony. `braunschweiger-land` covers Essinghausen and Duttenstedt, Brunswick villages until 1974 (Amt Vechelde, then the district of Braunschweig): Duttenstedt's church of 1897 was built under the Regent of Brunswick, not the Kaiser | – | `peine-chronicle.json` |
+| Achievements | Curated, English and German: milestones, churches, castles and manors, the old town, the castle hill, ore and steel, old borders, the Brunswick side, the lords of Oberg, medieval towers, timber frames, Anton van Norden, Conrad Wilhelm Hase, Gothic Revival, the town, Duttenstedt, Vöhrum and Eixe, and four eras | – | `peine-achievements.json` |
+| Remembrance | Curated, English and German: Peine's Jews (the synagogue's site, the Jewish cemetery) and war and its dead (the memorials on Kastanienallee and at the steelworks, the Germania, Stederdorf, Handorf, Duttenstedt); a walk through the town | – | `peine-remembrance[-de].json` |
+
+```bash
+python3 Tools/capture/locate_sights.py Tools/capture/peine_sights.csv --cache build-sights \
+    Packages/sources/peine/peine-sights.json
+python3 Tools/capture/fetch_sight_info.py Packages/sources/peine/peine-sights.json \
+    Packages/sources/peine/peine-sight-info.json --cache build-sights/wiki --place Peine \
+    --aliases Tools/capture/peine_sights.csv --overrides Tools/capture/peine_sight_articles.csv \
+    --german Packages/sources/peine/peine-sight-info-de.json
+python3 Tools/capture/fetch_sight_history.py Packages/sources/peine/peine-sights.json \
+    Packages/sources/peine/peine-sight-info.json Packages/sources/peine/peine-sight-history.json \
+    --cache build-sights/wiki --facts Tools/capture/peine_sight_history.csv \
+    --translations Tools/capture/peine_sight_history_de.csv \
+    --german-info Packages/sources/peine/peine-sight-info-de.json \
+    --german Packages/sources/peine/peine-sight-history-de.json
+python3 Tools/packages/build_packages.py
+```
+
+Checked by `PeineSightsTests`:
+- every place lies in Peine and has an entry in both languages;
+- every dated place has its ruler;
+- Duttenstedt's places follow Brunswick's rulers;
+- every place of remembrance is in one chapter;
+- the Duttenstedt package resolves on its own.

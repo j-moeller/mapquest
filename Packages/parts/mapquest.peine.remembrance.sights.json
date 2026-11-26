@@ -1,0 +1,1541 @@
+{
+ "format": "mapquest-sights",
+ "formatVersion": 1,
+ "id": "mapquest.peine.remembrance",
+ "version": "2026.11.26",
+ "title": {
+  "en": "Peine remembers",
+  "de": "Peine erinnert"
+ },
+ "summary": {
+  "en": "Peine's places of remembrance – the synagogue's site, the Jewish cemetery and the war memorials of the town and its villages – as a short history, with a walk. Outside the game.",
+  "de": "Peines Gedenkorte – die Stelle der Synagoge, der jüdische Friedhof und die Kriegerdenkmäler der Stadt und ihrer Dörfer – als kurze Geschichte, mit einem Spaziergang. Außerhalb des Spiels."
+ },
+ "publisher": "MapQuest",
+ "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
+ "language": "de",
+ "region": {
+  "id": "peine",
+  "name": {
+   "en": "Peine"
+  },
+  "bounds": {
+   "south": 52.258,
+   "west": 10.1177,
+   "north": 52.3745,
+   "east": 10.3479
+  }
+ },
+ "chronicles": [
+  {
+   "id": "peine",
+   "name": {
+    "en": "Peine"
+   },
+   "eras": [
+    {
+     "id": "pe-lordship",
+     "name": {
+      "de": "Burg und Herrschaft Peine",
+      "en": "Peine Castle and its lords"
+     },
+     "years": {
+      "en": "1130–1260"
+     },
+     "start": "1130-01",
+     "monarchy": true,
+     "summary": {
+      "en": "A castle, probably guarding a ford of the Fuhse; its lords are recorded from 1130. Around 1220 Gunzelin von Wolfenbüttel founds the town south of the castle, which receives town rights in 1223.",
+      "de": "Eine Burg, die wohl eine Furt der Fuhse schützt; ihre Herren sind seit 1130 bezeugt. Um 1220 gründet Gunzelin von Wolfenbüttel südlich der Burg die Stadt, die 1223 Stadtrecht erhält."
+     }
+    },
+    {
+     "id": "pe-hildesheim",
+     "name": {
+      "de": "Hochstift Hildesheim",
+      "en": "Prince-Bishopric of Hildesheim"
+     },
+     "years": {
+      "en": "1260–1802"
+     },
+     "start": "1260-01",
+     "monarchy": true,
+     "summary": {
+      "en": "From 1260 castle, town and county belong to the bishops of Hildesheim. The castle becomes the seat of their Amt Peine, in the 17th century a fortress; until 1428 Peine mints the bishopric's coins.",
+      "de": "Ab 1260 gehören Burg, Stadt und Grafschaft den Bischöfen von Hildesheim. Die Burg wird Sitz ihres Amtes Peine, im 17. Jahrhundert eine Festung; bis 1428 prägt Peine die Münzen des Hochstifts."
+     }
+    },
+    {
+     "id": "pe-prussia-early",
+     "name": {
+      "de": "Preußen",
+      "en": "Prussia"
+     },
+     "years": {
+      "en": "1802–1807"
+     },
+     "start": "1802-08",
+     "monarchy": true,
+     "summary": {
+      "en": "The prince-bishopric is secularised: Peine comes to Prussia.",
+      "de": "Das Hochstift wird säkularisiert: Peine kommt an Preußen."
+     }
+    },
+    {
+     "id": "pe-westphalia",
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "years": {
+      "en": "1807–1813"
+     },
+     "start": "1807-08",
+     "monarchy": true,
+     "summary": {
+      "en": "Napoleon makes his brother Jérôme king of a new Kingdom of Westphalia, Peine included.",
+      "de": "Napoleon macht seinen Bruder Jérôme zum König eines neuen Königreichs Westphalen, zu dem auch Peine gehört."
+     }
+    },
+    {
+     "id": "pe-hanover",
+     "name": {
+      "de": "Königreich Hannover",
+      "en": "Kingdom of Hanover"
+     },
+     "years": {
+      "en": "1813–1866"
+     },
+     "start": "1813-11",
+     "monarchy": true,
+     "summary": {
+      "en": "After Napoleon's defeat Peine comes to Hanover – a kingdom from 1814 –, for good in 1815. In 1858 Gerhard Lucas Meyer founds the Ilseder Hütte, based in Peine: the start of Peine's steel.",
+      "de": "Nach Napoleons Niederlage kommt Peine an Hannover – ab 1814 ein Königreich –, endgültig 1815. 1858 gründet Gerhard Lucas Meyer die Ilseder Hütte mit Sitz in Peine: der Anfang des Peiner Stahls."
+     }
+    },
+    {
+     "id": "pe-prussia",
+     "name": {
+      "de": "Königreich Preußen",
+      "en": "Kingdom of Prussia"
+     },
+     "years": {
+      "en": "1866–1871"
+     },
+     "start": "1866-09",
+     "monarchy": true,
+     "summary": {
+      "en": "Prussia annexes the Kingdom of Hanover; Peine becomes part of the Prussian Province of Hanover.",
+      "de": "Preußen annektiert das Königreich Hannover; Peine gehört nun zur preußischen Provinz Hannover."
+     }
+    },
+    {
+     "id": "pe-empire",
+     "name": {
+      "de": "Deutsches Kaiserreich",
+      "en": "German Empire"
+     },
+     "years": {
+      "en": "1871–1918"
+     },
+     "start": "1871-01",
+     "monarchy": true,
+     "summary": {
+      "en": "Peine grows with its steel: the rolling mill founded in 1872 makes the heavy girders known as \"Peiner Träger\". In 1885 the town becomes the seat of the new district of Peine.",
+      "de": "Peine wächst mit seinem Stahl: Das 1872 gegründete Walzwerk stellt die schweren Träger her, die als „Peiner Träger“ bekannt werden. 1885 wird die Stadt Sitz des neuen Kreises Peine."
+     }
+    },
+    {
+     "id": "pe-weimar",
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The Kaiser abdicates; Peine is a town of steelworkers in the Free State of Prussia, part of the Weimar Republic.",
+      "de": "Der Kaiser dankt ab; Peine ist eine Stadt der Stahlarbeiter im Freistaat Preußen, Teil der Weimarer Republik."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "pe-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazi dictatorship persecutes Peine's Jews; their synagogue is destroyed in 1938. From 1939 an iron ore mine is sunk at Telgte; from 1943 it mines ore for the war.",
+      "de": "Die NS-Diktatur verfolgt die Peiner Juden; ihre Synagoge wird 1938 zerstört. Ab 1939 wird in Telgte ein Eisenerzbergwerk abgeteuft, ab 1943 fördert es Erz für den Krieg."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "pe-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "years": {
+      "en": "1945–1946"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "On 10 April 1945 Peine surrenders to the advancing US Army and is spared further shelling; it then lies in the British zone.",
+      "de": "Am 10. April 1945 ergibt sich Peine der vorrückenden US-Armee und bleibt so von weiterem Beschuss verschont; danach liegt es in der britischen Zone."
+     }
+    },
+    {
+     "id": "pe-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "Peine in Lower Saxony. In 1974 the villages around it become part of the town, among them Duttenstedt and Essinghausen.",
+      "de": "Peine in Niedersachsen. 1974 werden die Dörfer ringsum Teil der Stadt, darunter Duttenstedt und Essinghausen."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "pe-lordship",
+     "name": "Herren von Peine",
+     "names": {
+      "en": "Lords of Peine"
+     },
+     "start": "1130-01",
+     "title": {
+      "de": "Ministerialen, Herren der Burg",
+      "en": "Ministeriales, lords of the castle"
+     },
+     "reign": {
+      "de": "ab 1130 bezeugt",
+      "en": "recorded from 1130"
+     }
+    },
+    {
+     "era": "pe-lordship",
+     "name": "Gunzelin von Wolfenbüttel",
+     "start": "1201-01",
+     "title": {
+      "de": "Truchsess Kaiser Ottos IV., Herr von Peine",
+      "en": "Seneschal of Emperor Otto IV, lord of Peine"
+     },
+     "reign": {
+      "de": "um 1200–1260",
+      "en": "c. 1200–1260"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Otto I. von Braunschweig-Lüneburg",
+     "names": {
+      "en": "Otto I of Brunswick-Lüneburg"
+     },
+     "start": "1260-01",
+     "title": {
+      "de": "Bischof von Hildesheim",
+      "en": "Bishop of Hildesheim"
+     },
+     "reign": {
+      "en": "1260–1279"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Fürstbischöfe von Hildesheim",
+     "names": {
+      "en": "Prince-bishops of Hildesheim"
+     },
+     "start": "1279-07",
+     "title": {
+      "de": "Landesherren des Hochstifts",
+      "en": "Rulers of the prince-bishopric"
+     },
+     "reign": {
+      "en": "1279–1802"
+     }
+    },
+    {
+     "era": "pe-prussia-early",
+     "name": "Friedrich Wilhelm III.",
+     "names": {
+      "en": "Frederick William III"
+     },
+     "start": "1802-08",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1797–1840"
+     }
+    },
+    {
+     "era": "pe-westphalia",
+     "name": "Jérôme Bonaparte",
+     "start": "1807-08",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     },
+     "reign": {
+      "en": "1807–1813"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg III.",
+     "names": {
+      "en": "George III"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "König von Großbritannien, ab 1814 König von Hannover",
+      "en": "King of Great Britain, from 1814 King of Hanover"
+     },
+     "reign": {
+      "en": "1760–1820"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg IV.",
+     "names": {
+      "en": "George IV"
+     },
+     "start": "1820-01",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1820–1830"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Wilhelm IV.",
+     "names": {
+      "en": "William IV"
+     },
+     "start": "1830-06",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1830–1837"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "start": "1837-06",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1837–1851"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg V.",
+     "names": {
+      "en": "George V"
+     },
+     "start": "1851-11",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1851–1866"
+     }
+    },
+    {
+     "era": "pe-prussia",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "start": "1866-09",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1861–1888"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "reign": {
+      "en": "1871–1888"
+     },
+     "start": "1871-01",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Friedrich III.",
+     "names": {
+      "en": "Frederick III"
+     },
+     "reign": {
+      "en": "1888"
+     },
+     "start": "1888-03",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm II.",
+     "names": {
+      "en": "Wilhelm II"
+     },
+     "reign": {
+      "en": "1888–1918"
+     },
+     "start": "1888-06",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Friedrich Ebert",
+     "reign": {
+      "en": "1918–1925"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Paul von Hindenburg",
+     "reign": {
+      "en": "1925–1934"
+     },
+     "start": "1925-05",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-nazi",
+     "name": "Adolf Hitler",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-01",
+     "title": {
+      "de": "Reichskanzler und Diktator",
+      "en": "Reich Chancellor and dictator"
+     }
+    },
+    {
+     "era": "pe-occupation",
+     "name": "Alliierte Militärregierung",
+     "names": {
+      "en": "Allied military government"
+     },
+     "start": "1945-04",
+     "title": {
+      "de": "Besatzungsmacht, erst US-amerikanisch, dann britisch",
+      "en": "Occupying power, first American, then British"
+     },
+     "reign": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braunschweiger-land",
+   "name": {
+    "de": "Braunschweiger Land",
+    "en": "Brunswick countryside"
+   },
+   "eras": [
+    {
+     "id": "bsl-westphalia",
+     "monarchy": true,
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "start": "1806-11",
+     "summary": {
+      "en": "Napoleon ends the duchy of Brunswick; its villages belong to the Kingdom of Westphalia under his brother Jérôme.",
+      "de": "Napoleon beendet das Herzogtum Braunschweig; seine Dörfer gehören zum Königreich Westphalen unter seinem Bruder Jérôme."
+     },
+     "years": {
+      "en": "1806–1813"
+     }
+    },
+    {
+     "id": "bsl-duchy",
+     "monarchy": true,
+     "name": {
+      "de": "Herzogtum Braunschweig",
+      "en": "Duchy of Brunswick"
+     },
+     "start": "1813-11",
+     "summary": {
+      "en": "The Duchy of Brunswick is restored. Duttenstedt, Essinghausen and the Brunswick part of Woltorf belong to it – around 1850 to its Amt Vechelde, later to the district of Braunschweig: border villages next to Hanoverian, from 1866 Prussian, Peine.",
+      "de": "Das Herzogtum Braunschweig wird wiederhergestellt. Duttenstedt, Essinghausen und der braunschweigische Teil Woltorfs gehören dazu – um 1850 zu seinem Amt Vechelde, später zum Kreis Braunschweig: Grenzdörfer neben dem hannoverschen, ab 1866 preußischen Peine."
+     },
+     "years": {
+      "en": "1813–1918"
+     }
+    },
+    {
+     "id": "bsl-free-state",
+     "name": {
+      "de": "Freistaat Braunschweig",
+      "en": "Free State of Brunswick"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The duke abdicates; the villages belong to the Free State of Brunswick.",
+      "de": "Der Herzog dankt ab; die Dörfer gehören zum Freistaat Braunschweig."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "bsl-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazis rule the state of Brunswick from 1933; their dictatorship ends in war and destruction.",
+      "de": "Die Nationalsozialisten regieren das Land Braunschweig ab 1933; ihre Diktatur endet in Krieg und Zerstörung."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "bsl-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "American, then British troops occupy the region.",
+      "de": "Amerikanische, dann britische Truppen besetzen die Region."
+     },
+     "years": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "id": "bsl-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "The district of Braunschweig in Lower Saxony; on 1 March 1974 Duttenstedt and Essinghausen become part of the town of Peine.",
+      "de": "Der Landkreis Braunschweig in Niedersachsen; am 1. März 1974 werden Duttenstedt und Essinghausen Teil der Stadt Peine."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "bsl-westphalia",
+     "name": "Jérôme Bonaparte",
+     "reign": {
+      "en": "1807–1813"
+     },
+     "start": "1806-11",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Friedrich Wilhelm, der Schwarze Herzog",
+     "names": {
+      "en": "Frederick William, the Black Duke"
+     },
+     "reign": {
+      "en": "1813–1815"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Karl II.",
+     "names": {
+      "en": "Charles II"
+     },
+     "reign": {
+      "en": "1815–1830"
+     },
+     "start": "1815-07",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Wilhelm",
+     "names": {
+      "en": "William"
+     },
+     "reign": {
+      "en": "1830–1884"
+     },
+     "start": "1830-09",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Albrecht von Preußen",
+     "names": {
+      "en": "Albert of Prussia"
+     },
+     "reign": {
+      "en": "1885–1906"
+     },
+     "start": "1885-10",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Johann Albrecht zu Mecklenburg",
+     "names": {
+      "en": "John Albert of Mecklenburg"
+     },
+     "reign": {
+      "en": "1907–1913"
+     },
+     "start": "1907-06",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "reign": {
+      "en": "1913–1918"
+     },
+     "start": "1913-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-free-state",
+     "name": "Ministerpräsidenten des Freistaats",
+     "names": {
+      "en": "Minister-presidents of the Free State"
+     },
+     "reign": {
+      "en": "1918–1933"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Chefs der Landesregierung",
+      "en": "Heads of the state government"
+     }
+    },
+    {
+     "era": "bsl-nazi",
+     "name": "Dietrich Klagges",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-05",
+     "title": {
+      "de": "Ministerpräsident des Landes Braunschweig (NSDAP)",
+      "en": "Minister-President of Brunswick (NSDAP)"
+     }
+    },
+    {
+     "era": "bsl-occupation",
+     "name": "Britische Militärregierung",
+     "names": {
+      "en": "British military government"
+     },
+     "reign": {
+      "en": "1945–1946"
+     },
+     "start": "1945-05",
+     "title": {
+      "de": "Besatzungsmacht",
+      "en": "Occupying power"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "id": "synagoge-peine",
+   "name": "Gedenkstätte Synagoge",
+   "names": {
+    "en": "Synagogue Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.32339,
+   "longitude": 10.231614,
+   "radius": 30,
+   "district": "Kernstadt",
+   "wikidata": "Q137342427",
+   "entry": {
+    "en": {
+     "title": "Neue Synagoge Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Neue_Synagoge_Peine",
+     "text": "The New Synagogue of Peine stood from 1907 to 1938 at the corner of Bodenstedtstraße and Goethestraße. Built from 1905 to designs by the Hanover architect F. Rudolf Vogel for the town's growing and prosperous Jewish community, which had had a synagogue at Damm 12 since 1714, it was consecrated in 1907 and included a teacher's flat and a schoolroom. It was destroyed in the November pogrom of 1938; its rubble survives under the mound of the memorial on Hans-Marburger-Straße.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Peine_Synagoge_01.jpg/960px-Peine_Synagoge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Synagoge_01.jpg",
+      "artist": "Klaus Schiewe",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Neue Synagoge Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Neue_Synagoge_Peine",
+     "text": "Die Neue Synagoge in Peine befand sich von 1907 bis 1938 an der Kreuzung Bodenstedtstraße und Goethestraße in Peine.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Peine_Synagoge_01.jpg/960px-Peine_Synagoge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Peine_Synagoge_01.jpg",
+      "artist": "Klaus Schiewe",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1907,
+    "wikidata": "https://www.wikidata.org/wiki/Q137342427",
+    "localized": {
+     "en": {
+      "built": "1905–1907, destroyed 1938",
+      "architects": [
+       "Rudolf Vogel"
+      ],
+      "history": "Peine's Jewish community went back to the early modern period; it had a synagogue at Damm 12 from 1714. As it grew and prospered it wanted a larger, more dignified synagogue: from 1905 the New Synagogue was built to designs by the Hanover architect F. Rudolf Vogel and consecrated in 1907, with a teacher's flat and a schoolroom. In the November pogrom of 1938 it was destroyed."
+     },
+     "de": {
+      "built": "1905–1907, zerstört 1938",
+      "architects": [
+       "Rudolf Vogel"
+      ],
+      "history": "Die jüdische Gemeinde in Peine bestand seit der Frühen Neuzeit, bereits ab 1714 existierte eine Synagoge auf dem Grundstück Damm 12. Mit dem stetigen Wachstum der Gemeinde, die auch wohlhabend war, entstand der Wunsch nach einer größeren und repräsentativen Synagoge. Ab 1905 wurde das Gebäude nach Plänen des hannoverschen Architekten F. Rudolf Vogel errichtet. Die Neue Synagoge wurde schließlich 1907 geweiht und umfasste auch eine Lehrerwohnung sowie einen Schulraum."
+     }
+    }
+   }
+  },
+  {
+   "id": "juedischer-friedhof-peine",
+   "name": "Jüdischer Friedhof",
+   "names": {
+    "en": "Jewish Cemetery"
+   },
+   "category": "cemetery",
+   "latitude": 52.327904,
+   "longitude": 10.199441,
+   "radius": 40,
+   "district": "Kernstadt",
+   "wikidata": "Q98399631",
+   "entry": {
+    "en": {
+     "title": "Jüdischer Friedhof (Peine)",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/J%C3%BCdischer_Friedhof_(Peine)",
+     "text": "Peine's Jewish cemetery lies on An der Laubenkolonie in Telgte. It is first recorded in 1728, when it was enlarged and enclosed by a hedge; about 35 gravestones survive, nine old ones with Hebrew inscriptions among them. A war memorial of 1920 stands here, and a memorial stone of 1957 remembers the victims of National Socialism. Since 1959 the cemetery has been in the care of the association of Jewish communities of Lower Saxony.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/J%C3%BCdischer_Friedhof_Peine_01.jpg/960px-J%C3%BCdischer_Friedhof_Peine_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Peine_01.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Jüdischer Friedhof (Peine)",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/J%C3%BCdischer_Friedhof_(Peine)",
+     "text": "Der Jüdische Friedhof Peine liegt in der niedersächsischen Stadt Peine, der Kreisstadt des gleichnamigen Landkreises.\n\nAuf dem Friedhof An der Laubenkolonie im Stadtbezirk Telgte sind 35 Grabsteine erhalten. Der 3861 m² große Friedhof (Angabe für das Jahr 1970) wird seit 1959 vom Landesverband der Jüdischen Gemeinden von Niedersachsen verwaltet. Für die Jahre 1728 und 1775 wird ein jüdischer Friedhof in Peine erwähnt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/J%C3%BCdischer_Friedhof_Peine_01.jpg/960px-J%C3%BCdischer_Friedhof_Peine_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Peine_01.jpg",
+      "artist": "Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1728,
+    "wikidata": "https://www.wikidata.org/wiki/Q98399631",
+    "localized": {
+     "en": {
+      "built": "first recorded 1728"
+     },
+     "de": {
+      "built": "erstmals erwähnt 1728"
+     }
+    }
+   }
+  },
+  {
+   "id": "gedenkstaette-kastanienallee",
+   "name": "Gedenkstätte an der Kastanienallee",
+   "names": {
+    "en": "Memorial on Kastanienallee"
+   },
+   "category": "memorial",
+   "latitude": 52.333294,
+   "longitude": 10.230213,
+   "radius": 35,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln."
+    }
+   },
+   "facts": {
+    "year": 1937,
+    "localized": {
+     "en": {
+      "built": "1937, memorial 1990s",
+      "architects": [
+       "Joseph Enseling (war memorial)"
+      ]
+     },
+     "de": {
+      "built": "1937, Mahnmal 1990er Jahre",
+      "architects": [
+       "Joseph Enseling (Gefallenendenkmal)"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "germania-peine",
+   "name": "Germania-Denkmal",
+   "names": {
+    "en": "Germania Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.324859,
+   "longitude": 10.233078,
+   "radius": 20,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The Germania, a female figure on a sandstone base, remembers the soldiers of Peine killed in war. Erected as a symbol of victory after the Franco-Prussian War, she holds a drawn sword, wears a crown and raises her right hand to the sky; the laurel wreath it held was later removed. She first stood on the market square, was moved to the Herzberg on Kastanienallee in 1952 and has stood on Senator-Voges-Straße since 1990.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gefallenendenkmal%2C_1%2C_Senator-Voges-Stra%C3%9Fe%2C_Peine%2C_Landkreis_Peine.jpg/960px-Gefallenendenkmal%2C_1%2C_Senator-Voges-Stra%C3%9Fe%2C_Peine%2C_Landkreis_Peine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gefallenendenkmal,_1,_Senator-Voges-Stra%C3%9Fe,_Peine,_Landkreis_Peine.jpg",
+      "artist": "GeorgDerReisende",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die Germania, eine Frauenskulptur auf einem Sandsteinsockel, erinnert an die gefallenen Soldaten der Stadt Peine. Ursprünglich ein Siegessymbol nach dem Deutsch-Französischen Krieg, hält sie ein aus der Scheide gezogenes Schwert, trägt eine Krone und streckt die rechte Hand zum Himmel; den Lorbeerkranz darin hat man später entfernt. Sie stand zuerst am Markt, kam 1952 an den Herzberg zur Kastanienallee und steht seit 1990 an der Senator-Voges-Straße.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gefallenendenkmal%2C_1%2C_Senator-Voges-Stra%C3%9Fe%2C_Peine%2C_Landkreis_Peine.jpg/960px-Gefallenendenkmal%2C_1%2C_Senator-Voges-Stra%C3%9Fe%2C_Peine%2C_Landkreis_Peine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gefallenendenkmal,_1,_Senator-Voges-Stra%C3%9Fe,_Peine,_Landkreis_Peine.jpg",
+      "artist": "GeorgDerReisende",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   }
+  },
+  {
+   "id": "eisengiesser-peine",
+   "name": "Eisengießer-Denkmal",
+   "names": {
+    "en": "Iron Founder Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.316071,
+   "longitude": 10.242413,
+   "radius": 20,
+   "district": "Kernstadt",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "The larger-than-life sandstone figure of an iron founder, made around 1925, is the memorial to the employees of the Ilseder Hütte killed in the First and Second World Wars. In 2003 it was moved from Herner Platz to Gerhard-Lucas-Meyer-Straße by the works.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gerhard-Lucas-Meyer-Stra%C3%9Fe%2C_4%2C_Peine%2C_Landkreis_Peine.jpg/960px-Gerhard-Lucas-Meyer-Stra%C3%9Fe%2C_4%2C_Peine%2C_Landkreis_Peine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gerhard-Lucas-Meyer-Stra%C3%9Fe,_4,_Peine,_Landkreis_Peine.jpg",
+      "artist": "GeorgDerReisende",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+     "text": "Die überlebensgroße Sandsteinfigur eines Eisengießers, um 1925 geschaffen, ist die Gedenkstätte für die im Ersten und Zweiten Weltkrieg gefallenen Mitarbeiter der Ilseder Hütte. 2003 wurde sie vom Herner Platz an die Gerhard-Lucas-Meyer-Straße beim Werk versetzt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gerhard-Lucas-Meyer-Stra%C3%9Fe%2C_4%2C_Peine%2C_Landkreis_Peine.jpg/960px-Gerhard-Lucas-Meyer-Stra%C3%9Fe%2C_4%2C_Peine%2C_Landkreis_Peine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gerhard-Lucas-Meyer-Stra%C3%9Fe,_4,_Peine,_Landkreis_Peine.jpg",
+      "artist": "GeorgDerReisende",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1925,
+    "localized": {
+     "en": {
+      "built": "c. 1925"
+     },
+     "de": {
+      "built": "um 1925"
+     }
+    }
+   }
+  },
+  {
+   "id": "gedenkkapelle-stederdorf",
+   "name": "Gedenkkapelle Stederdorf",
+   "names": {
+    "en": "Stederdorf Memorial Chapel"
+   },
+   "category": "memorial",
+   "latitude": 52.348865,
+   "longitude": 10.24908,
+   "radius": 20,
+   "district": "Stederdorf",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+     "text": "At the churchyard of St. Peter's in Stederdorf a small rubble-stone chapel set into the churchyard wall remembers the dead of the Second World War; it has a room for prayer and a round window towards the street. The churchyard also holds the memorial to the dead of the First World War, a pillar with a cross and a lowered helmet in front of a wall with their names.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif/lossy-page1-960px-Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif",
+      "artist": "Hans-Joachim Engelhardt",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+     "text": "Am Kirchhof der Stederdorfer St.-Petrus-Kirche erinnert eine kleine Kapelle aus Bruchstein an die Gefallenen des Zweiten Weltkriegs: in die Kirchhofmauer gesetzt, mit einem Andachtsraum und einem Rundfenster zur Straße. Auf dem Kirchhof steht auch das Kriegerdenkmal für die Gefallenen des Ersten Weltkriegs, ein Pfeiler mit Kreuz und niedergelegtem Helm vor einer Mauer mit ihren Namen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif/lossy-page1-960px-Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapelle_Sankt_Petrus_Stederdorf_Martin_Luther_Strasse_Gefallene_Weltkrieg_2.tif",
+      "artist": "Hans-Joachim Engelhardt",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   }
+  },
+  {
+   "id": "kriegerdenkmal-handorf",
+   "name": "Kriegerdenkmal Handorf",
+   "names": {
+    "en": "Handorf War Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.2935,
+   "longitude": 10.210763,
+   "radius": 20,
+   "district": "Handorf",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+     "text": "Handorf's memorial to the soldiers killed in the First and Second World Wars is a circle of stone tablets around a central stele with the bronze relief of a mourning woman; it was made around 1921 and 1950.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kriegerdenkmal_in_Handorf_%28Peine%29_IMG_4869.jpg/960px-Kriegerdenkmal_in_Handorf_%28Peine%29_IMG_4869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Handorf_(Peine)_IMG_4869.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+     "text": "Das Gefallenendenkmal in Handorf für die Soldaten des Ersten und Zweiten Weltkriegs ist eine kreisförmige Anlage mit Steintafeln und einer Stele in der Mitte, die das Bronzerelief einer trauernden Frau trägt; es entstand um 1921 und 1950.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kriegerdenkmal_in_Handorf_%28Peine%29_IMG_4869.jpg/960px-Kriegerdenkmal_in_Handorf_%28Peine%29_IMG_4869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Handorf_(Peine)_IMG_4869.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1921,
+    "localized": {
+     "en": {
+      "built": "c. 1921 and 1950"
+     },
+     "de": {
+      "built": "um 1921 und 1950"
+     }
+    }
+   }
+  },
+  {
+   "id": "kriegerdenkmal-duttenstedt",
+   "name": "Kriegerdenkmal Duttenstedt",
+   "names": {
+    "en": "Duttenstedt War Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.345077,
+   "longitude": 10.296384,
+   "radius": 15,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "On the north side of Duttenstedt's old churchyard stands the war memorial: a sandstone pillar with a mourning wreath in relief and an inscription for the men of the village killed in the First World War, an Iron Cross in its triangular gable; its date is carved on the back. Massive sandstone blocks with the names of those killed in the Second World War were added on both sides later. On the south side of the churchyard lies a grave monument of boulders from 1913.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg/960px-Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Duttenstedt_(Peine)_IMG_4859.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "Auf der Nordseite des alten Kirchhofs von Duttenstedt steht das Kriegerdenkmal: ein Sandsteinpfeiler mit Trauerkranzrelief und einer Gedenkschrift für die Gefallenen des Ersten Weltkriegs, im Dreiecksgiebel ein Eisernes Kreuz; datiert ist er auf der Rückseite. Später kamen zu beiden Seiten massive Sandsteinblöcke mit den Namen der Gefallenen des Zweiten Weltkriegs hinzu. Auf der Südseite des Kirchhofs liegt ein Grabmal aus Findlingen von 1913.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg/960px-Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Duttenstedt_(Peine)_IMG_4859.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   }
+  }
+ ],
+ "remembrance": {
+  "chapters": [
+   {
+    "id": "pe-jewish",
+    "title": {
+     "en": "Peine's Jews",
+     "de": "Die Peiner Juden"
+    },
+    "years": {
+     "en": "1714–1945"
+    },
+    "text": {
+     "en": "Peine had a Jewish community from the early modern period; from 1714 it had a synagogue at Damm 12, and in 1907 it consecrated a larger new one. Under the Nazi dictatorship Peine's Jews were deprived of their rights, persecuted, driven out and murdered; in the November pogrom of 1938 their synagogue was destroyed.",
+     "de": "In Peine gab es seit der Frühen Neuzeit eine jüdische Gemeinde; ab 1714 hatte sie eine Synagoge am Damm 12, 1907 weihte sie eine größere neue. Unter der NS-Diktatur wurden die Peiner Juden entrechtet, verfolgt, vertrieben und ermordet; im Novemberpogrom 1938 wurde ihre Synagoge zerstört."
+    },
+    "places": [
+     {
+      "sight": "synagoge-peine",
+      "remembers": {
+       "en": "The New Synagogue, consecrated in 1907 and destroyed in the November pogrom of 1938. Its rubble lies under the mound of this memorial.",
+       "de": "Die Neue Synagoge, 1907 geweiht und im Novemberpogrom 1938 zerstört. Ihre Trümmer liegen unter der Aufschüttung dieser Gedenkstätte."
+      }
+     },
+     {
+      "sight": "juedischer-friedhof-peine",
+      "remembers": {
+       "en": "The cemetery of Peine's Jewish community, recorded since 1728, with about 35 gravestones and a memorial stone of 1957 to the victims of National Socialism.",
+       "de": "Der Friedhof der jüdischen Gemeinde Peines, seit 1728 bezeugt, mit etwa 35 Grabsteinen und einem Gedenkstein von 1957 für die Opfer des Nationalsozialismus."
+      }
+     }
+    ]
+   },
+   {
+    "id": "pe-war",
+    "title": {
+     "en": "War and its dead",
+     "de": "Der Krieg und seine Toten"
+    },
+    "years": {
+     "en": "1870–1945"
+    },
+    "text": {
+     "en": "Peine and its villages remember the men they lost in the war of 1870–71 and in the two world wars with memorials in the town, at the steelworks and by the village churches. The memorial on Kastanienallee also recalls the crimes committed under National Socialism.",
+     "de": "Peine und seine Dörfer erinnern an die Männer, die sie im Krieg 1870/71 und in den beiden Weltkriegen verloren haben, mit Denkmälern in der Stadt, am Stahlwerk und an den Dorfkirchen. Die Gedenkstätte an der Kastanienallee erinnert zudem an die Verbrechen im Nationalsozialismus."
+    },
+    "places": [
+     {
+      "sight": "gedenkstaette-kastanienallee",
+      "remembers": {
+       "en": "Joseph Enseling's war memorial of 1937 for the dead of the world wars and, facing it, a memorial of the 1990s to the atrocities committed under National Socialism.",
+       "de": "Joseph Enselings Gefallenendenkmal von 1937 für die Toten der Weltkriege und, ihm gegenüber, ein Mahnmal der 1990er Jahre für die Gräuel des Nationalsozialismus."
+      }
+     },
+     {
+      "sight": "germania-peine",
+      "remembers": {
+       "en": "Erected as a symbol of victory after the Franco-Prussian War, the Germania now remembers Peine's soldiers killed in war.",
+       "de": "Als Siegessymbol nach dem Deutsch-Französischen Krieg errichtet, erinnert die Germania heute an die gefallenen Soldaten Peines."
+      }
+     },
+     {
+      "sight": "eisengiesser-peine",
+      "remembers": {
+       "en": "The employees of the Ilseder Hütte killed in the First and Second World Wars, remembered by the figure of an iron founder.",
+       "de": "Die im Ersten und Zweiten Weltkrieg gefallenen Mitarbeiter der Ilseder Hütte, in der Gestalt eines Eisengießers."
+      }
+     },
+     {
+      "sight": "gedenkkapelle-stederdorf",
+      "remembers": {
+       "en": "Stederdorf's dead of the Second World War, in a small stone chapel in the churchyard wall; beside it the memorial to those of the First.",
+       "de": "Die Stederdorfer Toten des Zweiten Weltkriegs, in einer kleinen Steinkapelle in der Kirchhofmauer; daneben das Denkmal für die des Ersten."
+      }
+     },
+     {
+      "sight": "kriegerdenkmal-handorf",
+      "remembers": {
+       "en": "Handorf's soldiers killed in both world wars, mourned by the bronze figure of a woman.",
+       "de": "Die in beiden Weltkriegen gefallenen Soldaten aus Handorf, betrauert von der Bronzefigur einer Frau."
+      }
+     },
+     {
+      "sight": "kriegerdenkmal-duttenstedt",
+      "remembers": {
+       "en": "The men of Duttenstedt killed in the First World War, with the names of those killed in the Second added on both sides.",
+       "de": "Die im Ersten Weltkrieg gefallenen Männer aus Duttenstedt; zu beiden Seiten die Namen der Gefallenen des Zweiten."
+      }
+     }
+    ]
+   }
+  ],
+  "tours": [
+   {
+    "id": "pe-town-walk",
+    "title": {
+     "en": "Remembrance in the town",
+     "de": "Erinnern in der Stadt"
+    },
+    "text": {
+     "en": "From the site of the synagogue past the Germania to the memorial on Kastanienallee by the Herzberg, then west to the Jewish cemetery in Telgte.",
+     "de": "Von der Stelle der Synagoge an der Germania vorbei zur Gedenkstätte an der Kastanienallee am Herzberg, dann nach Westen zum jüdischen Friedhof in Telgte."
+    },
+    "stops": [
+     "synagoge-peine",
+     "germania-peine",
+     "gedenkstaette-kastanienallee",
+     "juedischer-friedhof-peine"
+    ]
+   }
+  ]
+ }
+}

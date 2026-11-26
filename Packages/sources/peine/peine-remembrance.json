@@ -1,0 +1,66 @@
+{
+ "about": "Places of remembrance in Peine, as a short history and as a walk. They are not part of the game. Each place of remembrance (category memorial or cemetery in peine-sights.json) is in exactly one chapter.",
+ "chapters": [
+  {
+   "id": "pe-jewish",
+   "title": "Peine's Jews",
+   "years": "1714–1945",
+   "text": "Peine had a Jewish community from the early modern period; from 1714 it had a synagogue at Damm 12, and in 1907 it consecrated a larger new one. Under the Nazi dictatorship Peine's Jews were deprived of their rights, persecuted, driven out and murdered; in the November pogrom of 1938 their synagogue was destroyed.",
+   "places": [
+    {
+     "sight": "synagoge-peine",
+     "remembers": "The New Synagogue, consecrated in 1907 and destroyed in the November pogrom of 1938. Its rubble lies under the mound of this memorial."
+    },
+    {
+     "sight": "juedischer-friedhof-peine",
+     "remembers": "The cemetery of Peine's Jewish community, recorded since 1728, with about 35 gravestones and a memorial stone of 1957 to the victims of National Socialism."
+    }
+   ]
+  },
+  {
+   "id": "pe-war",
+   "title": "War and its dead",
+   "years": "1870–1945",
+   "text": "Peine and its villages remember the men they lost in the war of 1870–71 and in the two world wars with memorials in the town, at the steelworks and by the village churches. The memorial on Kastanienallee also recalls the crimes committed under National Socialism.",
+   "places": [
+    {
+     "sight": "gedenkstaette-kastanienallee",
+     "remembers": "Joseph Enseling's war memorial of 1937 for the dead of the world wars and, facing it, a memorial of the 1990s to the atrocities committed under National Socialism."
+    },
+    {
+     "sight": "germania-peine",
+     "remembers": "Erected as a symbol of victory after the Franco-Prussian War, the Germania now remembers Peine's soldiers killed in war."
+    },
+    {
+     "sight": "eisengiesser-peine",
+     "remembers": "The employees of the Ilseder Hütte killed in the First and Second World Wars, remembered by the figure of an iron founder."
+    },
+    {
+     "sight": "gedenkkapelle-stederdorf",
+     "remembers": "Stederdorf's dead of the Second World War, in a small stone chapel in the churchyard wall; beside it the memorial to those of the First."
+    },
+    {
+     "sight": "kriegerdenkmal-handorf",
+     "remembers": "Handorf's soldiers killed in both world wars, mourned by the bronze figure of a woman."
+    },
+    {
+     "sight": "kriegerdenkmal-duttenstedt",
+     "remembers": "The men of Duttenstedt killed in the First World War, with the names of those killed in the Second added on both sides."
+    }
+   ]
+  }
+ ],
+ "tours": [
+  {
+   "id": "pe-town-walk",
+   "title": "Remembrance in the town",
+   "text": "From the site of the synagogue past the Germania to the memorial on Kastanienallee by the Herzberg, then west to the Jewish cemetery in Telgte.",
+   "stops": [
+    "synagoge-peine",
+    "germania-peine",
+    "gedenkstaette-kastanienallee",
+    "juedischer-friedhof-peine"
+   ]
+  }
+ ]
+}

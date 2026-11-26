@@ -1,0 +1,1238 @@
+{
+ "format": "mapquest-sights",
+ "formatVersion": 1,
+ "id": "mapquest.peine.duttenstedt",
+ "version": "2026.11.26",
+ "title": {
+  "en": "Duttenstedt",
+  "de": "Duttenstedt"
+ },
+ "summary": {
+  "en": "A thousand years of Duttenstedt: its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg and the war memorial – a Brunswick village until 1974, with its own rulers.",
+  "de": "Tausend Jahre Duttenstedt: die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg und das Kriegerdenkmal – bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."
+ },
+ "publisher": "MapQuest",
+ "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
+ "language": "de",
+ "region": {
+  "id": "peine",
+  "name": {
+   "en": "Peine"
+  },
+  "bounds": {
+   "south": 52.258,
+   "west": 10.1177,
+   "north": 52.3745,
+   "east": 10.3479
+  }
+ },
+ "chronicles": [
+  {
+   "id": "peine",
+   "name": {
+    "en": "Peine"
+   },
+   "eras": [
+    {
+     "id": "pe-lordship",
+     "name": {
+      "de": "Burg und Herrschaft Peine",
+      "en": "Peine Castle and its lords"
+     },
+     "years": {
+      "en": "1130–1260"
+     },
+     "start": "1130-01",
+     "monarchy": true,
+     "summary": {
+      "en": "A castle, probably guarding a ford of the Fuhse; its lords are recorded from 1130. Around 1220 Gunzelin von Wolfenbüttel founds the town south of the castle, which receives town rights in 1223.",
+      "de": "Eine Burg, die wohl eine Furt der Fuhse schützt; ihre Herren sind seit 1130 bezeugt. Um 1220 gründet Gunzelin von Wolfenbüttel südlich der Burg die Stadt, die 1223 Stadtrecht erhält."
+     }
+    },
+    {
+     "id": "pe-hildesheim",
+     "name": {
+      "de": "Hochstift Hildesheim",
+      "en": "Prince-Bishopric of Hildesheim"
+     },
+     "years": {
+      "en": "1260–1802"
+     },
+     "start": "1260-01",
+     "monarchy": true,
+     "summary": {
+      "en": "From 1260 castle, town and county belong to the bishops of Hildesheim. The castle becomes the seat of their Amt Peine, in the 17th century a fortress; until 1428 Peine mints the bishopric's coins.",
+      "de": "Ab 1260 gehören Burg, Stadt und Grafschaft den Bischöfen von Hildesheim. Die Burg wird Sitz ihres Amtes Peine, im 17. Jahrhundert eine Festung; bis 1428 prägt Peine die Münzen des Hochstifts."
+     }
+    },
+    {
+     "id": "pe-prussia-early",
+     "name": {
+      "de": "Preußen",
+      "en": "Prussia"
+     },
+     "years": {
+      "en": "1802–1807"
+     },
+     "start": "1802-08",
+     "monarchy": true,
+     "summary": {
+      "en": "The prince-bishopric is secularised: Peine comes to Prussia.",
+      "de": "Das Hochstift wird säkularisiert: Peine kommt an Preußen."
+     }
+    },
+    {
+     "id": "pe-westphalia",
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "years": {
+      "en": "1807–1813"
+     },
+     "start": "1807-08",
+     "monarchy": true,
+     "summary": {
+      "en": "Napoleon makes his brother Jérôme king of a new Kingdom of Westphalia, Peine included.",
+      "de": "Napoleon macht seinen Bruder Jérôme zum König eines neuen Königreichs Westphalen, zu dem auch Peine gehört."
+     }
+    },
+    {
+     "id": "pe-hanover",
+     "name": {
+      "de": "Königreich Hannover",
+      "en": "Kingdom of Hanover"
+     },
+     "years": {
+      "en": "1813–1866"
+     },
+     "start": "1813-11",
+     "monarchy": true,
+     "summary": {
+      "en": "After Napoleon's defeat Peine comes to Hanover – a kingdom from 1814 –, for good in 1815. In 1858 Gerhard Lucas Meyer founds the Ilseder Hütte, based in Peine: the start of Peine's steel.",
+      "de": "Nach Napoleons Niederlage kommt Peine an Hannover – ab 1814 ein Königreich –, endgültig 1815. 1858 gründet Gerhard Lucas Meyer die Ilseder Hütte mit Sitz in Peine: der Anfang des Peiner Stahls."
+     }
+    },
+    {
+     "id": "pe-prussia",
+     "name": {
+      "de": "Königreich Preußen",
+      "en": "Kingdom of Prussia"
+     },
+     "years": {
+      "en": "1866–1871"
+     },
+     "start": "1866-09",
+     "monarchy": true,
+     "summary": {
+      "en": "Prussia annexes the Kingdom of Hanover; Peine becomes part of the Prussian Province of Hanover.",
+      "de": "Preußen annektiert das Königreich Hannover; Peine gehört nun zur preußischen Provinz Hannover."
+     }
+    },
+    {
+     "id": "pe-empire",
+     "name": {
+      "de": "Deutsches Kaiserreich",
+      "en": "German Empire"
+     },
+     "years": {
+      "en": "1871–1918"
+     },
+     "start": "1871-01",
+     "monarchy": true,
+     "summary": {
+      "en": "Peine grows with its steel: the rolling mill founded in 1872 makes the heavy girders known as \"Peiner Träger\". In 1885 the town becomes the seat of the new district of Peine.",
+      "de": "Peine wächst mit seinem Stahl: Das 1872 gegründete Walzwerk stellt die schweren Träger her, die als „Peiner Träger“ bekannt werden. 1885 wird die Stadt Sitz des neuen Kreises Peine."
+     }
+    },
+    {
+     "id": "pe-weimar",
+     "name": {
+      "de": "Weimarer Republik",
+      "en": "Weimar Republic"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The Kaiser abdicates; Peine is a town of steelworkers in the Free State of Prussia, part of the Weimar Republic.",
+      "de": "Der Kaiser dankt ab; Peine ist eine Stadt der Stahlarbeiter im Freistaat Preußen, Teil der Weimarer Republik."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "pe-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazi dictatorship persecutes Peine's Jews; their synagogue is destroyed in 1938. From 1939 an iron ore mine is sunk at Telgte; from 1943 it mines ore for the war.",
+      "de": "Die NS-Diktatur verfolgt die Peiner Juden; ihre Synagoge wird 1938 zerstört. Ab 1939 wird in Telgte ein Eisenerzbergwerk abgeteuft, ab 1943 fördert es Erz für den Krieg."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "pe-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "years": {
+      "en": "1945–1946"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "On 10 April 1945 Peine surrenders to the advancing US Army and is spared further shelling; it then lies in the British zone.",
+      "de": "Am 10. April 1945 ergibt sich Peine der vorrückenden US-Armee und bleibt so von weiterem Beschuss verschont; danach liegt es in der britischen Zone."
+     }
+    },
+    {
+     "id": "pe-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "Peine in Lower Saxony. In 1974 the villages around it become part of the town, among them Duttenstedt and Essinghausen.",
+      "de": "Peine in Niedersachsen. 1974 werden die Dörfer ringsum Teil der Stadt, darunter Duttenstedt und Essinghausen."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "pe-lordship",
+     "name": "Herren von Peine",
+     "names": {
+      "en": "Lords of Peine"
+     },
+     "start": "1130-01",
+     "title": {
+      "de": "Ministerialen, Herren der Burg",
+      "en": "Ministeriales, lords of the castle"
+     },
+     "reign": {
+      "de": "ab 1130 bezeugt",
+      "en": "recorded from 1130"
+     }
+    },
+    {
+     "era": "pe-lordship",
+     "name": "Gunzelin von Wolfenbüttel",
+     "start": "1201-01",
+     "title": {
+      "de": "Truchsess Kaiser Ottos IV., Herr von Peine",
+      "en": "Seneschal of Emperor Otto IV, lord of Peine"
+     },
+     "reign": {
+      "de": "um 1200–1260",
+      "en": "c. 1200–1260"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Otto I. von Braunschweig-Lüneburg",
+     "names": {
+      "en": "Otto I of Brunswick-Lüneburg"
+     },
+     "start": "1260-01",
+     "title": {
+      "de": "Bischof von Hildesheim",
+      "en": "Bishop of Hildesheim"
+     },
+     "reign": {
+      "en": "1260–1279"
+     }
+    },
+    {
+     "era": "pe-hildesheim",
+     "name": "Fürstbischöfe von Hildesheim",
+     "names": {
+      "en": "Prince-bishops of Hildesheim"
+     },
+     "start": "1279-07",
+     "title": {
+      "de": "Landesherren des Hochstifts",
+      "en": "Rulers of the prince-bishopric"
+     },
+     "reign": {
+      "en": "1279–1802"
+     }
+    },
+    {
+     "era": "pe-prussia-early",
+     "name": "Friedrich Wilhelm III.",
+     "names": {
+      "en": "Frederick William III"
+     },
+     "start": "1802-08",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1797–1840"
+     }
+    },
+    {
+     "era": "pe-westphalia",
+     "name": "Jérôme Bonaparte",
+     "start": "1807-08",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     },
+     "reign": {
+      "en": "1807–1813"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg III.",
+     "names": {
+      "en": "George III"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "König von Großbritannien, ab 1814 König von Hannover",
+      "en": "King of Great Britain, from 1814 King of Hanover"
+     },
+     "reign": {
+      "en": "1760–1820"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg IV.",
+     "names": {
+      "en": "George IV"
+     },
+     "start": "1820-01",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1820–1830"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Wilhelm IV.",
+     "names": {
+      "en": "William IV"
+     },
+     "start": "1830-06",
+     "title": {
+      "de": "König des Vereinigten Königreichs und von Hannover",
+      "en": "King of the United Kingdom and of Hanover"
+     },
+     "reign": {
+      "en": "1830–1837"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "start": "1837-06",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1837–1851"
+     }
+    },
+    {
+     "era": "pe-hanover",
+     "name": "Georg V.",
+     "names": {
+      "en": "George V"
+     },
+     "start": "1851-11",
+     "title": {
+      "de": "König von Hannover",
+      "en": "King of Hanover"
+     },
+     "reign": {
+      "en": "1851–1866"
+     }
+    },
+    {
+     "era": "pe-prussia",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "start": "1866-09",
+     "title": {
+      "de": "König von Preußen",
+      "en": "King of Prussia"
+     },
+     "reign": {
+      "en": "1861–1888"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm I.",
+     "names": {
+      "en": "William I"
+     },
+     "reign": {
+      "en": "1871–1888"
+     },
+     "start": "1871-01",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Friedrich III.",
+     "names": {
+      "en": "Frederick III"
+     },
+     "reign": {
+      "en": "1888"
+     },
+     "start": "1888-03",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-empire",
+     "name": "Wilhelm II.",
+     "names": {
+      "en": "Wilhelm II"
+     },
+     "reign": {
+      "en": "1888–1918"
+     },
+     "start": "1888-06",
+     "title": {
+      "de": "Deutscher Kaiser und König von Preußen",
+      "en": "German Emperor and King of Prussia"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Friedrich Ebert",
+     "reign": {
+      "en": "1918–1925"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-weimar",
+     "name": "Paul von Hindenburg",
+     "reign": {
+      "en": "1925–1934"
+     },
+     "start": "1925-05",
+     "title": {
+      "de": "Reichspräsident",
+      "en": "Reich President"
+     }
+    },
+    {
+     "era": "pe-nazi",
+     "name": "Adolf Hitler",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-01",
+     "title": {
+      "de": "Reichskanzler und Diktator",
+      "en": "Reich Chancellor and dictator"
+     }
+    },
+    {
+     "era": "pe-occupation",
+     "name": "Alliierte Militärregierung",
+     "names": {
+      "en": "Allied military government"
+     },
+     "start": "1945-04",
+     "title": {
+      "de": "Besatzungsmacht, erst US-amerikanisch, dann britisch",
+      "en": "Occupying power, first American, then British"
+     },
+     "reign": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "pe-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braunschweiger-land",
+   "name": {
+    "de": "Braunschweiger Land",
+    "en": "Brunswick countryside"
+   },
+   "eras": [
+    {
+     "id": "bsl-westphalia",
+     "monarchy": true,
+     "name": {
+      "de": "Königreich Westphalen",
+      "en": "Kingdom of Westphalia"
+     },
+     "start": "1806-11",
+     "summary": {
+      "en": "Napoleon ends the duchy of Brunswick; its villages belong to the Kingdom of Westphalia under his brother Jérôme.",
+      "de": "Napoleon beendet das Herzogtum Braunschweig; seine Dörfer gehören zum Königreich Westphalen unter seinem Bruder Jérôme."
+     },
+     "years": {
+      "en": "1806–1813"
+     }
+    },
+    {
+     "id": "bsl-duchy",
+     "monarchy": true,
+     "name": {
+      "de": "Herzogtum Braunschweig",
+      "en": "Duchy of Brunswick"
+     },
+     "start": "1813-11",
+     "summary": {
+      "en": "The Duchy of Brunswick is restored. Duttenstedt, Essinghausen and the Brunswick part of Woltorf belong to it – around 1850 to its Amt Vechelde, later to the district of Braunschweig: border villages next to Hanoverian, from 1866 Prussian, Peine.",
+      "de": "Das Herzogtum Braunschweig wird wiederhergestellt. Duttenstedt, Essinghausen und der braunschweigische Teil Woltorfs gehören dazu – um 1850 zu seinem Amt Vechelde, später zum Kreis Braunschweig: Grenzdörfer neben dem hannoverschen, ab 1866 preußischen Peine."
+     },
+     "years": {
+      "en": "1813–1918"
+     }
+    },
+    {
+     "id": "bsl-free-state",
+     "name": {
+      "de": "Freistaat Braunschweig",
+      "en": "Free State of Brunswick"
+     },
+     "start": "1918-11",
+     "summary": {
+      "en": "The duke abdicates; the villages belong to the Free State of Brunswick.",
+      "de": "Der Herzog dankt ab; die Dörfer gehören zum Freistaat Braunschweig."
+     },
+     "years": {
+      "en": "1918–1933"
+     }
+    },
+    {
+     "id": "bsl-nazi",
+     "name": {
+      "de": "Zeit des Nationalsozialismus",
+      "en": "Nazi Germany"
+     },
+     "start": "1933-01",
+     "summary": {
+      "en": "The Nazis rule the state of Brunswick from 1933; their dictatorship ends in war and destruction.",
+      "de": "Die Nationalsozialisten regieren das Land Braunschweig ab 1933; ihre Diktatur endet in Krieg und Zerstörung."
+     },
+     "years": {
+      "en": "1933–1945"
+     }
+    },
+    {
+     "id": "bsl-occupation",
+     "name": {
+      "de": "Alliierte Besatzung",
+      "en": "Allied occupation"
+     },
+     "start": "1945-04",
+     "summary": {
+      "en": "American, then British troops occupy the region.",
+      "de": "Amerikanische, dann britische Truppen besetzen die Region."
+     },
+     "years": {
+      "en": "1945–1946"
+     }
+    },
+    {
+     "id": "bsl-lower-saxony",
+     "name": {
+      "de": "Niedersachsen",
+      "en": "Lower Saxony"
+     },
+     "start": "1946-11",
+     "summary": {
+      "en": "The district of Braunschweig in Lower Saxony; on 1 March 1974 Duttenstedt and Essinghausen become part of the town of Peine.",
+      "de": "Der Landkreis Braunschweig in Niedersachsen; am 1. März 1974 werden Duttenstedt und Essinghausen Teil der Stadt Peine."
+     },
+     "years": {
+      "de": "seit 1946",
+      "en": "since 1946"
+     }
+    }
+   ],
+   "rulers": [
+    {
+     "era": "bsl-westphalia",
+     "name": "Jérôme Bonaparte",
+     "reign": {
+      "en": "1807–1813"
+     },
+     "start": "1806-11",
+     "title": {
+      "de": "König von Westphalen",
+      "en": "King of Westphalia"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Friedrich Wilhelm, der Schwarze Herzog",
+     "names": {
+      "en": "Frederick William, the Black Duke"
+     },
+     "reign": {
+      "en": "1813–1815"
+     },
+     "start": "1813-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Karl II.",
+     "names": {
+      "en": "Charles II"
+     },
+     "reign": {
+      "en": "1815–1830"
+     },
+     "start": "1815-07",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Wilhelm",
+     "names": {
+      "en": "William"
+     },
+     "reign": {
+      "en": "1830–1884"
+     },
+     "start": "1830-09",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Albrecht von Preußen",
+     "names": {
+      "en": "Albert of Prussia"
+     },
+     "reign": {
+      "en": "1885–1906"
+     },
+     "start": "1885-10",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Johann Albrecht zu Mecklenburg",
+     "names": {
+      "en": "John Albert of Mecklenburg"
+     },
+     "reign": {
+      "en": "1907–1913"
+     },
+     "start": "1907-06",
+     "title": {
+      "de": "Regent des Herzogtums",
+      "en": "Regent of the duchy"
+     }
+    },
+    {
+     "era": "bsl-duchy",
+     "name": "Ernst August",
+     "names": {
+      "en": "Ernest Augustus"
+     },
+     "reign": {
+      "en": "1913–1918"
+     },
+     "start": "1913-11",
+     "title": {
+      "de": "Herzog von Braunschweig",
+      "en": "Duke of Brunswick"
+     }
+    },
+    {
+     "era": "bsl-free-state",
+     "name": "Ministerpräsidenten des Freistaats",
+     "names": {
+      "en": "Minister-presidents of the Free State"
+     },
+     "reign": {
+      "en": "1918–1933"
+     },
+     "start": "1918-11",
+     "title": {
+      "de": "Chefs der Landesregierung",
+      "en": "Heads of the state government"
+     }
+    },
+    {
+     "era": "bsl-nazi",
+     "name": "Dietrich Klagges",
+     "reign": {
+      "en": "1933–1945"
+     },
+     "start": "1933-05",
+     "title": {
+      "de": "Ministerpräsident des Landes Braunschweig (NSDAP)",
+      "en": "Minister-President of Brunswick (NSDAP)"
+     }
+    },
+    {
+     "era": "bsl-occupation",
+     "name": "Britische Militärregierung",
+     "names": {
+      "en": "British military government"
+     },
+     "reign": {
+      "en": "1945–1946"
+     },
+     "start": "1945-05",
+     "title": {
+      "de": "Besatzungsmacht",
+      "en": "Occupying power"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1946–1955"
+     },
+     "start": "1946-11",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Heinrich Hellwege",
+     "reign": {
+      "en": "1955–1959"
+     },
+     "start": "1955-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Hinrich Wilhelm Kopf",
+     "reign": {
+      "en": "1959–1961"
+     },
+     "start": "1959-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Georg Diederichs",
+     "reign": {
+      "en": "1961–1970"
+     },
+     "start": "1961-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Alfred Kubel",
+     "reign": {
+      "en": "1970–1976"
+     },
+     "start": "1970-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Ernst Albrecht",
+     "reign": {
+      "en": "1976–1990"
+     },
+     "start": "1976-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Schröder",
+     "reign": {
+      "en": "1990–1998"
+     },
+     "start": "1990-06",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Gerhard Glogowski",
+     "reign": {
+      "en": "1998–1999"
+     },
+     "start": "1998-10",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Sigmar Gabriel",
+     "reign": {
+      "en": "1999–2003"
+     },
+     "start": "1999-12",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Christian Wulff",
+     "reign": {
+      "en": "2003–2010"
+     },
+     "start": "2003-03",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "David McAllister",
+     "reign": {
+      "en": "2010–2013"
+     },
+     "start": "2010-07",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Stephan Weil",
+     "reign": {
+      "en": "2013–2025"
+     },
+     "start": "2013-02",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    },
+    {
+     "era": "bsl-lower-saxony",
+     "name": "Olaf Lies",
+     "reign": {
+      "de": "seit 2025",
+      "en": "since 2025"
+     },
+     "start": "2025-05",
+     "title": {
+      "de": "Ministerpräsident von Niedersachsen",
+      "en": "Minister-President of Lower Saxony"
+     }
+    }
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "id": "johanniskirche-duttenstedt",
+   "name": "St.-Johannis-Kirche",
+   "names": {
+    "en": "St. John's Church"
+   },
+   "category": "church",
+   "latitude": 52.344985,
+   "longitude": 10.296701,
+   "radius": 35,
+   "district": "Duttenstedt",
+   "wikidata": "Q1267991",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Duttenstedt",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "St. John's (St.-Johannis-Kirche) is the Lutheran church of Duttenstedt. It was built in 1897–98 in Gothic Revival forms, of brick with sandstone reveals and gables: a hall of three bays, continued in the west by a tower with a pointed spire and in the east by a recessed rectangular choir with a large tracery window. It replaced a small village church that bore the year 1677 over its north door and was pulled down in 1897 because it had become unsafe. A communion service about 300 years old came from the old church; its altar, the “Duttenstedt Altar”, a fine example of early Lutheran church art after Flemish models, is kept in the Herzog Anton Ulrich Museum in Braunschweig.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg/960px-St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Johannis-Kirche_in_Duttenstedt_(Peine).jpg",
+      "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Duttenstedt",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "Duttenstedt liegt im altsächsischen Gebiet, das von Karl dem Großen um 800 ins Frankenreich eingegliedert und christianisiert wurde. Über die ältere Kirchengeschichte des Ortes ist nichts bekannt, doch dürfte die Familie von Oberg, die später das Patronatsrecht über die Kirche ausübte und sie als Grablege nutzte, schon im Mittelalter hier eine Eigenkirche besessen haben.\n\nMitte des 16. Jahrhunderts wurde im Herzogtum Braunschweig-Lüneburg die lutherische Reformation eingeführt. Die alte kleine Dorfkirche, die 1897 wegen Baufälligkeit abgerissen wurde, stammte laut einer Jahreszahl am Nordeingang aus dem Jahr 1677. Von ihrer Ausstattung befindet sich ein 300 Jahre altes Abendmahlsgeschirr in der heutigen Kirche. Der Duttenstedter Altar, ein wertvolles Beispiel früher lutherischer Kirchenkunst nach flämischen Vorlagen, wird im Herzog Anton Ulrich-Museum in Braunschweig aufbewahrt.\n\nIn den Jahren 1897/98 wurde die heutige Kirche in neugotischen Formen aus Backstein mit Sandsteinlaibungen und -giebeln erbaut. Die dreijochige Halle wird im Westen von einem spitzhaubengekrönten Turm, im Osten von einem eingezogenen Rechteckchor mit großem Maßwerkfenster fortgesetzt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg/960px-St.-Johannis-Kirche_in_Duttenstedt_%28Peine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:St.-Johannis-Kirche_in_Duttenstedt_(Peine).jpg",
+      "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1897,
+    "wikidata": "https://www.wikidata.org/wiki/Q1267991",
+    "localized": {
+     "en": {
+      "built": "1897–1898",
+      "styles": [
+       "Gothic Revival"
+      ],
+      "history": "Duttenstedt was first mentioned in a charter of Emperor Otto II in 973. The von Oberg family, who held jurisdiction in the village from 1387 and owned the manor and the castle before it, later held the patronage of the church and used it as their burial place; they probably had a church of their own here already in the Middle Ages. The Lutheran Reformation came in the middle of the 16th century, under the dukes of Brunswick. Duttenstedt belonged to the district of Braunschweig until it became part of Peine on 1 March 1974. In 1982 the village and its church, with the villagers taking part, were the setting of the science-fiction television film “Im Zeichen des Kreuzes” (In the Sign of the Cross); the church was its central location."
+     },
+     "de": {
+      "built": "1897–1898",
+      "styles": [
+       "Neugotik"
+      ],
+      "history": "Erste Erwähnung fand der Ort in einer Urkunde des Kaiser Otto II. im Jahr 973. Seit 1387 übte die Familie von Oberg die Gerichtsbarkeit in Duttenstedt aus, in deren Besitz sich auch das Rittergut und vorangegangene Burg Duttenstedt befand.\n\nAnlässlich der Gebietsreform wurde Duttenstedt am 1. März 1974 ein Ortsteil der Stadt Peine und mit Essinghausen zur Ortschaft Essinghausen/Duttenstedt zusammengeschlossen. Zuvor gehörte es zum Landkreis Braunschweig.\n\nIm Jahre 1982 wurde in Duttenstedt unter Beteiligung der Einwohnerschaft der Science-Fiction-Fernsehfilm Im Zeichen des Kreuzes gedreht; zentraler Handlungsort war die St. Johannes-Kirche. Der Film enthält auch Luftaufnahmen des Ortes, die von einem Hubschrauber aus gedreht wurden."
+     }
+    }
+   }
+  },
+  {
+   "id": "burg-duttenstedt",
+   "name": "Burg Duttenstedt",
+   "names": {
+    "en": "Duttenstedt Castle"
+   },
+   "category": "palace",
+   "latitude": 52.343769,
+   "longitude": 10.297076,
+   "radius": 45,
+   "district": "Duttenstedt",
+   "wikidata": "Q107324647",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Burg Duttenstedt",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Burg_Duttenstedt",
+     "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery."
+    },
+    "de": {
+     "title": "Burg Duttenstedt",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Burg_Duttenstedt",
+     "text": "Die Burg Duttenstedt ist eine abgegangene Wasserburg und späteres Rittergut der Herren von Oberg im Stadtteil Duttenstedt der niedersächsischen Stadt Peine."
+    }
+   },
+   "facts": {
+    "wikidata": "https://www.wikidata.org/wiki/Q107324647",
+    "localized": {
+     "en": {
+      "built": "14th century",
+      "history": "Its beginnings are uncertain: either it belonged to the lords of Oberg from the 12th century, or first to the lords of Duttenstedt, recorded from 1279 to 1372, before it came to the Obergs by 1387 at the latest. They held the estate until 1835; briefly owned by the von Veltheim family, it was sold in 1846 to the Kingdom of Hanover and became a state domain, and in 1896 it was divided up and sold. The moated castle covered about 43 by 26 to 40 metres, surrounded by a moat 10 to 15 metres wide with a curtain wall on its inner edge; on its west side excavations found a square tower 7.5 metres wide. A manor house of around 1600 was followed in the early 19th century by a Neoclassical timber-framed one; the northern part of the moat was filled in around 1900, and the manor house and its outbuildings were pulled down in 1998 because they had become unsafe."
+     },
+     "de": {
+      "built": "14. Jahrhundert",
+      "history": "Zu den Anfängen der Burg und des späteren Guts Duddenstedt existieren widersprüchliche Angaben. Entweder gehörte sie seit dem 12. Jahrhundert den Herren von Oberg, oder sie war zunächst im Besitz der von 1279 bis 1372 nachgewiesenen Herren von Duttenstedt, bevor sie spätestens 1387 an die von Oberg kam. Diese besaßen das Gut bis 1835, als es kurzzeitig an die Herren von Veltheim kam, die es 1846 an das Königreich Hannover verkauften. Das Gut wurde dadurch zur Staatsdomäne sowie schließlich 1896 aufgeteilt und in private Hände verkauft.\n\nDie Wasserburg nahm ein Areal von 43 × 26 bis 40 m ein, das von einem 10 bis 15 m breiten Wassergraben umgeben war. Am inneren Grabenrand verlief eine 1,20 m breite Ringmauer. In der Mitte der Westseite des Burgareals wurde bei den Ausgrabungen ein quadratischer Turm von 7,50 m Seitenlänge bei ca. 1 m Mauerstärke erfasst. Die weitere Bebauung des Mittelalters ist unbekannt. Im Jahr 2009 in der Westhälfte des Areals durchgeführte Ausgrabungen ergaben spätmittelalterliche Keramik."
+     }
+    }
+   }
+  },
+  {
+   "id": "pfarrhaus-duttenstedt",
+   "name": "Altes Pfarrhaus",
+   "names": {
+    "en": "Old Rectory"
+   },
+   "category": "landmark",
+   "latitude": 52.345309,
+   "longitude": 10.296413,
+   "radius": 25,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building."
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude."
+    }
+   }
+  },
+  {
+   "id": "kriegerdenkmal-duttenstedt",
+   "name": "Kriegerdenkmal Duttenstedt",
+   "names": {
+    "en": "Duttenstedt War Memorial"
+   },
+   "category": "memorial",
+   "latitude": 52.345077,
+   "longitude": 10.296384,
+   "radius": 15,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "On the north side of Duttenstedt's old churchyard stands the war memorial: a sandstone pillar with a mourning wreath in relief and an inscription for the men of the village killed in the First World War, an Iron Cross in its triangular gable; its date is carved on the back. Massive sandstone blocks with the names of those killed in the Second World War were added on both sides later. On the south side of the churchyard lies a grave monument of boulders from 1913.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg/960px-Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Duttenstedt_(Peine)_IMG_4859.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Liste der Baudenkmale in Peine",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+     "text": "Auf der Nordseite des alten Kirchhofs von Duttenstedt steht das Kriegerdenkmal: ein Sandsteinpfeiler mit Trauerkranzrelief und einer Gedenkschrift für die Gefallenen des Ersten Weltkriegs, im Dreiecksgiebel ein Eisernes Kreuz; datiert ist er auf der Rückseite. Später kamen zu beiden Seiten massive Sandsteinblöcke mit den Namen der Gefallenen des Zweiten Weltkriegs hinzu. Auf der Südseite des Kirchhofs liegt ein Grabmal aus Findlingen von 1913.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg/960px-Kriegerdenkmal_in_Duttenstedt_%28Peine%29_IMG_4859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kriegerdenkmal_in_Duttenstedt_(Peine)_IMG_4859.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   }
+  }
+ ],
+ "achievements": [
+  {
+   "id": "pe-district-duttenstedt",
+   "group": "districts",
+   "symbol": "house.lodge.fill",
+   "title": {
+    "en": "Duttenstedt"
+   },
+   "description": {
+    "en": "A thousand years of Duttenstedt: its church of 1897, the old rectory and the site of the castle of the lords of Oberg.",
+    "de": "Tausend Jahre Duttenstedt: die Kirche von 1897, das alte Pfarrhaus und die Stelle der Burg der Herren von Oberg."
+   },
+   "rule": {
+    "district": "Duttenstedt"
+   }
+  }
+ ]
+}

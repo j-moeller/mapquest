@@ -1,0 +1,464 @@
+{
+ "source": "Curated list (Tools/capture/peine_sights.csv), positions from OpenStreetMap points of interest via OpenFreeMap vector tiles (© OpenStreetMap contributors, ODbL); positions marked @manual from Wikidata (CC0) or the Wikipedia lists of listed monuments (Niedersächsischer Denkmalatlas)",
+ "sights": [
+  {
+   "id": "jakobikirche-peine",
+   "name": "St.-Jakobi-Kirche",
+   "nameEn": "St. James's Church",
+   "category": "church",
+   "latitude": 52.322213,
+   "longitude": 10.227349,
+   "radius": 40,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "altes-rathaus-peine",
+   "name": "Altes Rathaus",
+   "nameEn": "Old Town Hall",
+   "category": "government",
+   "latitude": 52.323075,
+   "longitude": 10.226073,
+   "radius": 30,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "burg-peine",
+   "name": "Burg Peine",
+   "nameEn": "Peine Castle",
+   "category": "palace",
+   "latitude": 52.323727,
+   "longitude": 10.223819,
+   "radius": 60,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "amtsgericht-peine",
+   "name": "Amtsgericht Peine",
+   "nameEn": "Peine District Court",
+   "category": "government",
+   "latitude": 52.32407,
+   "longitude": 10.223476,
+   "radius": 35,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "weinhandlung-euling",
+   "name": "Weinhandlung Euling",
+   "nameEn": "Euling Wine Merchant's",
+   "category": "landmark",
+   "latitude": 52.323701,
+   "longitude": 10.224611,
+   "radius": 25,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "kreismuseum-peine",
+   "name": "Kreismuseum Peine",
+   "nameEn": "Peine District Museum",
+   "category": "museum",
+   "latitude": 52.324858,
+   "longitude": 10.225402,
+   "radius": 30,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "heilige-engel-peine",
+   "name": "Zu den heiligen Engeln",
+   "nameEn": "Church of the Holy Angels",
+   "category": "church",
+   "latitude": 52.324302,
+   "longitude": 10.222278,
+   "radius": 40,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "horst-kapelle",
+   "name": "Horst-Kapelle",
+   "nameEn": "Horst Chapel",
+   "category": "church",
+   "latitude": 52.318612,
+   "longitude": 10.21506,
+   "radius": 25,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "stadtwache-peine",
+   "name": "Stadtwache",
+   "nameEn": "Town Watch House",
+   "category": "landmark",
+   "latitude": 52.327217,
+   "longitude": 10.199376,
+   "radius": 25,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "herzberg-peine",
+   "name": "Herzberg",
+   "category": "park",
+   "latitude": 52.335015,
+   "longitude": 10.226234,
+   "radius": 120,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "wasserturm-peine",
+   "name": "Wasserturm am Friedrich-Ebert-Platz",
+   "nameEn": "Water Tower on Friedrich-Ebert-Platz",
+   "category": "landmark",
+   "latitude": 52.317209,
+   "longitude": 10.231572,
+   "radius": 25,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "sundernbruecke",
+   "name": "Sundernbrücke",
+   "nameEn": "Sundern Bridge",
+   "category": "bridge",
+   "latitude": 52.341521,
+   "longitude": 10.218023,
+   "radius": 30,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "peiner-walzwerk",
+   "name": "Peiner Walzwerk",
+   "nameEn": "Peine Rolling Mill",
+   "category": "landmark",
+   "latitude": 52.316097,
+   "longitude": 10.241957,
+   "radius": 80,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "brauerei-haerke",
+   "name": "Brauerei Härke",
+   "nameEn": "Härke Brewery",
+   "category": "landmark",
+   "latitude": 52.321294,
+   "longitude": 10.230365,
+   "radius": 40,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "geschaeftshaus-fels",
+   "name": "Geschäftshaus Fels",
+   "nameEn": "Fels Building",
+   "category": "landmark",
+   "latitude": 52.321963,
+   "longitude": 10.227552,
+   "radius": 25,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "synagoge-peine",
+   "name": "Gedenkstätte Synagoge",
+   "nameEn": "Synagogue Memorial",
+   "category": "memorial",
+   "latitude": 52.32339,
+   "longitude": 10.231614,
+   "radius": 30,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "juedischer-friedhof-peine",
+   "name": "Jüdischer Friedhof",
+   "nameEn": "Jewish Cemetery",
+   "category": "cemetery",
+   "latitude": 52.327904,
+   "longitude": 10.199441,
+   "radius": 40,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "gedenkstaette-kastanienallee",
+   "name": "Gedenkstätte an der Kastanienallee",
+   "nameEn": "Memorial on Kastanienallee",
+   "category": "memorial",
+   "latitude": 52.333294,
+   "longitude": 10.230213,
+   "radius": 35,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "germania-peine",
+   "name": "Germania-Denkmal",
+   "nameEn": "Germania Memorial",
+   "category": "memorial",
+   "latitude": 52.324859,
+   "longitude": 10.233078,
+   "radius": 20,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "eisengiesser-peine",
+   "name": "Eisengießer-Denkmal",
+   "nameEn": "Iron Founder Memorial",
+   "category": "memorial",
+   "latitude": 52.316071,
+   "longitude": 10.242413,
+   "radius": 20,
+   "district": "Kernstadt"
+  },
+  {
+   "id": "kirche-voehrum",
+   "name": "Kirche Vöhrum",
+   "nameEn": "Vöhrum Church",
+   "category": "church",
+   "latitude": 52.342366,
+   "longitude": 10.185614,
+   "radius": 35,
+   "district": "Vöhrum"
+  },
+  {
+   "id": "st-josef-voehrum",
+   "name": "St. Josef",
+   "nameEn": "St. Joseph's Church",
+   "category": "church",
+   "latitude": 52.343497,
+   "longitude": 10.177717,
+   "radius": 35,
+   "district": "Vöhrum"
+  },
+  {
+   "id": "kirche-eixe",
+   "name": "Kirche Eixe",
+   "nameEn": "Eixe Church",
+   "category": "church",
+   "latitude": 52.351704,
+   "longitude": 10.182401,
+   "radius": 30,
+   "district": "Eixe"
+  },
+  {
+   "id": "eixer-see",
+   "name": "Eixer See",
+   "nameEn": "Lake Eixe",
+   "category": "park",
+   "latitude": 52.347695,
+   "longitude": 10.199481,
+   "radius": 150,
+   "district": "Eixe"
+  },
+  {
+   "id": "wendesser-moor",
+   "name": "Wendesser Moor",
+   "nameEn": "Wendesse Moor",
+   "category": "park",
+   "latitude": 52.3607,
+   "longitude": 10.2254,
+   "radius": 200,
+   "district": "Wendesse"
+  },
+  {
+   "id": "woltersche-muehle",
+   "name": "Woltersche Mühle",
+   "nameEn": "Wolters' Windmill",
+   "category": "landmark",
+   "latitude": 52.360909,
+   "longitude": 10.249519,
+   "radius": 30,
+   "district": "Stederdorf"
+  },
+  {
+   "id": "gedenkkapelle-stederdorf",
+   "name": "Gedenkkapelle Stederdorf",
+   "nameEn": "Stederdorf Memorial Chapel",
+   "category": "memorial",
+   "latitude": 52.348865,
+   "longitude": 10.24908,
+   "radius": 20,
+   "district": "Stederdorf"
+  },
+  {
+   "id": "st-godehard-rosenthal",
+   "name": "St. Godehard",
+   "nameEn": "St. Godehard's Church",
+   "category": "church",
+   "latitude": 52.300991,
+   "longitude": 10.170554,
+   "radius": 35,
+   "district": "Rosenthal"
+  },
+  {
+   "id": "gut-rosenthal",
+   "name": "Gut Rosenthal",
+   "nameEn": "Rosenthal Manor",
+   "category": "palace",
+   "latitude": 52.303224,
+   "longitude": 10.175713,
+   "radius": 80,
+   "district": "Rosenthal"
+  },
+  {
+   "id": "st-annen-berkum",
+   "name": "St.-Annen-Kirche",
+   "nameEn": "St. Anne's Church",
+   "category": "church",
+   "latitude": 52.306504,
+   "longitude": 10.189417,
+   "radius": 30,
+   "district": "Berkum"
+  },
+  {
+   "id": "michaelskirche-schwicheldt",
+   "name": "Michaelskirche",
+   "nameEn": "St. Michael's Church",
+   "category": "church",
+   "latitude": 52.307591,
+   "longitude": 10.153211,
+   "radius": 35,
+   "district": "Schwicheldt"
+  },
+  {
+   "id": "gut-schwicheldt",
+   "name": "Gut Schwicheldt",
+   "nameEn": "Schwicheldt Manor",
+   "category": "palace",
+   "latitude": 52.308406,
+   "longitude": 10.154727,
+   "radius": 50,
+   "district": "Schwicheldt"
+  },
+  {
+   "id": "st-georg-schmedenstedt",
+   "name": "St. Georg",
+   "nameEn": "St. George's Church",
+   "category": "church",
+   "latitude": 52.27572,
+   "longitude": 10.28758,
+   "radius": 35,
+   "district": "Schmedenstedt"
+  },
+  {
+   "id": "alter-kirchturm-schmedenstedt",
+   "name": "Alter Kirchturm",
+   "nameEn": "Old Church Tower",
+   "category": "landmark",
+   "latitude": 52.267993,
+   "longitude": 10.291251,
+   "radius": 25,
+   "district": "Schmedenstedt"
+  },
+  {
+   "id": "johanniskirche-dungelbeck",
+   "name": "Johanniskirche",
+   "nameEn": "St. John's Church",
+   "category": "church",
+   "latitude": 52.296574,
+   "longitude": 10.27164,
+   "radius": 30,
+   "district": "Dungelbeck"
+  },
+  {
+   "id": "heilig-kreuz-dungelbeck",
+   "name": "Heilig Kreuz",
+   "nameEn": "Holy Cross Church",
+   "category": "church",
+   "latitude": 52.28953,
+   "longitude": 10.27822,
+   "radius": 35,
+   "district": "Dungelbeck"
+  },
+  {
+   "id": "liebfrauenkirche-woltorf",
+   "name": "Liebfrauenkirche",
+   "nameEn": "Church of Our Lady",
+   "category": "church",
+   "latitude": 52.305002,
+   "longitude": 10.31399,
+   "radius": 35,
+   "district": "Woltorf"
+  },
+  {
+   "id": "st-marien-handorf",
+   "name": "St.-Marien-Kirche",
+   "nameEn": "St. Mary's Church",
+   "category": "church",
+   "latitude": 52.293572,
+   "longitude": 10.210966,
+   "radius": 35,
+   "district": "Handorf"
+  },
+  {
+   "id": "kriegerdenkmal-handorf",
+   "name": "Kriegerdenkmal Handorf",
+   "nameEn": "Handorf War Memorial",
+   "category": "memorial",
+   "latitude": 52.2935,
+   "longitude": 10.210763,
+   "radius": 20,
+   "district": "Handorf"
+  },
+  {
+   "id": "kapelle-roehrse",
+   "name": "Kapelle Röhrse",
+   "nameEn": "Röhrse Chapel",
+   "category": "church",
+   "latitude": 52.363265,
+   "longitude": 10.16951,
+   "radius": 20,
+   "district": "Röhrse"
+  },
+  {
+   "id": "kapelle-essinghausen",
+   "name": "Kapelle Essinghausen",
+   "nameEn": "Essinghausen Chapel",
+   "category": "church",
+   "latitude": 52.331321,
+   "longitude": 10.277368,
+   "radius": 25,
+   "district": "Essinghausen"
+  },
+  {
+   "id": "grenzsteine-1815",
+   "name": "Grenzsteine von 1815",
+   "nameEn": "Boundary Stones of 1815",
+   "category": "monument",
+   "latitude": 52.330711,
+   "longitude": 10.255885,
+   "radius": 30,
+   "district": "Essinghausen"
+  },
+  {
+   "id": "johanniskirche-duttenstedt",
+   "name": "St.-Johannis-Kirche",
+   "nameEn": "St. John's Church",
+   "category": "church",
+   "latitude": 52.344985,
+   "longitude": 10.296701,
+   "radius": 35,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "burg-duttenstedt",
+   "name": "Burg Duttenstedt",
+   "nameEn": "Duttenstedt Castle",
+   "category": "palace",
+   "latitude": 52.343769,
+   "longitude": 10.297076,
+   "radius": 45,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "pfarrhaus-duttenstedt",
+   "name": "Altes Pfarrhaus",
+   "nameEn": "Old Rectory",
+   "category": "landmark",
+   "latitude": 52.345309,
+   "longitude": 10.296413,
+   "radius": 25,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "kriegerdenkmal-duttenstedt",
+   "name": "Kriegerdenkmal Duttenstedt",
+   "nameEn": "Duttenstedt War Memorial",
+   "category": "memorial",
+   "latitude": 52.345077,
+   "longitude": 10.296384,
+   "radius": 15,
+   "district": "Duttenstedt"
+  }
+ ]
+}
