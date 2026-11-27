@@ -2,7 +2,7 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.peine.churches",
- "version": "2026.11.26",
+ "version": "2026.11.27",
  "title": {
   "en": "Peine churches",
   "de": "Peiner Kirchen"
@@ -1070,7 +1070,9 @@
       "artist": "Losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “St.-Jakobi-Kirche (Peine)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "St.-Jakobi-Kirche (Peine)",
@@ -1138,7 +1140,9 @@
       "artist": "Kirchenfan",
       "license": "CC0",
       "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Hl. Engel (Peine)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Hl. Engel (Peine)",
@@ -1196,13 +1200,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800."
+     "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800."
+     "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1241,7 +1249,9 @@
       "artist": "Losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Kirche Vöhrum”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Kirche Vöhrum",
@@ -1285,7 +1295,9 @@
       "artist": "Kirchenfan",
       "license": "CC0",
       "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “St. Josef (Vöhrum)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "St. Josef (Vöhrum)",
@@ -1338,7 +1350,9 @@
       "artist": "losch / Losch at German Wikipedia",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1351,7 +1365,9 @@
       "artist": "losch / Losch at German Wikipedia",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1390,7 +1406,9 @@
       "artist": "Sebman81",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “St. Godehard (Rosenthal)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "St. Godehard (Rosenthal)",
@@ -1449,7 +1467,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “St. Anna (Berkum)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "St. Anna (Berkum)",
@@ -1502,7 +1522,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Michaelskirche (Schwicheldt)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Michaelskirche (Schwicheldt)",
@@ -1567,7 +1589,9 @@
       "page": "https://commons.wikimedia.org/wiki/File:St.Georgskirche_IMG_3386.jpg",
       "artist": "losch",
       "license": "Attribution"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “St. Georg (Schmedenstedt)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "St. Georg (Schmedenstedt)",
@@ -1609,7 +1633,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1622,7 +1648,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1661,7 +1689,9 @@
       "artist": "Kirchenfan",
       "license": "CC0",
       "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Heilig Kreuz (Dungelbeck)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Heilig Kreuz (Dungelbeck)",
@@ -1721,7 +1751,9 @@
       "artist": "losch / Losch at German Wikipedia",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Liebfrauenkirche (Woltorf)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Liebfrauenkirche (Woltorf)",
@@ -1773,7 +1805,9 @@
       "artist": "Losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1786,7 +1820,9 @@
       "artist": "Losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1836,7 +1872,9 @@
       "artist": "Sebman81",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1849,7 +1887,9 @@
       "artist": "Sebman81",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1888,7 +1928,9 @@
       "artist": "Clemensfranz",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1901,7 +1943,9 @@
       "artist": "Clemensfranz",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1930,7 +1974,6 @@
    "longitude": 10.296701,
    "radius": 35,
    "district": "Duttenstedt",
-   "wikidata": "Q1267991",
    "chronicle": "braunschweiger-land",
    "entry": {
     "en": {
@@ -1944,7 +1987,9 @@
       "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Duttenstedt”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Duttenstedt",
@@ -1962,7 +2007,6 @@
    },
    "facts": {
     "year": 1897,
-    "wikidata": "https://www.wikidata.org/wiki/Q1267991",
     "localized": {
      "en": {
       "built": "1897–1898",

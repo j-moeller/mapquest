@@ -1,0 +1,68 @@
+{
+ "about": "Categories Peine's packages declare, each under a core parent: the parent's map filter and achievement rules take them in.",
+ "categories": [
+  {
+   "id": "playground",
+   "title": {
+    "en": "Playground",
+    "de": "Spielplatz"
+   },
+   "parent": "landmark",
+   "symbol": "figure.play"
+  },
+  {
+   "id": "wood",
+   "title": {
+    "en": "Wood",
+    "de": "Wald"
+   },
+   "parent": "park",
+   "symbol": "tree.fill"
+  },
+  {
+   "id": "bakery",
+   "title": {
+    "en": "Bakery",
+    "de": "Bäckerei"
+   },
+   "parent": "market",
+   "symbol": "storefront.fill"
+  },
+  {
+   "id": "fire-station",
+   "title": {
+    "en": "Fire station",
+    "de": "Feuerwehr"
+   },
+   "parent": "landmark",
+   "symbol": "flame.fill"
+  },
+  {
+   "id": "kindergarten",
+   "title": {
+    "en": "Kindergarten",
+    "de": "Kindergarten"
+   },
+   "parent": "landmark",
+   "symbol": "figure.and.child.holdinghands"
+  },
+  {
+   "id": "meeting-place",
+   "title": {
+    "en": "Meeting place",
+    "de": "Treffpunkt"
+   },
+   "parent": "culture",
+   "symbol": "house.lodge.fill"
+  },
+  {
+   "id": "mural",
+   "title": {
+    "en": "Mural",
+    "de": "Wandkunst"
+   },
+   "parent": "culture",
+   "symbol": "paintbrush.pointed.fill"
+  }
+ ]
+}

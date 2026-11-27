@@ -2,14 +2,14 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.peine.duttenstedt",
- "version": "2026.11.26",
+ "version": "2026.11.27",
  "title": {
   "en": "Duttenstedt",
   "de": "Duttenstedt"
  },
  "summary": {
-  "en": "A thousand years of Duttenstedt: its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg and the war memorial – a Brunswick village until 1974, with its own rulers.",
-  "de": "Tausend Jahre Duttenstedt: die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg und das Kriegerdenkmal – bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."
+  "en": "A thousand years of Duttenstedt – its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg, the millennium stone and the war memorial – and the village today: the bakery, the Bankdrückerplatz, the fire station, the sports hall, the playgrounds, the kindergarten, the Twieholz, Bad Butterberg and Brendecke's wall art. A Brunswick village until 1974, with its own rulers.",
+  "de": "Tausend Jahre Duttenstedt – die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg, der Gedenkstein und das Kriegerdenkmal – und das Dorf heute: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle, die Spielplätze, der Kindergarten, das Twieholz, Bad Butterberg und Brendeckes Wandkunst. Bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."
  },
  "publisher": "MapQuest",
  "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
@@ -26,6 +26,71 @@
    "east": 10.3479
   }
  },
+ "categories": [
+  {
+   "id": "playground",
+   "title": {
+    "en": "Playground",
+    "de": "Spielplatz"
+   },
+   "parent": "landmark",
+   "symbol": "figure.play"
+  },
+  {
+   "id": "wood",
+   "title": {
+    "en": "Wood",
+    "de": "Wald"
+   },
+   "parent": "park",
+   "symbol": "tree.fill"
+  },
+  {
+   "id": "bakery",
+   "title": {
+    "en": "Bakery",
+    "de": "Bäckerei"
+   },
+   "parent": "market",
+   "symbol": "storefront.fill"
+  },
+  {
+   "id": "fire-station",
+   "title": {
+    "en": "Fire station",
+    "de": "Feuerwehr"
+   },
+   "parent": "landmark",
+   "symbol": "flame.fill"
+  },
+  {
+   "id": "kindergarten",
+   "title": {
+    "en": "Kindergarten",
+    "de": "Kindergarten"
+   },
+   "parent": "landmark",
+   "symbol": "figure.and.child.holdinghands"
+  },
+  {
+   "id": "meeting-place",
+   "title": {
+    "en": "Meeting place",
+    "de": "Treffpunkt"
+   },
+   "parent": "culture",
+   "symbol": "house.lodge.fill"
+  },
+  {
+   "id": "mural",
+   "title": {
+    "en": "Mural",
+    "de": "Wandkunst"
+   },
+   "parent": "culture",
+   "symbol": "paintbrush.pointed.fill"
+  }
+ ],
  "chronicles": [
   {
    "id": "peine",
@@ -1057,7 +1122,6 @@
    "longitude": 10.296701,
    "radius": 35,
    "district": "Duttenstedt",
-   "wikidata": "Q1267991",
    "chronicle": "braunschweiger-land",
    "entry": {
     "en": {
@@ -1071,7 +1135,9 @@
       "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Duttenstedt”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Duttenstedt",
@@ -1089,7 +1155,6 @@
    },
    "facts": {
     "year": 1897,
-    "wikidata": "https://www.wikidata.org/wiki/Q1267991",
     "localized": {
      "en": {
       "built": "1897–1898",
@@ -1126,7 +1191,9 @@
      "title": "Burg Duttenstedt",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Burg_Duttenstedt",
-     "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery."
+     "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery.",
+     "credit": "Text: translated from the German Wikipedia article “Burg Duttenstedt”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Burg Duttenstedt",
@@ -1166,13 +1233,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-     "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building."
+     "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-     "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude."
+     "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    }
   },
@@ -1200,7 +1271,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1213,7 +1286,352 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
+    }
+   }
+  },
+  {
+   "id": "mtv-sporthalle-duttenstedt",
+   "name": "MTV Duttenstedt Sporthalle",
+   "names": {
+    "en": "MTV Duttenstedt Sports Hall"
+   },
+   "category": "stadium",
+   "latitude": 52.344816,
+   "longitude": 10.287391,
+   "radius": 40,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "MTV Duttenstedt Sporthalle",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+     "text": "Die Sporthalle des MTV Duttenstedt, des Sportvereins des Dorfes, ist eine Mehrzweckhalle am Westrand von Duttenstedt. Gleich daneben liegen der Fußballplatz des Vereins und der Spielplatz am Berge.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "MTV Duttenstedt Sporthalle",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+     "text": "The sports hall of MTV Duttenstedt, the village's sports club, is a multi-purpose hall on the western edge of Duttenstedt. Right next to it lie the club's football pitch and the Am Berge playground.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "spielplatz-am-berge",
+   "name": "Spielplatz am Berge",
+   "names": {
+    "en": "Am Berge Playground"
+   },
+   "category": "playground",
+   "latitude": 52.345083,
+   "longitude": 10.28794,
+   "radius": 25,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Spielplatz am Berge",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+     "text": "Der Spielplatz am Berge liegt am Westrand des Dorfes, gleich neben der Sporthalle und dem Fußballplatz des MTV Duttenstedt.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Spielplatz am Berge",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+     "text": "The Am Berge playground lies on the western edge of the village, right next to the sports hall and the football pitch of MTV Duttenstedt.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "spielplatz-twieholzkamp",
+   "name": "Spielplatz Twieholzkamp",
+   "names": {
+    "en": "Twieholzkamp Playground"
+   },
+   "category": "playground",
+   "latitude": 52.338702,
+   "longitude": 10.288358,
+   "radius": 25,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Spielplatz Twieholzkamp",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+     "text": "Der Spielplatz am Twieholzkamp ist ein Spielplatz für kleine Kinder im Süden von Duttenstedt, dort, wo die Häuser zum Twieholz hin enden.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Spielplatz Twieholzkamp",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+     "text": "The Twieholzkamp playground is a playground for small children in the south of Duttenstedt, where the houses end towards the Twieholz wood.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "twieholz",
+   "name": "Twieholz",
+   "category": "wood",
+   "latitude": 52.337114,
+   "longitude": 10.288163,
+   "radius": 180,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Twieholz",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+     "text": "Das Twieholz ist der Wald südlich von Duttenstedt, nach dem der Twieholzweg und der Twieholzkamp heißen: Der Twieholzweg führt aus dem Dorf zu ihm hinaus.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Twieholz",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+     "text": "The Twieholz is the wood south of Duttenstedt that gave Twieholzweg and Twieholzkamp their names: Twieholzweg leads out of the village to it.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "landbaeckerei-grete",
+   "name": "Landbäckerei Grete",
+   "category": "bakery",
+   "latitude": 52.344444,
+   "longitude": 10.294506,
+   "radius": 20,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Landbäckerei Grete",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+     "text": "Die Landbäckerei Grete ist die Bäckerei mitten im Dorf, nicht weit von der Kirche und gleich beim Bankdrückerplatz.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Landbäckerei Grete",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+     "text": "Landbäckerei Grete is the bakery in the middle of the village, not far from the church and just by the Bankdrückerplatz.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "bankdrueckerplatz",
+   "name": "Bankdrückerplatz",
+   "category": "square",
+   "latitude": 52.343841,
+   "longitude": 10.293996,
+   "radius": 20,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Bankdrückerplatz",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+     "text": "Der Bankdrückerplatz ist ein kleiner Rastplatz mit Bänken mitten im Dorf, dort, wo die Straße Am Berge auf die Eilhart-von-Oberg-Straße trifft. „Bankdrücker“ nennt man im Scherz jemanden, der gern auf der Bank sitzt – hier ist der Platz dafür.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Bankdrückerplatz",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+     "text": "The Bankdrückerplatz is a small resting place with benches in the middle of the village, where Am Berge meets Eilhart-von-Oberg-Straße. A “Bankdrücker” is, jokingly, someone who likes to sit on a bench – and this is the place for it.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "gedenkstein-1000-jahre-duttenstedt",
+   "name": "Gedenkstein 1000 Jahre Duttenstedt",
+   "names": {
+    "en": "Duttenstedt Millennium Stone"
+   },
+   "category": "monument",
+   "latitude": 52.343642,
+   "longitude": 10.294892,
+   "radius": 20,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Gedenkstein 1000 Jahre Duttenstedt",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "Der Gedenkstein erinnert an tausend Jahre Duttenstedt: Das Dorf wird zuerst 973 in einer Urkunde Kaiser Ottos II. erwähnt.",
+     "credit": "Text: MapQuest, nach Ortskenntnis und dem Wikipedia-Artikel „Duttenstedt“ (CC BY-SA 4.0)",
+     "linkTitle": "Duttenstedt auf Wikipedia"
+    },
+    "en": {
+     "title": "Gedenkstein 1000 Jahre Duttenstedt",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "The memorial stone marks a thousand years of Duttenstedt: the village is first mentioned in a charter of Emperor Otto II in 973.",
+     "credit": "Text: MapQuest, from local knowledge and the German Wikipedia article “Duttenstedt” (CC BY-SA 4.0)",
+     "linkTitle": "Duttenstedt on Wikipedia (German)"
+    }
+   }
+  },
+  {
+   "id": "feuerwehr-duttenstedt",
+   "name": "Feuerwehr Duttenstedt",
+   "names": {
+    "en": "Duttenstedt Fire Station"
+   },
+   "category": "fire-station",
+   "latitude": 52.344719,
+   "longitude": 10.296679,
+   "radius": 25,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "en": {
+     "title": "Duttenstedt",
+     "language": "en",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "The fire station of Duttenstedt's local fire brigade stands in the heart of the old village, right by St. John's Church.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg/960px-Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Feuerwehr_in_Duttenstedt_(Peine)_IMG_4851.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     },
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Duttenstedt on Wikipedia (German)"
+    },
+    "de": {
+     "title": "Duttenstedt",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+     "text": "Das Feuerwehrhaus der Ortsfeuerwehr Duttenstedt steht mitten im alten Dorf, gleich bei der St.-Johannis-Kirche.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg/960px-Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Feuerwehr_in_Duttenstedt_(Peine)_IMG_4851.jpg",
+      "artist": "losch",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     },
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Duttenstedt auf Wikipedia"
+    }
+   }
+  },
+  {
+   "id": "kita-rappelkiste",
+   "name": "Kindergarten Rappelkiste",
+   "names": {
+    "en": "Rappelkiste Kindergarten"
+   },
+   "category": "kindergarten",
+   "latitude": 52.345326,
+   "longitude": 10.297595,
+   "radius": 30,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Kindergarten Rappelkiste",
+     "language": "de",
+     "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+     "text": "Der Kindergarten Rappelkiste ist die Kindertagesstätte von Duttenstedt. 2023 feierte die Stadt Peine hier Richtfest für einen Bau der Kita.",
+     "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+     "linkTitle": "Pressemitteilung der Stadt Peine (2023)"
+    },
+    "en": {
+     "title": "Kindergarten Rappelkiste",
+     "language": "en",
+     "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+     "text": "The Rappelkiste is Duttenstedt's kindergarten. In 2023 the town of Peine celebrated the topping-out of new building work here.",
+     "credit": "Text and position: MapQuest, from local knowledge",
+     "linkTitle": "Press release of the City of Peine (2023, German)"
+    }
+   }
+  },
+  {
+   "id": "bad-butterberg",
+   "name": "Bad Butterberg",
+   "category": "meeting-place",
+   "latitude": 52.3311,
+   "longitude": 10.291827,
+   "radius": 30,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Bad Butterberg",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+     "text": "„Bad Butterberg“, auch „Die Butterbergkuhle“, ist ein kleines Haus außerhalb von Duttenstedt. Es gehört Landwirten, die es ursprünglich auch selbst nutzten, und ist heute die Bude der Junggesellschaft, des Vereins der jungen Männer im Dorf: ihr Treffpunkt. Hier brennt jedes Jahr das Osterfeuer, und die Junggesellen sorgen für Essen und Getränke für alle, die dazukommen.",
+     "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Bad Butterberg",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+     "text": "“Bad Butterberg”, also “Die Butterbergkuhle”, is a small house outside Duttenstedt. It belongs to farmers, who first used it themselves, and is now the den of the Junggesellschaft, the village's club of young men: their meeting place. Every year the Easter fire burns here, and the young men provide food and drinks for everyone who comes.",
+     "credit": "Text and position: MapQuest, from local knowledge",
+     "linkTitle": "Show on OpenStreetMap"
+    }
+   }
+  },
+  {
+   "id": "brendeckes-wandkunst",
+   "name": "Brendeckes Wandkunst",
+   "names": {
+    "en": "Brendecke's Wall Art"
+   },
+   "category": "mural",
+   "latitude": 52.346511,
+   "longitude": 10.29991,
+   "radius": 30,
+   "district": "Duttenstedt",
+   "chronicle": "braunschweiger-land",
+   "entry": {
+    "de": {
+     "title": "Brendeckes Wandkunst",
+     "language": "de",
+     "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+     "text": "Brendeckes Wandkunst begrüßt alle, die aus Richtung Meerdorf nach Duttenstedt kommen: Wandmalerei an einem Haus gleich am Ortseingang.",
+     "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+     "linkTitle": "Auf OpenStreetMap zeigen"
+    },
+    "en": {
+     "title": "Brendeckes Wandkunst",
+     "language": "en",
+     "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+     "text": "Brendecke's wall art greets everyone who comes into Duttenstedt from Meerdorf: a painting on the wall of a house right at the village entrance.",
+     "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+     "linkTitle": "Show on OpenStreetMap"
     }
    }
   }
@@ -1227,11 +1645,74 @@
     "en": "Duttenstedt"
    },
    "description": {
-    "en": "A thousand years of Duttenstedt: its church of 1897, the old rectory and the site of the castle of the lords of Oberg.",
-    "de": "Tausend Jahre Duttenstedt: die Kirche von 1897, das alte Pfarrhaus und die Stelle der Burg der Herren von Oberg."
+    "en": "Every place in Duttenstedt: its church, rectory and castle site, the bakery, the fire station, the sports hall, the playgrounds, the Bankdrückerplatz, the Twieholz and Bad Butterberg.",
+    "de": "Jeder Ort in Duttenstedt: Kirche, Pfarrhaus und Burgstelle, die Bäckerei, die Feuerwehr, die Sporthalle, die Spielplätze, der Bankdrückerplatz, das Twieholz und Bad Butterberg."
    },
    "rule": {
     "district": "Duttenstedt"
+   }
+  },
+  {
+   "id": "pe-duttenstedt-history",
+   "group": "stories",
+   "symbol": "hourglass",
+   "title": {
+    "en": "A Thousand Years of Duttenstedt",
+    "de": "Tausend Jahre Duttenstedt"
+   },
+   "description": {
+    "en": "Duttenstedt's history, from its first mention in 973: the millennium stone, the site of the lords of Oberg's castle, St. John's Church and the old rectory.",
+    "de": "Duttenstedts Geschichte seit der ersten Erwähnung 973: der Gedenkstein, die Stelle der Burg der Herren von Oberg, die St.-Johannis-Kirche und das alte Pfarrhaus."
+   },
+   "rule": {
+    "sights": [
+     "gedenkstein-1000-jahre-duttenstedt",
+     "burg-duttenstedt",
+     "johanniskirche-duttenstedt",
+     "pfarrhaus-duttenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-duttenstedt-life",
+   "group": "stories",
+   "symbol": "house.fill",
+   "title": {
+    "en": "Village Life",
+    "de": "Dorfleben"
+   },
+   "description": {
+    "en": "Where Duttenstedt meets: the bakery, the Bankdrückerplatz, the fire station, the MTV sports hall, the kindergarten, Bad Butterberg with its Easter fire, and Brendecke's wall art at the way in from Meerdorf.",
+    "de": "Wo sich Duttenstedt trifft: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle des MTV, der Kindergarten, Bad Butterberg mit dem Osterfeuer und Brendeckes Wandkunst am Ortseingang aus Meerdorf."
+   },
+   "rule": {
+    "sights": [
+     "landbaeckerei-grete",
+     "bankdrueckerplatz",
+     "feuerwehr-duttenstedt",
+     "mtv-sporthalle-duttenstedt",
+     "kita-rappelkiste",
+     "bad-butterberg",
+     "brendeckes-wandkunst"
+    ]
+   }
+  },
+  {
+   "id": "pe-playgrounds",
+   "group": "collections",
+   "symbol": "figure.play",
+   "title": {
+    "en": "Swings and Slides",
+    "de": "Schaukeln und Rutschen"
+   },
+   "description": {
+    "en": "Duttenstedt's playgrounds: by the sports hall at Am Berge and at Twieholzkamp.",
+    "de": "Die Spielplätze in Duttenstedt: an der Sporthalle am Berge und am Twieholzkamp."
+   },
+   "rule": {
+    "categories": [
+     "playground"
+    ]
    }
   }
  ]

@@ -6,6 +6,7 @@ tools' source files in Packages/sources/<city>/:
   <city>-sight-info[-de].json  Tools/capture/fetch_sight_info.py
   <city>-sight-history[-de].json  Tools/capture/fetch_sight_history.py
   <city>-chronicle.json        eras and rulers (edited by hand; one chronicle, or {"chronicles": […]})
+  <city>-categories.json       categories the city's packages declare, each under a core parent
   <city>-manual.json           hand-written entries and facts laid over the fetched ones, field by field
                                ({"entries": {id: {lang: {…}}}, "facts": {id: {year, sector, localized}}})
   <city>-achievements.json     achievements (edited by hand; title/description, de)
@@ -84,9 +85,10 @@ CITIES = {
         "english_history_only_from_english": True,
         "parts": [
             {"suffix": "duttenstedt", "title": {"en": "Duttenstedt", "de": "Duttenstedt"},
-             "summary": {"en": "A thousand years of Duttenstedt: its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg and the war memorial – a Brunswick village until 1974, with its own rulers.",
-                         "de": "Tausend Jahre Duttenstedt: die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg und das Kriegerdenkmal – bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."},
-             "districts": {"Duttenstedt"}, "achievements": {"pe-district-duttenstedt"}},
+             "summary": {"en": "A thousand years of Duttenstedt – its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg, the millennium stone and the war memorial – and the village today: the bakery, the Bankdrückerplatz, the fire station, the sports hall, the playgrounds, the kindergarten, the Twieholz, Bad Butterberg and Brendecke's wall art. A Brunswick village until 1974, with its own rulers.",
+                         "de": "Tausend Jahre Duttenstedt – die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg, der Gedenkstein und das Kriegerdenkmal – und das Dorf heute: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle, die Spielplätze, der Kindergarten, das Twieholz, Bad Butterberg und Brendeckes Wandkunst. Bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."},
+             "districts": {"Duttenstedt"},
+             "achievements": {"pe-district-duttenstedt", "pe-duttenstedt-history", "pe-duttenstedt-life", "pe-playgrounds"}},
             {"suffix": "churches", "title": {"en": "Peine churches", "de": "Peiner Kirchen"},
              "summary": {"en": "St. James's in the town and the churches and chapels of Peine's villages, from Schwicheldt's tower of 1185 to the chapel of Röhrse.",
                          "de": "St. Jakobi in der Stadt und die Kirchen und Kapellen der Peiner Dörfer, vom Schwicheldter Turm von 1185 bis zur Kapelle in Röhrse."},
@@ -177,6 +179,7 @@ def city_content(city):
     chronicles = (chronicle_file.get("chronicles") if chronicle_file and "chronicles" in chronicle_file
                   else [chronicle_file] if chronicle_file else [])
     manual = load(src / f"{city}-manual.json") or {}
+    categories = (load(src / f"{city}-categories.json") or {"categories": []})["categories"]
     by_district = CITIES[city].get("chronicle_by_district", {})
     achievements = (load(src / f"{city}-achievements.json") or {"achievements": []})["achievements"]
     remembrance = {lang: load(src / f"{city}-remembrance{suffix}.json") for lang, suffix in (("en", ""), ("de", "-de"))}
@@ -275,14 +278,15 @@ def city_content(city):
                                 "longitude": s["longitude"], "radius": s.get("radius"), "district": s.get("district")})
                          for s in stations["stations"]],
         }
-    return items, [achievement(a) for a in achievements], chronicles, guide, transit
+    return items, [achievement(a) for a in achievements], chronicles, guide, transit, categories
 
 
 def package(pid, version, title, summary, region, chronicles, sights=None, achievements=None, includes=None,
-            remembrance=None, transit=None, license=LICENSE):
+            remembrance=None, transit=None, license=LICENSE, categories=None):
     return clean({
         "id": pid, "version": version, "title": title, "summary": summary, "publisher": PUBLISHER,
         "license": license, "language": "de", "region": region, "includes": includes,
+        "categories": [c for c in categories or [] if any(s["category"] == c["id"] for s in sights or [])] or None,
         "chronicles": chronicles if chronicles and sights else None,
         "sights": sights, "achievements": achievements, "remembrance": remembrance, "transit": transit,
     })
@@ -324,7 +328,7 @@ def main():
     args = parser.parse_args()
     app = ROOT / "App" / "MapQuest" / "Resources" / "Packages"
     for city, config in CITIES.items():
-        sights, achievements, chronicles, guide, transit = city_content(city)
+        sights, achievements, chronicles, guide, transit, categories = city_content(city)
         region = clean({"id": city, "name": config["name"], "bounds": bounds(city)})
         taken_sights, taken_achievements, packages = set(), set(), []
         for part in config["parts"]:
@@ -346,12 +350,12 @@ def main():
                                     sights=members or None, achievements=own or None,
                                     remembrance=guide if part.get("remembrance") else None,
                                     transit=transit if part.get("transit") else None,
-                                    license=config.get("license", LICENSE)))
+                                    license=config.get("license", LICENSE), categories=categories))
         main_package = package(
             f"mapquest.{city}", args.version, config["title"], config["summary"], region, chronicles,
             sights=[s for s in sights.values() if s["id"] not in taken_sights],
             achievements=[a for a in achievements if a["id"] not in taken_achievements],
-            includes=[p["id"] for p in packages], license=config.get("license", LICENSE),
+            includes=[p["id"] for p in packages], license=config.get("license", LICENSE), categories=categories,
         )
         packages.insert(0, main_package)
         # A package whose content did not change keeps its version (installed copies stay current).

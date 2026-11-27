@@ -422,14 +422,21 @@ struct SightEntryView: View {
     private func credits(_ info: SightInfo) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             Link(destination: info.url) {
-                Label(tr("Read the full article on Wikipedia"), systemImage: "book")
+                Label(info.linkTitle ?? tr("Read the full article on Wikipedia"), systemImage: "book")
             }
             .font(.subheadline)
             Divider()
             VStack(alignment: .leading, spacing: 4) {
-                Text(tr("Text: Wikipedia, “{0}” ({1}), CC BY-SA 4.0", info.title,
-                        info.language == "de" ? tr("German") : tr("English")))
-                Link(tr("Licence: {0}", "creativecommons.org/licenses/by-sa/4.0"), destination: Self.textLicense)
+                // A text written for its package says who wrote it; otherwise it is the article's.
+                if let credit = info.credit {
+                    Text(credit)
+                } else {
+                    Text(tr("Text: Wikipedia, “{0}” ({1}), CC BY-SA 4.0", info.title,
+                            info.language == "de" ? tr("German") : tr("English")))
+                }
+                if info.credit?.contains("CC BY-SA") ?? true {
+                    Link(tr("Licence: {0}", "creativecommons.org/licenses/by-sa/4.0"), destination: Self.textLicense)
+                }
                 if let history {
                     Text(tr("Facts: checked by hand against Wikidata (CC0) and Wikipedia; rulers and eras: MapQuest"))
                         .padding(.top, 4)

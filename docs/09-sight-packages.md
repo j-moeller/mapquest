@@ -117,7 +117,7 @@ achievements over the sights of the packages it includes, or only a walk.
 | `wikidata` | | The Wikidata item: places with the same item are one place (below). |
 | `sameAs` | | IDs of the same place in other packages (below). |
 | `chronicle` | | The chronicle that dates it (default: its package's first, else one named like its region). |
-| `entry` | | Its encyclopedia entry by language: `title`, `url` (the article, credited), `text` (paragraphs separated by blank lines), `image` (`url`, `page`, `artist`, `license`, `licenseURL`). A language without one shows English. |
+| `entry` | | Its encyclopedia entry by language: `title`, `url` (the article, credited), `text` (paragraphs separated by blank lines), `image` (`url`, `page`, `artist`, `license`, `licenseURL`), and for texts not taken from the article as it stands `credit` (the line shown instead of "Text: Wikipedia, …"; without "CC BY-SA" in it no text licence is shown) and `linkTitle` (the link's label, e.g. "Show on OpenStreetMap"). A language without one shows English. |
 | `facts` | | `year` (dates it in its chronicle), `sector` (its part of a divided place: Berlin's `east`/`west`), `wikidata` (URL), and `localized` phrases by language: `built`, `opened`, `styles`, `architects`, `commissionedBy`, `history`. Achievement rules read the **English** styles, architects and clients – give them in every package that has achievements over them. |
 
 Places of remembrance (categories `memorial`, `cemetery` and those declared
@@ -332,7 +332,12 @@ python3 Tools/packages/build_packages.py            # version: today's date
 Per city it can also take several chronicles, choose one per district
 (`chronicle_by_district`: Duttenstedt and Essinghausen were Brunswick
 villages), make a part of a district (`districts`), and lay hand-written texts
-over the fetched ones (`<city>-manual.json`: Peine's English texts).
+over the fetched ones (`<city>-manual.json`: Peine's English texts and the
+entries of Duttenstedt's village places, written from local knowledge; a
+`null` fact removes a fetched one), and declare categories
+(`<city>-categories.json`: Peine's playground, wood, bakery, fire station,
+kindergarten, meeting place and mural – each package declares those its
+sights use).
 
 It writes `Packages/<city>.sights.json` (a bundle of the city's packages),
 `Packages/parts/<id>.sights.json` (each on its own, to publish separately) and
@@ -349,12 +354,12 @@ copies the bundles into the app (`App/MapQuest/Resources/Packages`, unless
 | `mapquest.braunschweig.churches` – Braunschweig churches | | 11 | 1 | chronicle |
 | `mapquest.braunschweig.remembrance` – Braunschweig remembers | | 4 places of remembrance | | 4 chapters, a walk |
 | `mapquest.peine` – Peine | the three below | 19 | 23 | two chronicles: Peine's, and the Brunswick villages' |
-| `mapquest.peine.duttenstedt` – Duttenstedt | | 4 (1 place of remembrance) | 1 | both chronicles |
+| `mapquest.peine.duttenstedt` – Duttenstedt | | 15 (1 place of remembrance) | 4 | both chronicles, 7 declared categories |
 | `mapquest.peine.churches` – Peine churches | | 17 | 1 | both chronicles |
 | `mapquest.peine.remembrance` – Peine remembers | | 8 places of remembrance | | 2 chapters, a walk |
 
 Together: Berlin 184 sights and 102 achievements, Braunschweig 55 and 33 – as
-before packages – and Peine 46 and 25 ([docs/07](07-peine-data.md)). Duttenstedt's
+before packages – and Peine 57 and 28 ([docs/07](07-peine-data.md)). Duttenstedt's
 church is in two parts (Duttenstedt, churches): the same ID, one sight. Licences: texts Wikipedia (CC BY-SA 4.0), photos Wikimedia
 Commons (per photo), facts Wikidata (CC0, hand-checked), positions
 OpenStreetMap (ODbL 1.0); achievements, chronicles and remembrance texts

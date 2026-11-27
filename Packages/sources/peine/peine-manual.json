@@ -1,400 +1,733 @@
 {
- "about": "Hand-written over the fetched entries and facts (Tools/packages/build_packages.py): English texts for Peine's places, which have no English Wikipedia articles (translated from the German ones), and the texts of places that only Wikipedia's list of monuments in Peine describes, in both languages. Texts after Wikipedia: CC BY-SA 4.0.",
+ "about": "Hand-written over the fetched entries and facts (Tools/packages/build_packages.py): English texts for Peine's places, which have no English Wikipedia articles (translated from the German ones); the texts of places that only Wikipedia's list of monuments in Peine describes, in both languages; and Duttenstedt's village places, written from local knowledge. Texts after Wikipedia: CC BY-SA 4.0.",
  "entries": {
   "altes-rathaus-peine": {
    "de": {
     "text": "Das Alte Rathaus am Markt ist ein zweigeschossiger Fachwerkbau mit massiver Hauptfassade zum Markt. Die verputzte Fassade mit Sandsteingliederungen, Seitenrisaliten und einer Attika trägt in den Brüstungsfeldern der Bekrönung die Inschrift „Anno 1876“; die Wetterfahne ist auf 1872 datiert. Auf dem flachen Walmdach sitzt eine achteckige Laterne mit Glockenspiel.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Old Town Hall on the market square is a two-storey timber-framed building with a solid main façade towards the market. The rendered façade, with sandstone dressings, projecting side bays and an attic, bears the inscription “Anno 1876” in the panels of its crown; the weather vane is dated 1872. An octagonal lantern with a carillon sits on the low hipped roof.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "weinhandlung-euling": {
    "de": {
     "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "horst-kapelle": {
    "de": {
     "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "stadtwache-peine": {
    "de": {
     "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "wasserturm-peine": {
    "de": {
     "text": "Der Wasserturm am Friedrich-Ebert-Platz in der Südstadt ist ein schlanker runder Ziegelturm mit achteckigem Kegeldach, um 1880 errichtet. In seiner oberen Hälfte laufen spitzbogige Fenster unter einem Bogenfries um.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The water tower on Friedrich-Ebert-Platz in the Südstadt is a slender round brick tower under an octagonal conical roof, built around 1880. Pointed windows below an arched frieze run round its upper half.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "sundernbruecke": {
    "de": {
     "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "brauerei-haerke": {
    "de": {
     "text": "Härke, 1890 gegründet, war die Peiner Brauerei. Ihr denkmalgeschütztes Brauereigebäude am Werderpark entstand ab 1927 nach Plänen des Peiner Stadtbaurats Anton van Norden; zur Anlage gehört ein expressionistisch gestalteter Garagenbau aus Backstein von vor 1924. Nach der Insolvenz übernahm 2013 die Einbecker Brauhaus AG die Brauerei; Ende 2023 endete das Brauen in Peine.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "Härke, founded in 1890, was Peine's brewery. Its listed brewery building by the Werderpark was built from 1927 to designs by Anton van Norden, the town's architect; an Expressionist brick garage building from before 1924 belongs to the complex. After its insolvency, Einbecker Brauhaus took the brewery over in 2013; brewing in Peine ended at the end of 2023.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "geschaeftshaus-fels": {
    "de": {
     "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "gedenkstaette-kastanienallee": {
    "de": {
     "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "germania-peine": {
    "de": {
     "text": "Die Germania, eine Frauenskulptur auf einem Sandsteinsockel, erinnert an die gefallenen Soldaten der Stadt Peine. Ursprünglich ein Siegessymbol nach dem Deutsch-Französischen Krieg, hält sie ein aus der Scheide gezogenes Schwert, trägt eine Krone und streckt die rechte Hand zum Himmel; den Lorbeerkranz darin hat man später entfernt. Sie stand zuerst am Markt, kam 1952 an den Herzberg zur Kastanienallee und steht seit 1990 an der Senator-Voges-Straße.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Germania, a female figure on a sandstone base, remembers the soldiers of Peine killed in war. Erected as a symbol of victory after the Franco-Prussian War, she holds a drawn sword, wears a crown and raises her right hand to the sky; the laurel wreath it held was later removed. She first stood on the market square, was moved to the Herzberg on Kastanienallee in 1952 and has stood on Senator-Voges-Straße since 1990.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "eisengiesser-peine": {
    "de": {
     "text": "Die überlebensgroße Sandsteinfigur eines Eisengießers, um 1925 geschaffen, ist die Gedenkstätte für die im Ersten und Zweiten Weltkrieg gefallenen Mitarbeiter der Ilseder Hütte. 2003 wurde sie vom Herner Platz an die Gerhard-Lucas-Meyer-Straße beim Werk versetzt.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The larger-than-life sandstone figure of an iron founder, made around 1925, is the memorial to the employees of the Ilseder Hütte killed in the First and Second World Wars. In 2003 it was moved from Herner Platz to Gerhard-Lucas-Meyer-Straße by the works.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "kirche-eixe": {
    "de": {
     "text": "Die Kirche in Eixe ist ein verputzter langrechteckiger Bau mit polygonalem Chorschluss und Dachreiter. Sie wurde wohl Ende des 17. Jahrhunderts als Fachwerkkapelle errichtet; im 19. Jahrhundert wurde das Schiff verlängert, massiv ausgebaut und verputzt.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Eixe"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Eixe",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The church in Eixe is a long rendered building with a polygonal apse and a ridge turret. It was probably built as a timber-framed chapel at the end of the 17th century; in the 19th century the nave was lengthened, rebuilt in solid masonry and rendered.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Eixe",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "woltersche-muehle": {
    "de": {
     "text": "Die Woltersche Mühle bei Stederdorf ist eine Bockwindmühle: ein Mühlenhaus in Holzbauweise auf einem Bockgerüst, mit dem sich die ganze Mühle in den Wind drehen lässt. Bei der Restaurierung 1977 erhielt sie Flügel aus Stahl statt der ursprünglichen hölzernen; ihr Mahlwerk und die übrige Technik im Inneren wurden restauriert.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The Wolters windmill outside Stederdorf is a post mill: a wooden mill house on a trestle on which the whole mill turns into the wind. When it was restored in 1977 it got steel sails in place of the original wooden ones; its millstones and the rest of its machinery were restored.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "gedenkkapelle-stederdorf": {
    "de": {
     "text": "Am Kirchhof der Stederdorfer St.-Petrus-Kirche erinnert eine kleine Kapelle aus Bruchstein an die Gefallenen des Zweiten Weltkriegs: in die Kirchhofmauer gesetzt, mit einem Andachtsraum und einem Rundfenster zur Straße. Auf dem Kirchhof steht auch das Kriegerdenkmal für die Gefallenen des Ersten Weltkriegs, ein Pfeiler mit Kreuz und niedergelegtem Helm vor einer Mauer mit ihren Namen.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "At the churchyard of St. Peter's in Stederdorf a small rubble-stone chapel set into the churchyard wall remembers the dead of the Second World War; it has a room for prayer and a round window towards the street. The churchyard also holds the memorial to the dead of the First World War, a pillar with a cross and a lowered helmet in front of a wall with their names.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Stederdorf",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "gut-schwicheldt": {
    "de": {
     "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "alter-kirchturm-schmedenstedt": {
    "de": {
     "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "johanniskirche-dungelbeck": {
    "de": {
     "text": "Die Johanniskirche in Dungelbeck ist eine Saalkirche mit polygonaler Apsis und Westturm. Langhaus und Apsis wurden 1894 in Ziegelbauweise errichtet; der verputzte romanische Westturm stammt wohl aus der zweiten Hälfte des 12. Jahrhunderts. Dungelbeck gehört zu den ältesten Siedlungen im Landkreis Peine und wird 1053 erstmals urkundlich erwähnt.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Dungelbeck"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Dungelbeck",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "St. John's in Dungelbeck is a hall church with a polygonal apse and a west tower. Nave and apse were built of brick in 1894; the rendered Romanesque west tower probably dates from the second half of the 12th century. Dungelbeck is one of the oldest settlements in the district of Peine, first recorded in 1053.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Dungelbeck",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "st-marien-handorf": {
    "de": {
     "text": "Die St.-Marien-Kirche in Handorf ist eine kreuzförmige neugotische Saalkirche aus Backstein, 1862–1865 nach Plänen des hannoverschen Architekten G. Droste erbaut. Handorf ist seit 1302 eine eigene Pfarre.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "St. Mary's in Handorf is a cruciform Gothic Revival brick church, built in 1862–65 to designs by the Hanover architect G. Droste. Handorf has been a parish of its own since 1302.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "kriegerdenkmal-handorf": {
    "de": {
     "text": "Das Gefallenendenkmal in Handorf für die Soldaten des Ersten und Zweiten Weltkriegs ist eine kreisförmige Anlage mit Steintafeln und einer Stele in der Mitte, die das Bronzerelief einer trauernden Frau trägt; es entstand um 1921 und 1950.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "Handorf's memorial to the soldiers killed in the First and Second World Wars is a circle of stone tablets around a central stele with the bronze relief of a mourning woman; it was made around 1921 and 1950.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Handorf",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "kapelle-roehrse": {
    "de": {
     "text": "Die Kapelle im Ortskern von Röhrse ist ein Fachwerkbau in Ständerbauweise mit Ziegelmauerwerk auf Natursteinsockel, mit Sprossenfenstern unter einem Walmdach; auf dem First sitzt ein Dachreiter aus Kupferblech mit Pyramidenhaube und Wetterhahn. Sie wurde 1839 gebaut; eine Kapelle stand hier vermutlich schon 1534.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#R%C3%B6hrse"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#R%C3%B6hrse",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The chapel in the centre of Röhrse is a timber-framed building with brick infill on a stone base, with small-paned windows under a hipped roof and a copper ridge turret with a pyramid cap and a weathercock. It was built in 1839; there was probably a chapel here as early as 1534.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#R%C3%B6hrse",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "kapelle-essinghausen": {
    "de": {
     "text": "Die Kapelle im Osten von Essinghausen ist ein einschiffiger neugotischer Ziegelbau auf Natursteinsockel. Spitzbogenfenster mit je zwei Lanzetten und einem Kreis gliedern die Längsseiten; Sockel, Gesimse und das Eingangsportal sind aus Naturwerkstein, der eingezogene Chor hat ein großes Fenster mit einem Okulus darüber. Den schiefergedeckten polygonalen Dachreiter krönt ein Wetterhahn. Vor der Kapelle steht ein Obelisk für die Gefallenen des Deutsch-Französischen Krieges 1870/71.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "The chapel in the east of Essinghausen is a single-aisled Gothic Revival brick building on a stone base. Pointed windows, each of two lancets with a circle above, articulate its long sides; base, cornices and doorway are of dressed stone, and the recessed choir has a large window with an oculus above. A weathercock crowns its slate-covered polygonal turret. In front of the chapel stands an obelisk to the men of the village killed in the Franco-Prussian War of 1870–71.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "grenzsteine-1815": {
    "de": {
     "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "pfarrhaus-duttenstedt": {
    "de": {
     "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "kriegerdenkmal-duttenstedt": {
    "de": {
     "text": "Auf der Nordseite des alten Kirchhofs von Duttenstedt steht das Kriegerdenkmal: ein Sandsteinpfeiler mit Trauerkranzrelief und einer Gedenkschrift für die Gefallenen des Ersten Weltkriegs, im Dreiecksgiebel ein Eisernes Kreuz; datiert ist er auf der Rückseite. Später kamen zu beiden Seiten massive Sandsteinblöcke mit den Namen der Gefallenen des Zweiten Weltkriegs hinzu. Auf der Südseite des Kirchhofs liegt ein Grabmal aus Findlingen von 1913.",
-    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt"
+    "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
+    "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+    "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
    },
    "en": {
     "text": "On the north side of Duttenstedt's old churchyard stands the war memorial: a sandstone pillar with a mourning wreath in relief and an inscription for the men of the village killed in the First World War, an Iron Cross in its triangular gable; its date is carved on the back. Massive sandstone blocks with the names of those killed in the Second World War were added on both sides later. On the south side of the churchyard lies a grave monument of boulders from 1913.",
     "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+    "linkTitle": "Read the list of monuments on Wikipedia (German)"
    }
   },
   "jakobikirche-peine": {
    "en": {
     "text": "St. James's (St.-Jakobi-Kirche) is the main Lutheran church of Peine. The Gothic Revival church was built in 1896–99 of squared sandstone to designs by Eberhard Hillebrand of Hanover, with a square west tower and a rectangular choir; Alexander Linnemann designed its rich painted decoration and stained-glass windows.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “St.-Jakobi-Kirche (Peine)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "burg-peine": {
    "en": {
     "text": "Peine Castle, probably built in the 12th century to guard a ford of the Fuhse, was turned into a fortress in the 17th century. After it had fallen into decay, its buildings were pulled down in the early 19th century to make way for administrative buildings, so only a few remains survive: parts of the curtain wall, the foundations of the gatehouse, the vaulted casemates of around 1659/60 and the two-arched bridge over the moat. Since 2000 its reshaped ramparts and moats have been a park, the Burgpark.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Burg Peine”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "amtsgericht-peine": {
    "en": {
     "text": "Peine's district court (Amtsgericht) sits on the site of the old castle, the Amthof. Its main building of 1895 is a three-storey rendered building with brick dressings and a central projection, joined to a prison wing in the same style; next to it stands the older court building of around 1820, a single-storey rendered building with a central projection and a flight of steps. The court is one of eight in the district of the regional court of Hildesheim.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Amtsgericht Peine”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "kreismuseum-peine": {
    "en": {
     "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Kreismuseum Peine”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "heilige-engel-peine": {
    "en": {
     "text": "The Church of the Holy Angels (Zu den heiligen Engeln) is Peine's Catholic parish church on Von-Ketteler-Platz: a Gothic Revival brick hall church with three aisles and a west tower. It was built in 1866–68 to designs by Conrad Wilhelm Hase, on the site of the church of the Capuchin friary that stood by the castle from 1669 to 1829, for the Catholics who came to Peine with industry; its parish, in the deanery of Braunschweig of the Diocese of Hildesheim, also takes in the Catholic churches of Dungelbeck, Edemissen, Hämelerwald, Telgte and Vöhrum.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Hl. Engel (Peine)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "herzberg-peine": {
    "en": {
     "text": "The Herzberg is a town forest in the north of Peine, a rise of 80.5 metres, first recorded as a field name in 1702. The town bought a first 25.5 hectares here in 1896 and laid out a park from 1897; in 1911 Wilhelm Krasnapolsky (1834–1912), who grew up in Peine and became a wealthy merchant in the Netherlands, gave 30,000 gold marks to plant its trees – a memorial stone on the Krasnapolsky-Weg remembers him. From there a path leads up to the water tower of 1908, built like a castle with a battlemented parapet. According to legend, a giant on his travels emptied the sand of the Lüneburg Heath out of his boots here, just before Peine, and rested his head on it, leaving the heart-shaped hill.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Herzberg (Peine)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "peiner-walzwerk": {
    "en": {
     "text": "The Peine rolling mill, founded in 1872 and taken over by the Ilseder Hütte in 1880, rolled the heavy girders that made “Peiner Träger” a byword in building – among them the wide-flange girder patented in 1914. Today Peiner Träger GmbH, part of the Salzgitter group, makes about a million tonnes of steel a year in an electric arc furnace and rolls it into girders sold for building projects all over the world. At the works entrance on Gerhard-Lucas-Meyer-Straße stand its listed buildings: the dark-brick gatehouse with a clock tower and the villa-like administration building of around 1905 with a corner tower, extended in 1919–22 by Emil Lorenz.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Peiner Träger”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "synagoge-peine": {
    "en": {
     "text": "The New Synagogue of Peine stood from 1907 to 1938 at the corner of Bodenstedtstraße and Goethestraße. Built from 1905 to designs by the Hanover architect F. Rudolf Vogel for the town's growing and prosperous Jewish community, which had had a synagogue at Damm 12 since 1714, it was consecrated in 1907 and included a teacher's flat and a schoolroom. It was destroyed in the November pogrom of 1938; its rubble survives under the mound of the memorial on Hans-Marburger-Straße.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Neue Synagoge Peine”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "juedischer-friedhof-peine": {
    "en": {
     "text": "Peine's Jewish cemetery lies on An der Laubenkolonie in Telgte. It is first recorded in 1728, when it was enlarged and enclosed by a hedge; about 35 gravestones survive, nine old ones with Hebrew inscriptions among them. A war memorial of 1920 stands here, and a memorial stone of 1957 remembers the victims of National Socialism. Since 1959 the cemetery has been in the care of the association of Jewish communities of Lower Saxony.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Jüdischer Friedhof (Peine)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "kirche-voehrum": {
    "en": {
     "text": "Vöhrum's Lutheran church is a rendered hall church with a flat ceiling, decorative quoins and a rectangular choir; its west tower is hung with slate in its upper storeys and ends in a curved, kinked spire. The village's first church, recorded in 1370, still stands close by – as a house.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Kirche Vöhrum”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "st-josef-voehrum": {
    "en": {
     "text": "St. Joseph's is the Catholic church of Vöhrum, on Burgdorfer Straße, named after St. Joseph of Nazareth, patron of workers. After the Second World War refugees and expellees from the east made Vöhrum's Catholics so many that they first worshipped in an emergency chapel in a timber-framed farmhouse of 1668; the present church was built in 1959–60 and consecrated in May 1960. It belongs to the parish of the Holy Angels in Peine.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “St. Josef (Vöhrum)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "eixer-see": {
    "en": {
     "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Eixer See”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "wendesser-moor": {
    "en": {
     "text": "The Wendesser Moor is a nature reserve of 63 hectares north of Peine, protected since 1973 and part of an EU bird sanctuary: fen and transition mire in a lowland, with moor ponds, reeds and sedges, purple moor-grass and cotton-grass meadows, willow scrub and remnants of swamp woodland. It is home to endangered rails – spotted crake, little crake and water rail – and to the red-necked grebe.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Wendesser Moor”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "st-godehard-rosenthal": {
    "en": {
     "text": "St. Godehard's is the Lutheran church of Rosenthal: a brick hall church with a transept and a polygonal apse, built in 1890 by the Hanover architect Conrad Wilhelm Hase, who kept the older west tower of rubble stone.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “St. Godehard (Rosenthal)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "gut-rosenthal": {
    "en": {
     "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Burg Rosenthal (Peine)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "st-annen-berkum": {
    "en": {
     "text": "St. Anne's stands on the south side of Berkum: a rendered hall church with a recessed apse under a hipped roof with a ridge turret. The lower part of the apse probably dates from the second half of the 13th century and its upper part was added in timber framing; the rest of the church was remodelled in the middle of the 18th century.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “St. Anna (Berkum)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "michaelskirche-schwicheldt": {
    "en": {
     "text": "St. Michael's in Schwicheldt is a hall church with a west tower. The rubble-stone tower was built in 1185 – the year Schwicheldt became a parish of its own – and raised by a belfry in the first half of the 14th century. The Gothic Revival nave was built to designs by Karl Emanuel Müller of Brunswick and consecrated in 1843; Count Hilmar von Oberg, owner of the manor in Schwicheldt, paid part of its cost. Since 2001 the church has borne the name of the archangel Michael.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Michaelskirche (Schwicheldt)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "st-georg-schmedenstedt": {
    "en": {
     "text": "St. George's is the Lutheran church of Schmedenstedt, a village first recorded in 1166 and for a time the seat of an archdeaconry of the Diocese of Hildesheim.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “St. Georg (Schmedenstedt)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "heilig-kreuz-dungelbeck": {
    "en": {
     "text": "Holy Cross is the Catholic church of Dungelbeck. It stands on the Escheberg, about 400 metres outside the village on the road to Schmedenstedt, where the parish – founded around 1960, when refugees and expellees had greatly increased the number of Catholics – first worshipped in the hall of a forest inn. It bought the inn's buildings and built the church in 1969–70 to designs by Josef Fehlig. It belongs to the parish of the Holy Angels in Peine.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Heilig Kreuz (Dungelbeck)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "liebfrauenkirche-woltorf": {
    "en": {
     "text": "The Church of Our Lady is the Lutheran church of Woltorf: a brick hall church with sandstone dressings of 1852–54, framed by buttresses with pinnacles and finials and lit by large pointed windows. Its square west tower of rubble stone probably dates from the first half of the 13th century. Until 1941 Woltorf was a divided village: the border between Brunswick and the Prussian province of Hanover ran through it.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Liebfrauenkirche (Woltorf)”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "johanniskirche-duttenstedt": {
    "en": {
     "text": "St. John's (St.-Johannis-Kirche) is the Lutheran church of Duttenstedt. It was built in 1897–98 in Gothic Revival forms, of brick with sandstone reveals and gables: a hall of three bays, continued in the west by a tower with a pointed spire and in the east by a recessed rectangular choir with a large tracery window. It replaced a small village church that bore the year 1677 over its north door and was pulled down in 1897 because it had become unsafe. A communion service about 300 years old came from the old church; its altar, the “Duttenstedt Altar”, a fine example of early Lutheran church art after Flemish models, is kept in the Herzog Anton Ulrich Museum in Braunschweig.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Duttenstedt”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
    }
   },
   "burg-duttenstedt": {
    "en": {
     "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery.",
-    "language": "en"
+    "language": "en",
+    "credit": "Text: translated from the German Wikipedia article “Burg Duttenstedt”, CC BY-SA 4.0",
+    "linkTitle": "Read the German article on Wikipedia"
+   }
+  },
+  "mtv-sporthalle-duttenstedt": {
+   "de": {
+    "title": "MTV Duttenstedt Sporthalle",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+    "text": "Die Sporthalle des MTV Duttenstedt, des Sportvereins des Dorfes, ist eine Mehrzweckhalle am Westrand von Duttenstedt. Gleich daneben liegen der Fußballplatz des Vereins und der Spielplatz am Berge.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "MTV Duttenstedt Sporthalle",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+    "text": "The sports hall of MTV Duttenstedt, the village's sports club, is a multi-purpose hall on the western edge of Duttenstedt. Right next to it lie the club's football pitch and the Am Berge playground.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "spielplatz-am-berge": {
+   "de": {
+    "title": "Spielplatz am Berge",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+    "text": "Der Spielplatz am Berge liegt am Westrand des Dorfes, gleich neben der Sporthalle und dem Fußballplatz des MTV Duttenstedt.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Spielplatz am Berge",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+    "text": "The Am Berge playground lies on the western edge of the village, right next to the sports hall and the football pitch of MTV Duttenstedt.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "spielplatz-twieholzkamp": {
+   "de": {
+    "title": "Spielplatz Twieholzkamp",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+    "text": "Der Spielplatz am Twieholzkamp ist ein Spielplatz für kleine Kinder im Süden von Duttenstedt, dort, wo die Häuser zum Twieholz hin enden.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Spielplatz Twieholzkamp",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+    "text": "The Twieholzkamp playground is a playground for small children in the south of Duttenstedt, where the houses end towards the Twieholz wood.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "twieholz": {
+   "de": {
+    "title": "Twieholz",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+    "text": "Das Twieholz ist der Wald südlich von Duttenstedt, nach dem der Twieholzweg und der Twieholzkamp heißen: Der Twieholzweg führt aus dem Dorf zu ihm hinaus.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Twieholz",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+    "text": "The Twieholz is the wood south of Duttenstedt that gave Twieholzweg and Twieholzkamp their names: Twieholzweg leads out of the village to it.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "landbaeckerei-grete": {
+   "de": {
+    "title": "Landbäckerei Grete",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+    "text": "Die Landbäckerei Grete ist die Bäckerei mitten im Dorf, nicht weit von der Kirche und gleich beim Bankdrückerplatz.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Landbäckerei Grete",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+    "text": "Landbäckerei Grete is the bakery in the middle of the village, not far from the church and just by the Bankdrückerplatz.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "bankdrueckerplatz": {
+   "de": {
+    "title": "Bankdrückerplatz",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+    "text": "Der Bankdrückerplatz ist ein kleiner Rastplatz mit Bänken mitten im Dorf, dort, wo die Straße Am Berge auf die Eilhart-von-Oberg-Straße trifft. „Bankdrücker“ nennt man im Scherz jemanden, der gern auf der Bank sitzt – hier ist der Platz dafür.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Bankdrückerplatz",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+    "text": "The Bankdrückerplatz is a small resting place with benches in the middle of the village, where Am Berge meets Eilhart-von-Oberg-Straße. A “Bankdrücker” is, jokingly, someone who likes to sit on a bench – and this is the place for it.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "gedenkstein-1000-jahre-duttenstedt": {
+   "de": {
+    "title": "Gedenkstein 1000 Jahre Duttenstedt",
+    "language": "de",
+    "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+    "text": "Der Gedenkstein erinnert an tausend Jahre Duttenstedt: Das Dorf wird zuerst 973 in einer Urkunde Kaiser Ottos II. erwähnt.",
+    "credit": "Text: MapQuest, nach Ortskenntnis und dem Wikipedia-Artikel „Duttenstedt“ (CC BY-SA 4.0)",
+    "linkTitle": "Duttenstedt auf Wikipedia"
+   },
+   "en": {
+    "title": "Gedenkstein 1000 Jahre Duttenstedt",
+    "language": "en",
+    "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+    "text": "The memorial stone marks a thousand years of Duttenstedt: the village is first mentioned in a charter of Emperor Otto II in 973.",
+    "credit": "Text: MapQuest, from local knowledge and the German Wikipedia article “Duttenstedt” (CC BY-SA 4.0)",
+    "linkTitle": "Duttenstedt on Wikipedia (German)"
+   }
+  },
+  "kita-rappelkiste": {
+   "de": {
+    "title": "Kindergarten Rappelkiste",
+    "language": "de",
+    "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+    "text": "Der Kindergarten Rappelkiste ist die Kindertagesstätte von Duttenstedt. 2023 feierte die Stadt Peine hier Richtfest für einen Bau der Kita.",
+    "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+    "linkTitle": "Pressemitteilung der Stadt Peine (2023)"
+   },
+   "en": {
+    "title": "Kindergarten Rappelkiste",
+    "language": "en",
+    "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+    "text": "The Rappelkiste is Duttenstedt's kindergarten. In 2023 the town of Peine celebrated the topping-out of new building work here.",
+    "credit": "Text and position: MapQuest, from local knowledge",
+    "linkTitle": "Press release of the City of Peine (2023, German)"
+   }
+  },
+  "bad-butterberg": {
+   "de": {
+    "title": "Bad Butterberg",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+    "text": "„Bad Butterberg“, auch „Die Butterbergkuhle“, ist ein kleines Haus außerhalb von Duttenstedt. Es gehört Landwirten, die es ursprünglich auch selbst nutzten, und ist heute die Bude der Junggesellschaft, des Vereins der jungen Männer im Dorf: ihr Treffpunkt. Hier brennt jedes Jahr das Osterfeuer, und die Junggesellen sorgen für Essen und Getränke für alle, die dazukommen.",
+    "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Bad Butterberg",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+    "text": "“Bad Butterberg”, also “Die Butterbergkuhle”, is a small house outside Duttenstedt. It belongs to farmers, who first used it themselves, and is now the den of the Junggesellschaft, the village's club of young men: their meeting place. Every year the Easter fire burns here, and the young men provide food and drinks for everyone who comes.",
+    "credit": "Text and position: MapQuest, from local knowledge",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "brendeckes-wandkunst": {
+   "de": {
+    "title": "Brendeckes Wandkunst",
+    "language": "de",
+    "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+    "text": "Brendeckes Wandkunst begrüßt alle, die aus Richtung Meerdorf nach Duttenstedt kommen: Wandmalerei an einem Haus gleich am Ortseingang.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Auf OpenStreetMap zeigen"
+   },
+   "en": {
+    "title": "Brendeckes Wandkunst",
+    "language": "en",
+    "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+    "text": "Brendecke's wall art greets everyone who comes into Duttenstedt from Meerdorf: a painting on the wall of a house right at the village entrance.",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Show on OpenStreetMap"
+   }
+  },
+  "feuerwehr-duttenstedt": {
+   "de": {
+    "text": "Das Feuerwehrhaus der Ortsfeuerwehr Duttenstedt steht mitten im alten Dorf, gleich bei der St.-Johannis-Kirche.",
+    "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+    "linkTitle": "Duttenstedt auf Wikipedia"
+   },
+   "en": {
+    "text": "The fire station of Duttenstedt's local fire brigade stands in the heart of the old village, right by St. John's Church.",
+    "language": "en",
+    "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+    "linkTitle": "Duttenstedt on Wikipedia (German)"
    }
   }
  },
@@ -424,6 +757,16 @@
    "localized": {
     "en": {
      "history": "Peine's Jewish community went back to the early modern period; it had a synagogue at Damm 12 from 1714. As it grew and prospered it wanted a larger, more dignified synagogue: from 1905 the New Synagogue was built to designs by the Hanover architect F. Rudolf Vogel and consecrated in 1907, with a teacher's flat and a schoolroom. In the November pogrom of 1938 it was destroyed."
+    }
+   }
+  },
+  "feuerwehr-duttenstedt": {
+   "localized": {
+    "en": {
+     "history": null
+    },
+    "de": {
+     "history": null
     }
    }
   }

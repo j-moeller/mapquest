@@ -459,6 +459,112 @@
    "longitude": 10.296384,
    "radius": 15,
    "district": "Duttenstedt"
+  },
+  {
+   "id": "mtv-sporthalle-duttenstedt",
+   "name": "MTV Duttenstedt Sporthalle",
+   "nameEn": "MTV Duttenstedt Sports Hall",
+   "category": "stadium",
+   "latitude": 52.344816,
+   "longitude": 10.287391,
+   "radius": 40,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "spielplatz-am-berge",
+   "name": "Spielplatz am Berge",
+   "nameEn": "Am Berge Playground",
+   "category": "playground",
+   "latitude": 52.345083,
+   "longitude": 10.28794,
+   "radius": 25,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "spielplatz-twieholzkamp",
+   "name": "Spielplatz Twieholzkamp",
+   "nameEn": "Twieholzkamp Playground",
+   "category": "playground",
+   "latitude": 52.338702,
+   "longitude": 10.288358,
+   "radius": 25,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "twieholz",
+   "name": "Twieholz",
+   "category": "wood",
+   "latitude": 52.337114,
+   "longitude": 10.288163,
+   "radius": 180,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "landbaeckerei-grete",
+   "name": "Landbäckerei Grete",
+   "category": "bakery",
+   "latitude": 52.344444,
+   "longitude": 10.294506,
+   "radius": 20,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "bankdrueckerplatz",
+   "name": "Bankdrückerplatz",
+   "category": "square",
+   "latitude": 52.343841,
+   "longitude": 10.293996,
+   "radius": 20,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "gedenkstein-1000-jahre-duttenstedt",
+   "name": "Gedenkstein 1000 Jahre Duttenstedt",
+   "nameEn": "Duttenstedt Millennium Stone",
+   "category": "monument",
+   "latitude": 52.343642,
+   "longitude": 10.294892,
+   "radius": 20,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "feuerwehr-duttenstedt",
+   "name": "Feuerwehr Duttenstedt",
+   "nameEn": "Duttenstedt Fire Station",
+   "category": "fire-station",
+   "latitude": 52.344719,
+   "longitude": 10.296679,
+   "radius": 25,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "kita-rappelkiste",
+   "name": "Kindergarten Rappelkiste",
+   "nameEn": "Rappelkiste Kindergarten",
+   "category": "kindergarten",
+   "latitude": 52.345326,
+   "longitude": 10.297595,
+   "radius": 30,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "bad-butterberg",
+   "name": "Bad Butterberg",
+   "category": "meeting-place",
+   "latitude": 52.3311,
+   "longitude": 10.291827,
+   "radius": 30,
+   "district": "Duttenstedt"
+  },
+  {
+   "id": "brendeckes-wandkunst",
+   "name": "Brendeckes Wandkunst",
+   "nameEn": "Brendecke's Wall Art",
+   "category": "mural",
+   "latitude": 52.346511,
+   "longitude": 10.29991,
+   "radius": 30,
+   "district": "Duttenstedt"
   }
  ]
 }

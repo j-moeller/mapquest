@@ -4,7 +4,7 @@
  "packages": [
   {
    "id": "mapquest.peine",
-   "version": "2026.11.26",
+   "version": "2026.11.27",
    "title": {
     "en": "Peine",
     "de": "Peine"
@@ -1076,7 +1076,9 @@
         "artist": "Clemensfranz",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -1089,7 +1091,9 @@
         "artist": "Clemensfranz",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1128,7 +1132,9 @@
         "artist": "Axel Hindemith",
         "license": "CC BY 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by/4.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Burg Peine”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Burg Peine",
@@ -1183,7 +1189,9 @@
         "artist": "Axel Hindemith",
         "license": "CC BY 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by/4.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Amtsgericht Peine”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Amtsgericht Peine",
@@ -1229,13 +1237,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847."
+       "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller."
+       "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1279,7 +1291,9 @@
        "title": "Kreismuseum Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Kreismuseum_Peine",
-       "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste."
+       "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste.",
+       "credit": "Text: translated from the German Wikipedia article “Kreismuseum Peine”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Kreismuseum Peine",
@@ -1317,13 +1331,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house."
+       "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt."
+       "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1358,7 +1376,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_Herzberg_Peine.JPG",
         "artist": "Unknown authorUnknown author",
         "license": "Public domain"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Herzberg (Peine)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Herzberg (Peine)",
@@ -1409,7 +1429,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -1422,7 +1444,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1453,13 +1477,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”."
+       "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“."
+       "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1498,7 +1526,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Peiner Träger”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Peiner Träger",
@@ -1551,7 +1581,9 @@
         "artist": "TeWeBs",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -1564,7 +1596,9 @@
         "artist": "TeWeBs",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1601,13 +1635,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels."
+       "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels."
+       "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1654,7 +1692,9 @@
        "title": "Eixer See",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Eixer_See",
-       "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings."
+       "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings.",
+       "credit": "Text: translated from the German Wikipedia article “Eixer See”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Eixer See",
@@ -1701,7 +1741,9 @@
         "artist": "Muschelschubser",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Wendesser Moor”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Wendesser Moor",
@@ -1753,7 +1795,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -1766,7 +1810,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      }
     },
@@ -1787,7 +1833,9 @@
        "title": "Burg Rosenthal (Peine)",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Burg_Rosenthal_(Peine)",
-       "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives."
+       "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives.",
+       "credit": "Text: translated from the German Wikipedia article “Burg Rosenthal (Peine)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Burg Rosenthal (Peine)",
@@ -1838,13 +1886,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
-       "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor."
+       "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
-       "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg."
+       "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1875,13 +1927,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
-       "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall."
+       "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
-       "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert."
+       "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -1913,13 +1969,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-       "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974."
+       "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-       "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine."
+       "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -2027,8 +2087,8 @@
       "de": "Grünes Peine"
      },
      "description": {
-      "en": "The Herzberg, the lake at Eixe and the Wendesse moor.",
-      "de": "Der Herzberg, der Eixer See und das Wendesser Moor."
+      "en": "The Herzberg, the lake at Eixe, the Wendesse moor and Duttenstedt's Twieholz.",
+      "de": "Der Herzberg, der Eixer See, das Wendesser Moor und das Twieholz bei Duttenstedt."
      },
      "rule": {
       "categories": [
@@ -2362,14 +2422,14 @@
   },
   {
    "id": "mapquest.peine.duttenstedt",
-   "version": "2026.11.26",
+   "version": "2026.11.27",
    "title": {
     "en": "Duttenstedt",
     "de": "Duttenstedt"
    },
    "summary": {
-    "en": "A thousand years of Duttenstedt: its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg and the war memorial – a Brunswick village until 1974, with its own rulers.",
-    "de": "Tausend Jahre Duttenstedt: die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg und das Kriegerdenkmal – bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."
+    "en": "A thousand years of Duttenstedt – its church of 1897 with the story of the Duttenstedt Altar, the old rectory, the site of the castle of the lords of Oberg, the millennium stone and the war memorial – and the village today: the bakery, the Bankdrückerplatz, the fire station, the sports hall, the playgrounds, the kindergarten, the Twieholz, Bad Butterberg and Brendecke's wall art. A Brunswick village until 1974, with its own rulers.",
+    "de": "Tausend Jahre Duttenstedt – die Kirche von 1897 mit der Geschichte des Duttenstedter Altars, das alte Pfarrhaus, die Stelle der Burg der Herren von Oberg, der Gedenkstein und das Kriegerdenkmal – und das Dorf heute: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle, die Spielplätze, der Kindergarten, das Twieholz, Bad Butterberg und Brendeckes Wandkunst. Bis 1974 ein braunschweigisches Dorf, mit eigenen Landesherren."
    },
    "publisher": "MapQuest",
    "license": "Texts: Wikipedia (CC BY-SA 4.0) – the English ones translated from the German articles, those of places without an article written after Wikipedia's list of monuments in Peine (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikipedia's list of monuments (after the Niedersächsischer Denkmalatlas) and Wikidata (CC0), hand-checked; positions: the list of monuments; achievements, chronicles and remembrance texts: MapQuest",
@@ -2386,6 +2446,71 @@
      "east": 10.3479
     }
    },
+   "categories": [
+    {
+     "id": "playground",
+     "title": {
+      "en": "Playground",
+      "de": "Spielplatz"
+     },
+     "parent": "landmark",
+     "symbol": "figure.play"
+    },
+    {
+     "id": "wood",
+     "title": {
+      "en": "Wood",
+      "de": "Wald"
+     },
+     "parent": "park",
+     "symbol": "tree.fill"
+    },
+    {
+     "id": "bakery",
+     "title": {
+      "en": "Bakery",
+      "de": "Bäckerei"
+     },
+     "parent": "market",
+     "symbol": "storefront.fill"
+    },
+    {
+     "id": "fire-station",
+     "title": {
+      "en": "Fire station",
+      "de": "Feuerwehr"
+     },
+     "parent": "landmark",
+     "symbol": "flame.fill"
+    },
+    {
+     "id": "kindergarten",
+     "title": {
+      "en": "Kindergarten",
+      "de": "Kindergarten"
+     },
+     "parent": "landmark",
+     "symbol": "figure.and.child.holdinghands"
+    },
+    {
+     "id": "meeting-place",
+     "title": {
+      "en": "Meeting place",
+      "de": "Treffpunkt"
+     },
+     "parent": "culture",
+     "symbol": "house.lodge.fill"
+    },
+    {
+     "id": "mural",
+     "title": {
+      "en": "Mural",
+      "de": "Wandkunst"
+     },
+     "parent": "culture",
+     "symbol": "paintbrush.pointed.fill"
+    }
+   ],
    "chronicles": [
     {
      "id": "peine",
@@ -3417,7 +3542,6 @@
      "longitude": 10.296701,
      "radius": 35,
      "district": "Duttenstedt",
-     "wikidata": "Q1267991",
      "chronicle": "braunschweiger-land",
      "entry": {
       "en": {
@@ -3431,7 +3555,9 @@
         "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Duttenstedt”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Duttenstedt",
@@ -3449,7 +3575,6 @@
      },
      "facts": {
       "year": 1897,
-      "wikidata": "https://www.wikidata.org/wiki/Q1267991",
       "localized": {
        "en": {
         "built": "1897–1898",
@@ -3486,7 +3611,9 @@
        "title": "Burg Duttenstedt",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Burg_Duttenstedt",
-       "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery."
+       "text": "Burg Duttenstedt was a moated castle, later the manor of the lords of Oberg, in Duttenstedt. Nothing of it stands above ground: the site of the farm on Zum Gute, with remains of its moat and perhaps of its buildings below ground, is a listed monument, and excavations in 2009 found late medieval pottery.",
+       "credit": "Text: translated from the German Wikipedia article “Burg Duttenstedt”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Burg Duttenstedt",
@@ -3526,13 +3653,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-       "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building."
+       "text": "Duttenstedt's former rectory, on Am Rotherbusch next to the churchyard, is a brick building on a stone base with a gabled roof and projecting bays at the entrance and on the south side. Tracery-like windows in the oriels, a stepped frieze with ornamental medallions in the gable, bands of glazed brick and verges set with brackets and ornaments decorate it; a brick stable belongs to it. Today it is used as an office building.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Duttenstedt",
-       "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude."
+       "text": "Das ehemalige Pfarrhaus von Duttenstedt Am Rotherbusch, neben dem Kirchhof, ist ein Ziegelbau auf Natursteinsockel mit Satteldach und Risaliten an der Eingangs- und der Südseite. Maßwerkartige Fenster in den Erkern, ein Treppenfries mit Schmuckmedaillons im Giebel, Bänder aus glasierten Ziegeln und mit Konsolen und Ornamenten besetzte Ortgänge schmücken es; zur Hofstelle gehört ein Stall aus Rohziegeln. Heute dient es als Verwaltungsgebäude.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      }
     },
@@ -3560,7 +3691,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -3573,7 +3706,352 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
+      }
+     }
+    },
+    {
+     "id": "mtv-sporthalle-duttenstedt",
+     "name": "MTV Duttenstedt Sporthalle",
+     "names": {
+      "en": "MTV Duttenstedt Sports Hall"
+     },
+     "category": "stadium",
+     "latitude": 52.344816,
+     "longitude": 10.287391,
+     "radius": 40,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "MTV Duttenstedt Sporthalle",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+       "text": "Die Sporthalle des MTV Duttenstedt, des Sportvereins des Dorfes, ist eine Mehrzweckhalle am Westrand von Duttenstedt. Gleich daneben liegen der Fußballplatz des Vereins und der Spielplatz am Berge.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "MTV Duttenstedt Sporthalle",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.344816&mlon=10.287391#map=19/52.344816/10.287391",
+       "text": "The sports hall of MTV Duttenstedt, the village's sports club, is a multi-purpose hall on the western edge of Duttenstedt. Right next to it lie the club's football pitch and the Am Berge playground.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "spielplatz-am-berge",
+     "name": "Spielplatz am Berge",
+     "names": {
+      "en": "Am Berge Playground"
+     },
+     "category": "playground",
+     "latitude": 52.345083,
+     "longitude": 10.28794,
+     "radius": 25,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Spielplatz am Berge",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+       "text": "Der Spielplatz am Berge liegt am Westrand des Dorfes, gleich neben der Sporthalle und dem Fußballplatz des MTV Duttenstedt.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Spielplatz am Berge",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.345083&mlon=10.28794#map=19/52.345083/10.28794",
+       "text": "The Am Berge playground lies on the western edge of the village, right next to the sports hall and the football pitch of MTV Duttenstedt.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "spielplatz-twieholzkamp",
+     "name": "Spielplatz Twieholzkamp",
+     "names": {
+      "en": "Twieholzkamp Playground"
+     },
+     "category": "playground",
+     "latitude": 52.338702,
+     "longitude": 10.288358,
+     "radius": 25,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Spielplatz Twieholzkamp",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+       "text": "Der Spielplatz am Twieholzkamp ist ein Spielplatz für kleine Kinder im Süden von Duttenstedt, dort, wo die Häuser zum Twieholz hin enden.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Spielplatz Twieholzkamp",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.338702&mlon=10.288358#map=19/52.338702/10.288358",
+       "text": "The Twieholzkamp playground is a playground for small children in the south of Duttenstedt, where the houses end towards the Twieholz wood.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "twieholz",
+     "name": "Twieholz",
+     "category": "wood",
+     "latitude": 52.337114,
+     "longitude": 10.288163,
+     "radius": 180,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Twieholz",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+       "text": "Das Twieholz ist der Wald südlich von Duttenstedt, nach dem der Twieholzweg und der Twieholzkamp heißen: Der Twieholzweg führt aus dem Dorf zu ihm hinaus.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Twieholz",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.337114&mlon=10.288163#map=19/52.337114/10.288163",
+       "text": "The Twieholz is the wood south of Duttenstedt that gave Twieholzweg and Twieholzkamp their names: Twieholzweg leads out of the village to it.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "landbaeckerei-grete",
+     "name": "Landbäckerei Grete",
+     "category": "bakery",
+     "latitude": 52.344444,
+     "longitude": 10.294506,
+     "radius": 20,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Landbäckerei Grete",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+       "text": "Die Landbäckerei Grete ist die Bäckerei mitten im Dorf, nicht weit von der Kirche und gleich beim Bankdrückerplatz.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Landbäckerei Grete",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.344444&mlon=10.294506#map=19/52.344444/10.294506",
+       "text": "Landbäckerei Grete is the bakery in the middle of the village, not far from the church and just by the Bankdrückerplatz.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "bankdrueckerplatz",
+     "name": "Bankdrückerplatz",
+     "category": "square",
+     "latitude": 52.343841,
+     "longitude": 10.293996,
+     "radius": 20,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Bankdrückerplatz",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+       "text": "Der Bankdrückerplatz ist ein kleiner Rastplatz mit Bänken mitten im Dorf, dort, wo die Straße Am Berge auf die Eilhart-von-Oberg-Straße trifft. „Bankdrücker“ nennt man im Scherz jemanden, der gern auf der Bank sitzt – hier ist der Platz dafür.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Bankdrückerplatz",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.343841&mlon=10.293996#map=19/52.343841/10.293996",
+       "text": "The Bankdrückerplatz is a small resting place with benches in the middle of the village, where Am Berge meets Eilhart-von-Oberg-Straße. A “Bankdrücker” is, jokingly, someone who likes to sit on a bench – and this is the place for it.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "gedenkstein-1000-jahre-duttenstedt",
+     "name": "Gedenkstein 1000 Jahre Duttenstedt",
+     "names": {
+      "en": "Duttenstedt Millennium Stone"
+     },
+     "category": "monument",
+     "latitude": 52.343642,
+     "longitude": 10.294892,
+     "radius": 20,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Gedenkstein 1000 Jahre Duttenstedt",
+       "language": "de",
+       "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+       "text": "Der Gedenkstein erinnert an tausend Jahre Duttenstedt: Das Dorf wird zuerst 973 in einer Urkunde Kaiser Ottos II. erwähnt.",
+       "credit": "Text: MapQuest, nach Ortskenntnis und dem Wikipedia-Artikel „Duttenstedt“ (CC BY-SA 4.0)",
+       "linkTitle": "Duttenstedt auf Wikipedia"
+      },
+      "en": {
+       "title": "Gedenkstein 1000 Jahre Duttenstedt",
+       "language": "en",
+       "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+       "text": "The memorial stone marks a thousand years of Duttenstedt: the village is first mentioned in a charter of Emperor Otto II in 973.",
+       "credit": "Text: MapQuest, from local knowledge and the German Wikipedia article “Duttenstedt” (CC BY-SA 4.0)",
+       "linkTitle": "Duttenstedt on Wikipedia (German)"
+      }
+     }
+    },
+    {
+     "id": "feuerwehr-duttenstedt",
+     "name": "Feuerwehr Duttenstedt",
+     "names": {
+      "en": "Duttenstedt Fire Station"
+     },
+     "category": "fire-station",
+     "latitude": 52.344719,
+     "longitude": 10.296679,
+     "radius": 25,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "en": {
+       "title": "Duttenstedt",
+       "language": "en",
+       "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+       "text": "The fire station of Duttenstedt's local fire brigade stands in the heart of the old village, right by St. John's Church.",
+       "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg/960px-Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Feuerwehr_in_Duttenstedt_(Peine)_IMG_4851.jpg",
+        "artist": "losch",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+       },
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Duttenstedt on Wikipedia (German)"
+      },
+      "de": {
+       "title": "Duttenstedt",
+       "language": "de",
+       "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+       "text": "Das Feuerwehrhaus der Ortsfeuerwehr Duttenstedt steht mitten im alten Dorf, gleich bei der St.-Johannis-Kirche.",
+       "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg/960px-Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Feuerwehr_in_Duttenstedt_(Peine)_IMG_4851.jpg",
+        "artist": "losch",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+       },
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Duttenstedt auf Wikipedia"
+      }
+     }
+    },
+    {
+     "id": "kita-rappelkiste",
+     "name": "Kindergarten Rappelkiste",
+     "names": {
+      "en": "Rappelkiste Kindergarten"
+     },
+     "category": "kindergarten",
+     "latitude": 52.345326,
+     "longitude": 10.297595,
+     "radius": 30,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Kindergarten Rappelkiste",
+       "language": "de",
+       "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+       "text": "Der Kindergarten Rappelkiste ist die Kindertagesstätte von Duttenstedt. 2023 feierte die Stadt Peine hier Richtfest für einen Bau der Kita.",
+       "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+       "linkTitle": "Pressemitteilung der Stadt Peine (2023)"
+      },
+      "en": {
+       "title": "Kindergarten Rappelkiste",
+       "language": "en",
+       "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/Buero-des-Rates/presseinfo-archiv/2023/24-2023-KiTa-Rappekiste-Richtfest-in-Duttenstedt.pdf",
+       "text": "The Rappelkiste is Duttenstedt's kindergarten. In 2023 the town of Peine celebrated the topping-out of new building work here.",
+       "credit": "Text and position: MapQuest, from local knowledge",
+       "linkTitle": "Press release of the City of Peine (2023, German)"
+      }
+     }
+    },
+    {
+     "id": "bad-butterberg",
+     "name": "Bad Butterberg",
+     "category": "meeting-place",
+     "latitude": 52.3311,
+     "longitude": 10.291827,
+     "radius": 30,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Bad Butterberg",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+       "text": "„Bad Butterberg“, auch „Die Butterbergkuhle“, ist ein kleines Haus außerhalb von Duttenstedt. Es gehört Landwirten, die es ursprünglich auch selbst nutzten, und ist heute die Bude der Junggesellschaft, des Vereins der jungen Männer im Dorf: ihr Treffpunkt. Hier brennt jedes Jahr das Osterfeuer, und die Junggesellen sorgen für Essen und Getränke für alle, die dazukommen.",
+       "credit": "Text und Lage: MapQuest, nach Ortskenntnis",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Bad Butterberg",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.3311&mlon=10.291827#map=19/52.3311/10.291827",
+       "text": "“Bad Butterberg”, also “Die Butterbergkuhle”, is a small house outside Duttenstedt. It belongs to farmers, who first used it themselves, and is now the den of the Junggesellschaft, the village's club of young men: their meeting place. Every year the Easter fire burns here, and the young men provide food and drinks for everyone who comes.",
+       "credit": "Text and position: MapQuest, from local knowledge",
+       "linkTitle": "Show on OpenStreetMap"
+      }
+     }
+    },
+    {
+     "id": "brendeckes-wandkunst",
+     "name": "Brendeckes Wandkunst",
+     "names": {
+      "en": "Brendecke's Wall Art"
+     },
+     "category": "mural",
+     "latitude": 52.346511,
+     "longitude": 10.29991,
+     "radius": 30,
+     "district": "Duttenstedt",
+     "chronicle": "braunschweiger-land",
+     "entry": {
+      "de": {
+       "title": "Brendeckes Wandkunst",
+       "language": "de",
+       "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+       "text": "Brendeckes Wandkunst begrüßt alle, die aus Richtung Meerdorf nach Duttenstedt kommen: Wandmalerei an einem Haus gleich am Ortseingang.",
+       "credit": "Text: MapQuest, nach Ortskenntnis; Lage: OpenStreetMap (ODbL)",
+       "linkTitle": "Auf OpenStreetMap zeigen"
+      },
+      "en": {
+       "title": "Brendeckes Wandkunst",
+       "language": "en",
+       "url": "https://www.openstreetmap.org/?mlat=52.346511&mlon=10.29991#map=19/52.346511/10.29991",
+       "text": "Brendecke's wall art greets everyone who comes into Duttenstedt from Meerdorf: a painting on the wall of a house right at the village entrance.",
+       "credit": "Text: MapQuest, from local knowledge; position: OpenStreetMap (ODbL)",
+       "linkTitle": "Show on OpenStreetMap"
       }
      }
     }
@@ -3587,18 +4065,81 @@
       "en": "Duttenstedt"
      },
      "description": {
-      "en": "A thousand years of Duttenstedt: its church of 1897, the old rectory and the site of the castle of the lords of Oberg.",
-      "de": "Tausend Jahre Duttenstedt: die Kirche von 1897, das alte Pfarrhaus und die Stelle der Burg der Herren von Oberg."
+      "en": "Every place in Duttenstedt: its church, rectory and castle site, the bakery, the fire station, the sports hall, the playgrounds, the Bankdrückerplatz, the Twieholz and Bad Butterberg.",
+      "de": "Jeder Ort in Duttenstedt: Kirche, Pfarrhaus und Burgstelle, die Bäckerei, die Feuerwehr, die Sporthalle, die Spielplätze, der Bankdrückerplatz, das Twieholz und Bad Butterberg."
      },
      "rule": {
       "district": "Duttenstedt"
+     }
+    },
+    {
+     "id": "pe-duttenstedt-history",
+     "group": "stories",
+     "symbol": "hourglass",
+     "title": {
+      "en": "A Thousand Years of Duttenstedt",
+      "de": "Tausend Jahre Duttenstedt"
+     },
+     "description": {
+      "en": "Duttenstedt's history, from its first mention in 973: the millennium stone, the site of the lords of Oberg's castle, St. John's Church and the old rectory.",
+      "de": "Duttenstedts Geschichte seit der ersten Erwähnung 973: der Gedenkstein, die Stelle der Burg der Herren von Oberg, die St.-Johannis-Kirche und das alte Pfarrhaus."
+     },
+     "rule": {
+      "sights": [
+       "gedenkstein-1000-jahre-duttenstedt",
+       "burg-duttenstedt",
+       "johanniskirche-duttenstedt",
+       "pfarrhaus-duttenstedt"
+      ]
+     }
+    },
+    {
+     "id": "pe-duttenstedt-life",
+     "group": "stories",
+     "symbol": "house.fill",
+     "title": {
+      "en": "Village Life",
+      "de": "Dorfleben"
+     },
+     "description": {
+      "en": "Where Duttenstedt meets: the bakery, the Bankdrückerplatz, the fire station, the MTV sports hall, the kindergarten, Bad Butterberg with its Easter fire, and Brendecke's wall art at the way in from Meerdorf.",
+      "de": "Wo sich Duttenstedt trifft: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle des MTV, der Kindergarten, Bad Butterberg mit dem Osterfeuer und Brendeckes Wandkunst am Ortseingang aus Meerdorf."
+     },
+     "rule": {
+      "sights": [
+       "landbaeckerei-grete",
+       "bankdrueckerplatz",
+       "feuerwehr-duttenstedt",
+       "mtv-sporthalle-duttenstedt",
+       "kita-rappelkiste",
+       "bad-butterberg",
+       "brendeckes-wandkunst"
+      ]
+     }
+    },
+    {
+     "id": "pe-playgrounds",
+     "group": "collections",
+     "symbol": "figure.play",
+     "title": {
+      "en": "Swings and Slides",
+      "de": "Schaukeln und Rutschen"
+     },
+     "description": {
+      "en": "Duttenstedt's playgrounds: by the sports hall at Am Berge and at Twieholzkamp.",
+      "de": "Die Spielplätze in Duttenstedt: an der Sporthalle am Berge und am Twieholzkamp."
+     },
+     "rule": {
+      "categories": [
+       "playground"
+      ]
      }
     }
    ]
   },
   {
    "id": "mapquest.peine.churches",
-   "version": "2026.11.26",
+   "version": "2026.11.27",
    "title": {
     "en": "Peine churches",
     "de": "Peiner Kirchen"
@@ -4666,7 +5207,9 @@
         "artist": "Losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “St.-Jakobi-Kirche (Peine)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "St.-Jakobi-Kirche (Peine)",
@@ -4734,7 +5277,9 @@
         "artist": "Kirchenfan",
         "license": "CC0",
         "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Hl. Engel (Peine)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Hl. Engel (Peine)",
@@ -4792,13 +5337,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800."
+       "text": "The Horst Chapel of St. Nicholas is a timber-framed building on a rubble-stone base under a hipped roof with a ridge turret, dated 1739/40. Beside it stands the former hospital, a single-storey timber-framed building of around 1800.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800."
+       "text": "Die Horst-Kapelle St. Nicolai ist ein Fachwerkbau auf Bruchsteinsockel unter einem Walmdach mit Dachreiter, datiert auf 1739/40. Neben ihr steht das frühere Hospital, ein eingeschossiger Fachwerkbau um 1800.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -4837,7 +5386,9 @@
         "artist": "Losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Kirche Vöhrum”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Kirche Vöhrum",
@@ -4881,7 +5432,9 @@
         "artist": "Kirchenfan",
         "license": "CC0",
         "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “St. Josef (Vöhrum)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "St. Josef (Vöhrum)",
@@ -4934,7 +5487,9 @@
         "artist": "losch / Losch at German Wikipedia",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -4947,7 +5502,9 @@
         "artist": "losch / Losch at German Wikipedia",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -4986,7 +5543,9 @@
         "artist": "Sebman81",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “St. Godehard (Rosenthal)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "St. Godehard (Rosenthal)",
@@ -5045,7 +5604,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “St. Anna (Berkum)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "St. Anna (Berkum)",
@@ -5098,7 +5659,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Michaelskirche (Schwicheldt)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Michaelskirche (Schwicheldt)",
@@ -5163,7 +5726,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:St.Georgskirche_IMG_3386.jpg",
         "artist": "losch",
         "license": "Attribution"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “St. Georg (Schmedenstedt)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "St. Georg (Schmedenstedt)",
@@ -5205,7 +5770,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -5218,7 +5785,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -5257,7 +5826,9 @@
         "artist": "Kirchenfan",
         "license": "CC0",
         "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Heilig Kreuz (Dungelbeck)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Heilig Kreuz (Dungelbeck)",
@@ -5317,7 +5888,9 @@
         "artist": "losch / Losch at German Wikipedia",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Liebfrauenkirche (Woltorf)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Liebfrauenkirche (Woltorf)",
@@ -5369,7 +5942,9 @@
         "artist": "Losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -5382,7 +5957,9 @@
         "artist": "Losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -5432,7 +6009,9 @@
         "artist": "Sebman81",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -5445,7 +6024,9 @@
         "artist": "Sebman81",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -5484,7 +6065,9 @@
         "artist": "Clemensfranz",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -5497,7 +6080,9 @@
         "artist": "Clemensfranz",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -5526,7 +6111,6 @@
      "longitude": 10.296701,
      "radius": 35,
      "district": "Duttenstedt",
-     "wikidata": "Q1267991",
      "chronicle": "braunschweiger-land",
      "entry": {
       "en": {
@@ -5540,7 +6124,9 @@
         "artist": "St.Johannis-Kirche_in_Duttenstedt_(Peine)_IMG_4850.jpg: Losch derivative work: Rabanus Flavus",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Duttenstedt”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Duttenstedt",
@@ -5558,7 +6144,6 @@
      },
      "facts": {
       "year": 1897,
-      "wikidata": "https://www.wikidata.org/wiki/Q1267991",
       "localized": {
        "en": {
         "built": "1897–1898",
@@ -5601,7 +6186,7 @@
   },
   {
    "id": "mapquest.peine.remembrance",
-   "version": "2026.11.26",
+   "version": "2026.11.27",
    "title": {
     "en": "Peine remembers",
     "de": "Peine erinnert"
@@ -6669,7 +7254,9 @@
         "artist": "Klaus Schiewe",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Neue Synagoge Peine”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Neue Synagoge Peine",
@@ -6730,7 +7317,9 @@
         "artist": "Clemensfranz",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: translated from the German Wikipedia article “Jüdischer Friedhof (Peine)”, CC BY-SA 4.0",
+       "linkTitle": "Read the German article on Wikipedia"
       },
       "de": {
        "title": "Jüdischer Friedhof (Peine)",
@@ -6775,13 +7364,17 @@
        "title": "Liste der Baudenkmale in Peine",
        "language": "en",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels."
+       "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels.",
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
        "language": "de",
        "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-       "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln."
+       "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln.",
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -6825,7 +7418,9 @@
         "artist": "GeorgDerReisende",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -6838,7 +7433,9 @@
         "artist": "GeorgDerReisende",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      }
     },
@@ -6865,7 +7462,9 @@
         "artist": "GeorgDerReisende",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -6878,7 +7477,9 @@
         "artist": "GeorgDerReisende",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -6916,7 +7517,9 @@
         "artist": "Hans-Joachim Engelhardt",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -6929,7 +7532,9 @@
         "artist": "Hans-Joachim Engelhardt",
         "license": "CC BY-SA 4.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      }
     },
@@ -6956,7 +7561,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -6969,7 +7576,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      },
      "facts": {
@@ -7008,7 +7617,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+       "linkTitle": "Read the list of monuments on Wikipedia (German)"
       },
       "de": {
        "title": "Liste der Baudenkmale in Peine",
@@ -7021,7 +7632,9 @@
         "artist": "losch",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-       }
+       },
+       "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+       "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
       }
      }
     }

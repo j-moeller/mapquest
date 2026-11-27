@@ -514,6 +514,19 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
    }
+  },
+  "feuerwehr-duttenstedt": {
+   "title": "Duttenstedt",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Duttenstedt",
+   "text": "",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg/960px-Feuerwehr_in_Duttenstedt_%28Peine%29_IMG_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Feuerwehr_in_Duttenstedt_(Peine)_IMG_4851.jpg",
+    "artist": "losch",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
   }
  }
 }

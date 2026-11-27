@@ -2,7 +2,7 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.peine.remembrance",
- "version": "2026.11.26",
+ "version": "2026.11.27",
  "title": {
   "en": "Peine remembers",
   "de": "Peine erinnert"
@@ -1070,7 +1070,9 @@
       "artist": "Klaus Schiewe",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Neue Synagoge Peine”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Neue Synagoge Peine",
@@ -1131,7 +1133,9 @@
       "artist": "Clemensfranz",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Jüdischer Friedhof (Peine)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Jüdischer Friedhof (Peine)",
@@ -1176,13 +1180,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels."
+     "text": "The memorial on Kastanienallee by the Herzberg is a circular space framed by a bank rising to the north. At its north end stands the war memorial of 1937 by the sculptor Joseph Enseling: a cenotaph with the figure of a recumbent soldier, inscribed “Den Kameraden” (to the comrades), with a memorial stone to the dead of both world wars in front of it. At its south end a memorial of the 1990s recalls the atrocities committed under National Socialism: the bronze of a gaunt, chained figure between walls of exposed concrete with inscribed panels.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln."
+     "text": "Die Gedenkstätte an der Kastanienallee am Herzberg ist ein kreisrunder Platz, umrandet von einem nach Norden ansteigenden Hang. Im Norden steht das Gefallenendenkmal des Bildhauers Joseph Enseling von 1937: ein Kenotaph mit der Skulptur eines liegenden Soldaten, im Sockel die Inschrift „Den Kameraden“, davor ein Gedenkstein für die Toten beider Weltkriege. Im Süden erinnert ein Mahnmal aus den 1990er Jahren an die im Nationalsozialismus verübten Gräuel: die Bronzeplastik einer angeketteten, hageren Figur zwischen Wänden aus Sichtbeton mit Inschrifttafeln.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1226,7 +1234,9 @@
       "artist": "GeorgDerReisende",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1239,7 +1249,9 @@
       "artist": "GeorgDerReisende",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    }
   },
@@ -1266,7 +1278,9 @@
       "artist": "GeorgDerReisende",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1279,7 +1293,9 @@
       "artist": "GeorgDerReisende",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1317,7 +1333,9 @@
       "artist": "Hans-Joachim Engelhardt",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1330,7 +1348,9 @@
       "artist": "Hans-Joachim Engelhardt",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    }
   },
@@ -1357,7 +1377,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1370,7 +1392,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1409,7 +1433,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1422,7 +1448,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    }
   }

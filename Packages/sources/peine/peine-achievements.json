@@ -94,10 +94,10 @@
    "group": "collections",
    "title": "Green Peine",
    "symbol": "leaf.fill",
-   "description": "The Herzberg, the lake at Eixe and the Wendesse moor.",
+   "description": "The Herzberg, the lake at Eixe, the Wendesse moor and Duttenstedt's Twieholz.",
    "de": {
     "title": "Grünes Peine",
-    "description": "Der Herzberg, der Eixer See und das Wendesser Moor."
+    "description": "Der Herzberg, der Eixer See, das Wendesser Moor und das Twieholz bei Duttenstedt."
    },
    "rule": {
     "categories": [
@@ -325,13 +325,70 @@
    "group": "districts",
    "title": "Duttenstedt",
    "symbol": "house.lodge.fill",
-   "description": "A thousand years of Duttenstedt: its church of 1897, the old rectory and the site of the castle of the lords of Oberg.",
+   "description": "Every place in Duttenstedt: its church, rectory and castle site, the bakery, the fire station, the sports hall, the playgrounds, the Bankdrückerplatz, the Twieholz and Bad Butterberg.",
    "de": {
     "title": "Duttenstedt",
-    "description": "Tausend Jahre Duttenstedt: die Kirche von 1897, das alte Pfarrhaus und die Stelle der Burg der Herren von Oberg."
+    "description": "Jeder Ort in Duttenstedt: Kirche, Pfarrhaus und Burgstelle, die Bäckerei, die Feuerwehr, die Sporthalle, die Spielplätze, der Bankdrückerplatz, das Twieholz und Bad Butterberg."
    },
    "rule": {
     "district": "Duttenstedt"
+   }
+  },
+  {
+   "id": "pe-duttenstedt-history",
+   "group": "stories",
+   "title": "A Thousand Years of Duttenstedt",
+   "symbol": "hourglass",
+   "description": "Duttenstedt's history, from its first mention in 973: the millennium stone, the site of the lords of Oberg's castle, St. John's Church and the old rectory.",
+   "de": {
+    "title": "Tausend Jahre Duttenstedt",
+    "description": "Duttenstedts Geschichte seit der ersten Erwähnung 973: der Gedenkstein, die Stelle der Burg der Herren von Oberg, die St.-Johannis-Kirche und das alte Pfarrhaus."
+   },
+   "rule": {
+    "sights": [
+     "gedenkstein-1000-jahre-duttenstedt",
+     "burg-duttenstedt",
+     "johanniskirche-duttenstedt",
+     "pfarrhaus-duttenstedt"
+    ]
+   }
+  },
+  {
+   "id": "pe-duttenstedt-life",
+   "group": "stories",
+   "title": "Village Life",
+   "symbol": "house.fill",
+   "description": "Where Duttenstedt meets: the bakery, the Bankdrückerplatz, the fire station, the MTV sports hall, the kindergarten, Bad Butterberg with its Easter fire, and Brendecke's wall art at the way in from Meerdorf.",
+   "de": {
+    "title": "Dorfleben",
+    "description": "Wo sich Duttenstedt trifft: die Bäckerei, der Bankdrückerplatz, die Feuerwehr, die Sporthalle des MTV, der Kindergarten, Bad Butterberg mit dem Osterfeuer und Brendeckes Wandkunst am Ortseingang aus Meerdorf."
+   },
+   "rule": {
+    "sights": [
+     "landbaeckerei-grete",
+     "bankdrueckerplatz",
+     "feuerwehr-duttenstedt",
+     "mtv-sporthalle-duttenstedt",
+     "kita-rappelkiste",
+     "bad-butterberg",
+     "brendeckes-wandkunst"
+    ]
+   }
+  },
+  {
+   "id": "pe-playgrounds",
+   "group": "collections",
+   "title": "Swings and Slides",
+   "symbol": "figure.play",
+   "description": "Duttenstedt's playgrounds: by the sports hall at Am Berge and at Twieholzkamp.",
+   "de": {
+    "title": "Schaukeln und Rutschen",
+    "description": "Die Spielplätze in Duttenstedt: an der Sporthalle am Berge und am Twieholzkamp."
+   },
+   "rule": {
+    "categories": [
+     "playground"
+    ]
    }
   },
   {

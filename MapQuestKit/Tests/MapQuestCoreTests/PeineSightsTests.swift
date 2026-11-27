@@ -19,7 +19,7 @@ final class PeineSightsTests: XCTestCase {
 
     func testSights() throws {
         let catalog = try library.catalog
-        XCTAssertEqual(catalog.count, 46)
+        XCTAssertEqual(catalog.count, 57)
         let town = try GeoJSON.playArea(named: "Peine", from: Data(contentsOf: BraunschweigDataTests.root.appendingPathComponent("Peine/peine-boundary.geojson")))
         for sight in catalog.sights {
             XCTAssertTrue(town.contains(sight.coordinate), "\(sight.id) lies in Peine")
@@ -29,7 +29,10 @@ final class PeineSightsTests: XCTestCase {
         let others = try TestPackages.library("berlin", "braunschweig").catalog.sights.map(\.id)
         XCTAssertTrue(Set(catalog.sights.map(\.id)).isDisjoint(with: others), "IDs are unique across cities")
         XCTAssertEqual(catalog.sights.filter { $0.district == "Duttenstedt" }.map(\.id).sorted(),
-                       ["burg-duttenstedt", "johanniskirche-duttenstedt", "kriegerdenkmal-duttenstedt", "pfarrhaus-duttenstedt"])
+                       ["bad-butterberg", "bankdrueckerplatz", "brendeckes-wandkunst", "burg-duttenstedt", "feuerwehr-duttenstedt",
+                        "gedenkstein-1000-jahre-duttenstedt", "johanniskirche-duttenstedt", "kita-rappelkiste", "kriegerdenkmal-duttenstedt",
+                        "landbaeckerei-grete", "mtv-sporthalle-duttenstedt", "pfarrhaus-duttenstedt", "spielplatz-am-berge",
+                        "spielplatz-twieholzkamp", "twieholz"])
         let church = try XCTUnwrap(catalog["johanniskirche-duttenstedt"])
         XCTAssertEqual(church.category, .church)
         XCTAssertEqual(church.latitude, 52.344985, accuracy: 0.0001)
@@ -49,8 +52,23 @@ final class PeineSightsTests: XCTestCase {
             XCTAssertGreaterThan(en.text.count, 60, sight.id)
             XCTAssertGreaterThan(de.text.count, 60, sight.id)
             XCTAssertNotEqual(en.text, de.text, sight.id)
-            XCTAssertTrue(en.url.host?.hasSuffix("wikipedia.org") ?? false, "\(sight.id): credits its source")
+            let host = en.url.host ?? ""
+            XCTAssertTrue(["wikipedia.org", "openstreetmap.org", "peine.de"].contains { host.hasSuffix($0) }, "\(sight.id): links its source")
+            // Texts not taken from a Wikipedia article as they stand say where they come from: every English one
+            // (translated, after the list of monuments, or written from local knowledge), and German ones not from an article.
+            XCTAssertNotNil(en.credit, "\(sight.id): written for MapQuest, credited")
+            if !host.hasSuffix("wikipedia.org") || de.url.fragment != nil {
+                XCTAssertNotNil(de.credit, sight.id)
+            }
         }
+        // Duttenstedt's village places, written from local knowledge, and the places only the list of monuments describes.
+        XCTAssertTrue(english["bad-butterberg"]?.text.contains("Easter") ?? false)
+        XCTAssertTrue(german["bad-butterberg"]?.text.contains("Osterfeuer") ?? false)
+        XCTAssertTrue(english["bad-butterberg"]?.credit?.contains("local knowledge") ?? false)
+        XCTAssertEqual(english["bad-butterberg"]?.linkTitle, "Show on OpenStreetMap")
+        XCTAssertEqual(german["bad-butterberg"]?.credit?.contains("CC BY-SA"), false, "no Wikipedia licence for MapQuest's own text")
+        XCTAssertTrue(german["pfarrhaus-duttenstedt"]?.credit?.contains("Liste der Baudenkmale") ?? false)
+        XCTAssertNotNil(english["feuerwehr-duttenstedt"]?.image, "the fire station's photo from Commons")
         XCTAssertTrue(german["johanniskirche-duttenstedt"]?.text.contains("Duttenstedter Altar") ?? false)
         XCTAssertTrue(english["johanniskirche-duttenstedt"]?.text.contains("Herzog Anton Ulrich Museum") ?? false)
         XCTAssertTrue(english["johanniskirche-duttenstedt"]?.image?.page.absoluteString.contains("Duttenstedt") ?? false)
@@ -116,23 +134,50 @@ final class PeineSightsTests: XCTestCase {
         let library = try self.library
         let book = library.achievements
         XCTAssertEqual(book.skipped, [])
-        XCTAssertEqual(book.entries.count, 25)
+        XCTAssertEqual(book.entries.count, 28)
         let remembrance = Set(library.catalog.sights.filter(\.isPlaceOfRemembrance).map(\.id))
         for entry in book.entries {
             XCTAssertTrue(entry.achievement.id.hasPrefix("pe-"), entry.achievement.id)
             XCTAssertTrue(remembrance.isDisjoint(with: entry.members), entry.achievement.id)
             XCTAssertNotNil(entry.achievement.descriptions.text(in: "de"), entry.achievement.id)
         }
-        XCTAssertEqual(Set(try XCTUnwrap(book["pe-district-duttenstedt"]).members),
-                       ["johanniskirche-duttenstedt", "pfarrhaus-duttenstedt", "burg-duttenstedt"])
+        let duttenstedt = Set(library.catalog.sights.filter { $0.district == "Duttenstedt" && !$0.isPlaceOfRemembrance }.map(\.id))
+        XCTAssertEqual(duttenstedt.count, 14)
+        XCTAssertEqual(Set(try XCTUnwrap(book["pe-district-duttenstedt"]).members), duttenstedt)
+        XCTAssertEqual(Set(try XCTUnwrap(book["pe-duttenstedt-history"]).members),
+                       ["gedenkstein-1000-jahre-duttenstedt", "burg-duttenstedt", "johanniskirche-duttenstedt", "pfarrhaus-duttenstedt"])
+        XCTAssertEqual(book["pe-duttenstedt-life"]?.members.count, 7)
+        XCTAssertTrue(Set(try XCTUnwrap(book["pe-duttenstedt-life"]).members).isSubset(of: duttenstedt))
         XCTAssertEqual(book["pe-brunswick-side"]?.members.count, 5)
-        XCTAssertEqual(book["pe-all-sights"]?.target, 38)
+        XCTAssertEqual(book["pe-all-sights"]?.target, 49)
         XCTAssertEqual(Set(try XCTUnwrap(book["pe-architect-van-norden"]).members),
                        ["weinhandlung-euling", "brauerei-haerke", "geschaeftshaus-fels"])
         XCTAssertEqual(book["pe-churches"]?.members.count, 17)
         XCTAssertTrue(Set(try XCTUnwrap(book["pe-era-hanover"]).members).isSuperset(of: ["gut-rosenthal", "kapelle-roehrse"]))
         XCTAssertFalse(book["pe-era-empire"]?.members.contains("johanniskirche-duttenstedt") ?? true,
                        "Duttenstedt was Brunswick: its church is in no Prussian era")
+    }
+
+    /// Duttenstedt's playgrounds, wood, bakery, fire station, kindergarten, meeting place and wall art: categories
+    /// the package declares, under core ones – shown with those, and counted by their achievements.
+    func testDeclaredCategories() throws {
+        let library = try self.library
+        XCTAssertEqual(library.issues, [], "every category is known")
+        let categories = library.categories
+        XCTAssertEqual(categories.core(of: "playground"), .landmark)
+        XCTAssertEqual(categories.core(of: "wood"), .park)
+        XCTAssertEqual(categories.core(of: "bakery"), .market)
+        XCTAssertEqual(categories.core(of: "meeting-place"), .culture)
+        XCTAssertEqual(categories.core(of: "mural"), .culture)
+        for id in ["playground", "wood", "bakery", "fire-station", "kindergarten", "meeting-place", "mural"] {
+            let definition = try XCTUnwrap(categories.definitions[SightCategory(rawValue: id)], id)
+            XCTAssertNotNil(definition.title.text(in: "de"), id)
+            XCTAssertNotNil(definition.symbol, id)
+        }
+        let book = library.achievements
+        XCTAssertEqual(Set(try XCTUnwrap(book["pe-playgrounds"]).members), ["spielplatz-am-berge", "spielplatz-twieholzkamp"])
+        XCTAssertTrue(book["pe-green"]?.members.contains("twieholz") ?? false, "a wood is green")
+        XCTAssertFalse(book["pe-churches"]?.members.contains("bad-butterberg") ?? true)
     }
 
     func testRemembranceGuide() throws {
@@ -156,15 +201,16 @@ final class PeineSightsTests: XCTestCase {
         let file = TestPackages.directory.appendingPathComponent("parts/mapquest.peine.duttenstedt.sights.json")
         let library = SightLibrary(packages: try SightPackageFile.decode(Data(contentsOf: file)))
         XCTAssertEqual(library.issues, [])
-        XCTAssertEqual(library.catalog.count, 4)
-        XCTAssertEqual(library.achievements["pe-district-duttenstedt"]?.members.count, 3)
+        XCTAssertEqual(library.catalog.count, 15)
+        XCTAssertEqual(library.achievements["pe-district-duttenstedt"]?.members.count, 14)
+        XCTAssertEqual(library.achievements["pe-playgrounds"]?.members.count, 2, "with its own categories")
         XCTAssertEqual(library.histories(.en)["johanniskirche-duttenstedt"]?.context?.ruler?.name, "Albert of Prussia",
                        "with its chronicle")
         XCTAssertEqual(library.regions.map(\.id), ["peine"])
         // With Peine's churches: the church is described twice, and is one sight.
         let churches = try SightPackageFile.decode(Data(contentsOf: TestPackages.directory.appendingPathComponent("parts/mapquest.peine.churches.sights.json")))
         let both = SightLibrary(packages: try SightPackageFile.decode(Data(contentsOf: file)) + churches)
-        XCTAssertEqual(both.catalog.count, 4 + 17 - 1)
+        XCTAssertEqual(both.catalog.count, 15 + 17 - 1)
         XCTAssertEqual(Set(both.packagesOfSight["johanniskirche-duttenstedt"] ?? []), ["mapquest.peine.duttenstedt", "mapquest.peine.churches"])
     }
 }

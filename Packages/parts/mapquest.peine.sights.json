@@ -2,7 +2,7 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.peine",
- "version": "2026.11.26",
+ "version": "2026.11.27",
  "title": {
   "en": "Peine",
   "de": "Peine"
@@ -1074,7 +1074,9 @@
       "artist": "Clemensfranz",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1087,7 +1089,9 @@
       "artist": "Clemensfranz",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1126,7 +1130,9 @@
       "artist": "Axel Hindemith",
       "license": "CC BY 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by/4.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Burg Peine”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Burg Peine",
@@ -1181,7 +1187,9 @@
       "artist": "Axel Hindemith",
       "license": "CC BY 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by/4.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Amtsgericht Peine”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Amtsgericht Peine",
@@ -1227,13 +1235,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847."
+     "text": "Anton van Norden, the Peine architect, built the house of the Euling wine merchants on the Amthof, the site of the former castle, in 1929: a two-storey rendered building with an Art Deco door surround, with store, office, half-cellar, a covered gateway and an elaborate enclosure with a wrought-iron gate. On the same plot lies the so-called Burgkeller, a vault of the casemates built around 1659/60, with walled-up gun ports facing the former castle bridge – a wine cellar since 1847.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller."
+     "text": "Das Haus der Weinhandlung Euling am Amthof, auf dem Gelände der früheren Burg, baute der Peiner Architekt Anton van Norden 1929: ein zweigeschossiger verputzter Massivbau mit einer Türeinfassung im Stil des Art déco, mit Lager, Kontor, Halbkeller, überbauter Durchfahrt und einer aufwendigen Einfriedung mit geschmiedetem Tor. Auf demselben Grundstück liegt der sogenannte Burgkeller, ein Gewölbe der um 1659/60 errichteten Kasematten mit zugesetzten Geschützstellungen zur früheren Schlossbrücke, seit 1847 ein Weinkeller.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1277,7 +1289,9 @@
      "title": "Kreismuseum Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Kreismuseum_Peine",
-     "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste."
+     "text": "The Kreismuseum, the museum of the district of Peine, tells the history and everyday life of the town and the district. It opened in 1988 as the district's local history museum, in the Glück-auf-Haus, an old timber-framed house of the Peine councillor Heinrich Köning; a Baroque epitaph of his son Balthasar Köning is in the entrance. In front of the entrance on Stederdorfer Straße stands one of the four steel sculptures “Polumo” (cloud) by the Hanover artist Hans-Jürgen Breuste.",
+     "credit": "Text: translated from the German Wikipedia article “Kreismuseum Peine”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Kreismuseum Peine",
@@ -1315,13 +1329,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house."
+     "text": "The Town Watch House is a single-storey timber-framed building with an open, arcaded loggia under a mansard hipped roof. An inscription points to 1662 as the year it was built; in 1867 it was moved to its present site on Hannoversche Heerstraße as a garden house.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt."
+     "text": "Die Stadtwache ist ein eingeschossiger Fachwerkbau mit offener Laube unter Arkaden und einem Mansardwalmdach. Eine Inschrift deutet auf das Baujahr 1662; 1867 wurde sie als Gartenhaus an ihren heutigen Platz an der Hannoverschen Heerstraße versetzt.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1356,7 +1374,9 @@
       "page": "https://commons.wikimedia.org/wiki/File:Wasserturm_Herzberg_Peine.JPG",
       "artist": "Unknown authorUnknown author",
       "license": "Public domain"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Herzberg (Peine)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Herzberg (Peine)",
@@ -1407,7 +1427,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1420,7 +1442,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1451,13 +1475,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”."
+     "text": "The Sundern Bridge is a single-arched sandstone bridge with a raised keystone and ashlar parapets. It was built in 1775 on what was then the border between the Ämter of Peine (Prince-Bishopric of Hildesheim) and Meinersen (Electorate of Brunswick-Lüneburg). Right beside it stands boundary stone no. 9 of 1771, a sandstone obelisk marked “P.” and “M.”.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“."
+     "text": "Die Sundernbrücke ist eine einbogige Brücke aus Sandstein mit überhöhtem Schlussstein und Brüstungen aus Werkstein. Sie wurde 1775 an der damaligen Grenze zwischen den Ämtern Peine (Hochstift Hildesheim) und Meinersen (Kurfürstentum Braunschweig-Lüneburg) gebaut. Gleich daneben steht der Grenzstein Nr. 9 von 1771, ein Sandsteinobelisk mit den Buchstaben „P.“ und „M.“.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1496,7 +1524,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Peiner Träger”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Peiner Träger",
@@ -1549,7 +1579,9 @@
       "artist": "TeWeBs",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1562,7 +1594,9 @@
       "artist": "TeWeBs",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1599,13 +1633,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels."
+     "text": "The Fels building on Breite Straße is a four-storey building on a trapezoidal plot, its façade richly articulated in sandstone in Art Nouveau forms. It was designed by the Peine architect Anton van Norden for Louis Fels.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Peine",
-     "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels."
+     "text": "Das Geschäftshaus Fels an der Breiten Straße ist ein viergeschossiger Massivbau auf trapezförmigem Grundriss mit aufwendigen Fassadengliederungen aus Sandstein in Jugendstilformen. Es entstand nach Plänen des Peiner Architekten Anton van Norden für den Bauherrn Louis Fels.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1652,7 +1690,9 @@
      "title": "Eixer See",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Eixer_See",
-     "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings."
+     "text": "The Eixer See is a lake in Eixe, a former gravel pit turned into a recreation area with bathing. It was dug from 1949 for sand to fill the hollows the Peine iron-ore mine had left underground: a dredger sucked up the sand, a railway took it to the mine, where it was mixed with water and flushed through pipes into the old workings.",
+     "credit": "Text: translated from the German Wikipedia article “Eixer See”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Eixer See",
@@ -1699,7 +1739,9 @@
       "artist": "Muschelschubser",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: translated from the German Wikipedia article “Wendesser Moor”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Wendesser Moor",
@@ -1751,7 +1793,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
@@ -1764,7 +1808,9 @@
       "artist": "losch",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
+     },
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    }
   },
@@ -1785,7 +1831,9 @@
      "title": "Burg Rosenthal (Peine)",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Burg_Rosenthal_(Peine)",
-     "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives."
+     "text": "Rosenthal Manor stands on the site of a castle of the bishops of Hildesheim. According to the Hildesheim chronicle, Bishop Konrad II built and fortified town and castle in 1240; the castle was taken and destroyed in 1255, when Albert I of Brunswick-Lüneburg fought Wolfenbüttel and Hildesheim, and with the strong castle of Peine nearby it was not rebuilt. A manor took its place. Its manor house, a brick villa with a raised central projection and a tower, was built in 1854 for the Hanover court bookseller Hahn to designs by the court architect Christian Heinrich Tramm, in a landscape garden with grottoes, steps and bridges; the castle's ring moat with its inner and outer ramparts survives.",
+     "credit": "Text: translated from the German Wikipedia article “Burg Rosenthal (Peine)”, CC BY-SA 4.0",
+     "linkTitle": "Read the German article on Wikipedia"
     },
     "de": {
      "title": "Burg Rosenthal (Peine)",
@@ -1836,13 +1884,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
-     "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor."
+     "text": "The manor of Schwicheldt was the seat of the noble family von Schwicheldt, who took their name from the village and first appear in 1169 as ministeriales of the Bishopric of Hildesheim. The manor house, a two-storey timber-framed building on a solid basement under a hipped roof with a double flight of steps in front, was built around 1760; the gatehouse, timber-framed with a carriage entrance and an octagonal ridge turret, bears the year 1782. The lords of Oberg held land in Schwicheldt from 1360; in the 1830s Count Hilmar von Oberg owned the manor.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schwicheldt",
-     "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg."
+     "text": "Auf dem Rittergut in Schwicheldt saß das Adelsgeschlecht von Schwicheldt, das sich nach dem Dorf benannte und 1169 erstmals als Ministerialen des Stifts Hildesheim erscheint. Das Herrenhaus ist ein zweigeschossiger Fachwerkbau auf massivem Souterrain unter Walmdach mit vorgelagerter zweiarmiger Freitreppe, um 1760 errichtet; das Torgebäude, ein Fachwerkbau mit Durchfahrt und achteckigem Dachreiter, trägt die Jahreszahl 1782. Die Herren von Oberg besaßen ab 1360 Grundbesitz in Schwicheldt; in den 1830er Jahren gehörte der Gutshof Hilmar Graf von Oberg.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1873,13 +1925,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
-     "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall."
+     "text": "South of Schmedenstedt stands the old tower of the church of a deserted village: the stump of a rubble-stone tower from the first half of the 14th century, with quoined corners, a pointed gallery doorway and a pointed opening to the vanished nave, under a low hipped roof. Epitaphs and tomb slabs of the 17th century stand along the enclosing wall.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Schmedenstedt",
-     "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert."
+     "text": "Südlich von Schmedenstedt steht der alte Turm der Kirche eines aufgegebenen Dorfes: ein Turmtorso aus Bruchsteinmauerwerk aus der ersten Hälfte des 14. Jahrhunderts mit Eckquaderung, spitzbogigem Emporenportal und einem ebensolchen Zugang zum verschwundenen Langhaus, unter einem flachen Walmdach. An der Umfassungsmauer stehen Epitaphe und Grabplatten aus dem 17. Jahrhundert.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -1911,13 +1967,17 @@
      "title": "Liste der Baudenkmale in Peine",
      "language": "en",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-     "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974."
+     "text": "On Duttenstedter Straße between Peine and Essinghausen stand two sandstone boundary stones of 1815: an obelisk numbered 34 and, about 250 metres further west, a round-headed stone marked “KH–HB” – Kingdom of Hanover, Duchy of Brunswick. They mark the border between Hanover, to which Peine came after Napoleon's fall, and Brunswick, to which Essinghausen and Duttenstedt belonged; the two villages only became part of Peine in 1974.",
+     "credit": "Text: after Wikipedia's German list of monuments in Peine, CC BY-SA 4.0",
+     "linkTitle": "Read the list of monuments on Wikipedia (German)"
     },
     "de": {
      "title": "Liste der Baudenkmale in Peine",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Peine#Essinghausen",
-     "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine."
+     "text": "An der Duttenstedter Straße zwischen Peine und Essinghausen stehen zwei Grenzsteine aus Sandstein von 1815: ein Obelisk mit der Nummer 34 und, etwa 250 Meter weiter westlich, ein Stein mit rundem Kopf und den Buchstaben „KH–HB“ – Königreich Hannover, Herzogtum Braunschweig. Sie markieren die Grenze zwischen Hannover, an das Peine nach dem Ende der napoleonischen Herrschaft kam, und Braunschweig, zu dem Essinghausen und Duttenstedt gehörten; erst 1974 wurden die beiden Dörfer Teil der Stadt Peine.",
+     "credit": "Text: nach der „Liste der Baudenkmale in Peine“ (Wikipedia), CC BY-SA 4.0",
+     "linkTitle": "Zur Liste der Baudenkmale auf Wikipedia"
     }
    },
    "facts": {
@@ -2025,8 +2085,8 @@
     "de": "Grünes Peine"
    },
    "description": {
-    "en": "The Herzberg, the lake at Eixe and the Wendesse moor.",
-    "de": "Der Herzberg, der Eixer See und das Wendesser Moor."
+    "en": "The Herzberg, the lake at Eixe, the Wendesse moor and Duttenstedt's Twieholz.",
+    "de": "Der Herzberg, der Eixer See, das Wendesser Moor und das Twieholz bei Duttenstedt."
    },
    "rule": {
     "categories": [

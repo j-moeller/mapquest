@@ -247,11 +247,11 @@ final class SightPackageTests: XCTestCase {
             "mapquest.braunschweig", "mapquest.braunschweig.churches", "mapquest.braunschweig.remembrance",
             "mapquest.peine", "mapquest.peine.churches", "mapquest.peine.duttenstedt", "mapquest.peine.remembrance",
         ])
-        XCTAssertEqual(library.catalog.count, 184 + 55 + 46)
+        XCTAssertEqual(library.catalog.count, 184 + 55 + 57)
         XCTAssertEqual(library.regions.map(\.id), ["berlin", "braunschweig", "peine"])
         XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "braunschweig" }.count, 55)
-        XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "peine" }.count, 46)
-        XCTAssertEqual(library.achievements.entries.count, 102 + 33 + 25)
+        XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "peine" }.count, 57)
+        XCTAssertEqual(library.achievements.entries.count, 102 + 33 + 28)
         XCTAssertEqual(library.achievements.skipped, [])
         for package in library.packages {
             XCTAssertFalse(package.title(.de).isEmpty, package.id)

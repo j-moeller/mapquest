@@ -326,6 +326,14 @@
        ]
       }
      }
+    },
+    "credit": {
+     "type": "string",
+     "description": "Who wrote the text, where it is not the Wikipedia article itself"
+    },
+    "linkTitle": {
+     "type": "string",
+     "description": "What url leads to, where it is not the full Wikipedia article"
     }
    }
   },
