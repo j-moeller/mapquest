@@ -314,7 +314,7 @@
 "Import" = "Import";
 "Save or share the export ({0})" = "Export sichern oder teilen ({0})";
 "Create export of “{0}”" = "Export von „{0}“ erstellen";
-"One ZIP file with everything that makes up this data source: every recorded position, the positions the map is computed from, sights and stations, all photos, the settings and the sight packages. Save it in Files or send it to yourself; the discovered area is recomputed from it." = "Eine ZIP-Datei mit allem, was diese Datenquelle ausmacht: jede aufgezeichnete Position, die Positionen, aus denen die Karte berechnet wird, Sehenswürdigkeiten und Bahnhöfe, alle Fotos, die Einstellungen und die Sehenswürdigkeiten-Pakete. Sichere sie in „Dateien“ oder schick sie dir selbst; das entdeckte Gebiet wird daraus neu berechnet.";
+"One ZIP file with everything that makes up this data source: every recorded position, the positions the map is computed from, sights and stations, all photos, the recordings, the settings and the sight packages. Save it in Files or send it to yourself; the discovered area is recomputed from it." = "Eine ZIP-Datei mit allem, was diese Datenquelle ausmacht: jede aufgezeichnete Position, die Positionen, aus denen die Karte berechnet wird, Sehenswürdigkeiten und Bahnhöfe, alle Fotos, die Aufzeichnungen, die Einstellungen und die Sehenswürdigkeiten-Pakete. Sichere sie in „Dateien“ oder schick sie dir selbst; das entdeckte Gebiet wird daraus neu berechnet.";
 "“{0}”, exported {1}" = "„{0}“, exportiert am {1}";
 "Replace the data of “{0}”" = "Daten von „{0}“ ersetzen";
 "Add as a new data source" = "Als neue Datenquelle hinzufügen";
@@ -346,7 +346,6 @@
 "Area uncovered" = "Aufgedeckt";
 "Sights found" = "Entdeckt";
 "Tap anywhere to close" = "Tippe irgendwo, um zu schließen";
-"Closes the summary" = "Schließt die Zusammenfassung";
 
 /* AppModel.swift: the recording on the lock screen (Live Activity) */
 "No new positions for a while" = "Seit einer Weile keine neuen Positionen";
@@ -431,3 +430,34 @@
 "“{0}” updated (it was version {1})" = "„{0}“ aktualisiert (vorher Version {1})";
 "“{0}” was up to date" = "„{0}“ war schon aktuell";
 "“{0}”: the newer version {1} is kept" = "„{0}“: Die neuere Version {1} bleibt";
+
+/* RecordingsView.swift, RecordingAreaView.swift, RecordingSummaryView.swift, AppModel.swift: recordings and their diff area */
+"Recordings" = "Aufzeichnungen";
+"Diff area" = "Differenzfläche";
+"Shows the map with the area this recording uncovered highlighted" = "Zeigt die Karte mit der Fläche, die diese Aufzeichnung aufgedeckt hat, hervorgehoben";
+"Old + new" = "Alt + neu";
+"New only" = "Nur neu";
+"uncovered" = "aufgedeckt";
+"Working out the new area…" = "Die neue Fläche wird berechnet…";
+"This recording uncovered nothing new." = "Diese Aufzeichnung hat nichts Neues aufgedeckt.";
+"The new area could not be worked out: {0}" = "Die neue Fläche konnte nicht berechnet werden: {0}";
+"Looking for recordings in the track…" = "Aufzeichnungen werden in der Strecke gesucht…";
+"No recordings yet" = "Noch keine Aufzeichnungen";
+"Start recording with the button at the bottom of the map. When you stop, the recording is kept here with what it brought." = "Starte eine Aufzeichnung mit dem Knopf unten auf der Karte. Wenn du sie beendest, wird sie hier mit allem aufbewahrt, was sie gebracht hat.";
+"Look for recordings in the track again" = "Erneut Aufzeichnungen in der Strecke suchen";
+"Recordings from before they were kept are recovered from the track: a long pause, or a short one with a jump in place, ends one. Their start and end are approximate. Removing a recording keeps its positions and discoveries." = "Aufzeichnungen aus der Zeit, bevor sie aufbewahrt wurden, werden aus der Strecke wiederhergestellt: Eine lange Pause oder eine kurze mit einem Ortssprung beendet eine. Ihr Beginn und Ende sind ungefähr. Wird eine Aufzeichnung entfernt, bleiben ihre Positionen und Entdeckungen erhalten.";
+"Recovered" = "Wiederhergestellt";
+"Recording removed" = "Aufzeichnung entfernt";
+"Recovered from the track afterwards: start and end are approximate." = "Nachträglich aus der Strecke wiederhergestellt: Beginn und Ende sind ungefähr.";
+"No sights, photos or stations in this recording." = "Keine Sehenswürdigkeiten, Fotos oder Bahnhöfe in dieser Aufzeichnung.";
+"What happened" = "Was passiert ist";
+"Remove this recording" = "Diese Aufzeichnung entfernen";
+"Remove this recording?" = "Diese Aufzeichnung entfernen?";
+"Only the recording is removed; its positions and discoveries stay." = "Nur die Aufzeichnung wird entfernt; ihre Positionen und Entdeckungen bleiben.";
+"{0} captured" = "{0} eingefangen";
+"Achievement: {0}" = "Erfolg: {0}";
+"Came near {0}" = "In der Nähe von {0}";
+"Visited {0}, a place of remembrance" = "{0} besucht, ein Gedenkort";
+"{0} recording" = "{0} Aufzeichnung";
+"{0} recordings" = "{0} Aufzeichnungen";
+"recordings recovered on import" = "Aufzeichnungen werden beim Import wiederhergestellt";

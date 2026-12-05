@@ -43,6 +43,9 @@ public protocol DiscoveryModel: Sendable {
     /// data window; 0 for models that use no map data.
     var maximumDataReach: Double { get }
 
+    /// An upper bound (metres) for how far from a sample its revealed area reaches.
+    var maximumReach: Double { get }
+
     /// The current versions of data tiles. With `fetchingMissing`, tries to obtain
     /// data where none is available (e.g. download it when back online).
     func currentDataVersions(of tiles: [TileKey], fetchingMissing: Bool) async -> DataVersions
@@ -56,6 +59,8 @@ public extension DiscoveryModel {
     func dataWindow(for sample: LocationSample) -> WorldRect? { nil }
 
     var maximumDataReach: Double { 0 }
+
+    var maximumReach: Double { maximumDataReach }
 
     func currentDataVersions(of tiles: [TileKey], fetchingMissing: Bool) async -> DataVersions { [:] }
 
@@ -82,6 +87,8 @@ public struct CircleDiscoveryModel: DiscoveryModel {
     }
 
     public var layer: DiscoveryLayerID { DiscoveryLayerID("circle-\(Int(radius.rounded()))m") }
+
+    public var maximumReach: Double { radius }
 
     public func revealedArea(for sample: LocationSample) -> [WorldPolygon] {
         [circle(around: sample.coordinate)]

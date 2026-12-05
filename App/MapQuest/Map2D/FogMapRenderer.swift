@@ -40,7 +40,8 @@ final class GroundTileOverlay: MKTileOverlay {
 /// blurred and darkened (`FogStyle`), with a soft fade at the edges of discovered
 /// areas. Missing tiles are loaded and the piece is redrawn when they arrive
 /// (meanwhile a cached coarser tile is enlarged). When the discovered area
-/// changes, only the affected map rectangles are redrawn.
+/// changes, only the affected map rectangles are redrawn. An area can be
+/// highlighted on top (a recording's new area): tinted, with a bright outline.
 final class FogMapRenderer: MKOverlayRenderer {
     /// What to draw; replaced under the lock, read once per drawn piece.
     struct Content {
@@ -48,21 +49,30 @@ final class FogMapRenderer: MKOverlayRenderer {
         /// `nil`: the plain base map without fog (heatmap view).
         var snapshot: DiscoveredAreaSnapshot?
         var style: FogStyle
+        /// An area to highlight over the fog (`nil`: none).
+        var highlight: DiscoveredAreaSnapshot? = nil
     }
 
     /// Blur radius (σ, points) at 100 % "blur under the fog".
     static let maximumBlurPoints = 16.0
+    /// The highlight: a mint green, apart from the fog's blue-grey and the cities' orange.
+    static let highlightColor = (red: 0.18, green: 0.92, blue: 0.64)
+    /// Width of the highlight's outline outside the area (points), and the strength of its tint inside.
+    static let highlightOutline = 2.5
+    static let highlightTint = 0.32
 
     private let lock = NSLock()
     private var content: Content
     /// Counts changes of what is drawn: a piece composed before a change is not kept.
     private var generation = 0
     /// Finished pieces, so that zooming back to a scale shows them at once.
-    private let pieces = PieceCache(limit: 128 * 1_048_576)
+    private let pieces: PieceCache
     private var memoryWarning: NSObjectProtocol?
 
-    init(overlay: FogMapOverlay, content: Content) {
+    /// `cacheMegabytes`: memory for finished pieces (less for a second map on screen).
+    init(overlay: FogMapOverlay, content: Content, cacheMegabytes: Int = 128) {
         self.content = content
+        pieces = PieceCache(limit: cacheMegabytes * 1_048_576)
         super.init(overlay: overlay)
         let pieces = self.pieces
         memoryWarning = NotificationCenter.default.addObserver(
@@ -112,12 +122,13 @@ final class FogMapRenderer: MKOverlayRenderer {
         }
     }
 
-    /// Shows another discovered area; `changedTiles` (storage tiles) limits the
-    /// redraw, `nil` redraws everything.
-    func setSnapshot(_ snapshot: DiscoveredAreaSnapshot?, changedTiles: Set<TileKey>?) {
+    /// Shows another discovered area (and highlight); `changedTiles` (storage tiles)
+    /// limits the redraw, `nil` redraws everything.
+    func setSnapshot(_ snapshot: DiscoveredAreaSnapshot?, highlight: DiscoveredAreaSnapshot? = nil, changedTiles: Set<TileKey>?) {
         lock.lock()
         let wasPlain = content.snapshot == nil
         content.snapshot = snapshot
+        content.highlight = highlight
         generation += 1
         let softness = content.style.softness
         lock.unlock()
@@ -157,9 +168,10 @@ final class FogMapRenderer: MKOverlayRenderer {
             blurRadius = Int((content.style.blur * Self.maximumBlurPoints * Double(contentScaleFactor)).rounded())
             softRadius = min(Int((content.style.softness * pixelsPerMeter / 2).rounded()), 120)
         }
+        let outlineRadius = content.highlight == nil ? 0 : max(1, Int((Self.highlightOutline * Double(contentScaleFactor)).rounded()))
         let area = Area(
             mapRect: mapRect, pixelsPerMapPoint: pixelsPerMapPoint,
-            width: width, height: height, margin: 3 * max(blurRadius, softRadius) + 2
+            width: width, height: height, margin: 3 * max(blurRadius, softRadius) + 2 + outlineRadius
         )
         guard let composed = composeBase(area, zoomScale: zoomScale, tiles: content.tiles),
               var image = composed.context.makeImage() else { return }
@@ -167,6 +179,10 @@ final class FogMapRenderer: MKOverlayRenderer {
            let fogged = Self.fog(over: composed.context, image: image, area: area, snapshot: snapshot, style: content.style,
                                  blurRadius: blurRadius, softRadius: softRadius) {
             image = fogged
+        }
+        if let highlight = content.highlight,
+           let highlighted = Self.highlight(highlight, over: image, area: area, outlineRadius: outlineRadius) {
+            image = highlighted
         }
         guard let piece = image.cropping(to: CGRect(x: area.margin, y: area.margin, width: width, height: height)) else { return }
         // Kept only when all its tiles were there and nothing changed meanwhile.
@@ -279,6 +295,43 @@ final class FogMapRenderer: MKOverlayRenderer {
         context.clip(to: full, mask: mask)
         context.draw(under, in: full)
         context.setFillColor(CGColor(red: FogStyle.red, green: FogStyle.green, blue: FogStyle.blue, alpha: CGFloat(style.opacity)))
+        context.fill(full)
+        return context.makeImage()
+    }
+
+    /// The highlighted area over the map: a bright outline around it, the map
+    /// inside tinted lightly. Pieces are drawn one by one; where they meet inside
+    /// the area (tile edges), the outline lies under the tint and does not show.
+    private static func highlight(_ snapshot: DiscoveredAreaSnapshot, over image: CGImage, area: Area, outlineRadius: Int) -> CGImage? {
+        let world = MapPointConversion.worldRect(for: area.fullMapRect)
+        let shown = snapshot.pieces(intersecting: world)
+        guard !shown.isEmpty else { return nil }
+        let w = area.fullWidth, h = area.fullHeight
+        guard let inside = grayContext(w, h), let outline = grayContext(w, h), let context = rgbaContext(w, h) else { return nil }
+        inside.setFillColor(gray: 1, alpha: 1)
+        outline.setStrokeColor(gray: 1, alpha: 1)
+        outline.setLineWidth(CGFloat(2 * outlineRadius))
+        outline.setLineJoin(.round)
+        for piece in shown {
+            let path = CGMutablePath()
+            for ring in piece.polygon.rings { area.add(ring, to: path) }
+            inside.addPath(path)
+            inside.fillPath(using: .evenOdd)
+            outline.addPath(path)
+            outline.strokePath()
+        }
+        guard let insideMask = inside.makeImage(), let outlineMask = outline.makeImage() else { return nil }
+        let full = area.fullRect
+        let (red, green, blue) = highlightColor
+        context.draw(image, in: full)
+        context.saveGState()
+        context.clip(to: full, mask: outlineMask)
+        context.setFillColor(CGColor(red: red, green: green, blue: blue, alpha: 0.95))
+        context.fill(full)
+        context.restoreGState()
+        context.clip(to: full, mask: insideMask)
+        context.draw(image, in: full)
+        context.setFillColor(CGColor(red: red, green: green, blue: blue, alpha: highlightTint))
         context.fill(full)
         return context.makeImage()
     }

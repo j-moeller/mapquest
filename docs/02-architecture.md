@@ -230,13 +230,73 @@ The record button (`TrackingButton`) switches tracking on and off. A
 `RecordingSession` (start, data source, discovered area of every layer at the
 start; kept in the user defaults, so it survives the app being closed) runs from
 record to stop; a session that starts before the layers are loaded takes their
-area once they are. Stopping one of at least two minutes on the same data source
-shows a `RecordingSummary` (`RecordingSummaryView`, a tap anywhere closes it):
-distance walked over the session's track (`TrackStatistics.walkedMeters`), the
-growth of the discovered area of the layer shown, sights discovered meanwhile
-(`CaptureRecord.recordedAt`, places of remembrance not counted), sights first
-photographed meanwhile, and up to three photos taken meanwhile – one per sight,
-those that captured a sight first.
+area once they are.
+
+Stopping keeps a **`Recording`** (MapQuestCore, `Recordings/`): start and end,
+the track's figures (positions, distance walked – `TrackStatistics.walkedMeters`
+– and where it went), the area uncovered per discovery layer (keyed by the
+layer ID, which changes with the parameters, so a figure never goes stale:
+here the growth of each layer's area since the start) and **what happened in
+it** – `RecordingEvent`s taken from the capture log by time
+(`Recording.attribute`): sights come near, discovered (when they were reached,
+`CaptureRecord.capturedAt`), captured, every photo taken (its file), stations
+collected and achievements completed (`AchievementProgress.completedAt`).
+Events are only ever added, so a photo deleted later stays part of what
+happened; the list adds missing ones whenever it is opened. Recordings shorter
+than two minutes are kept only if something happened in them. They are kept per
+data source as a JSON file (`RecordingLog`, `FileRecordingStore`;
+`Application Support/MapQuest/Recordings`), read leniently (an unknown kind of
+event or a damaged recording is skipped, not the file), and owned in the app by
+`RecordingLibrary`.
+
+A recording of at least two minutes shows a `RecordingSummary`
+(`RecordingSummaryView`, a tap anywhere closes it): distance walked, the growth
+of the discovered area of the layer shown, sights discovered meanwhile (reached
+meanwhile; places of remembrance not counted), sights first photographed
+meanwhile, up to three photos taken meanwhile – one per sight, those that
+captured a sight first – and **Diff area**.
+
+**Recovery.** The track is older than recordings. Once per data source
+(`RecordingLog.hasRecovered`), and on request (*Look for recordings in the track
+again*), `RecordingRecovery` reads the track segment by segment and cuts it into
+recordings: a pause of 20 minutes always ends one, a pause of 3 minutes ends one
+when the track goes on at least 500 m away (recording was off on the way);
+stretches shorter than two minutes or with fewer than ten positions are dropped.
+The time of the recordings kept and of the one under way is left out. A
+recovered recording's ID follows from its start, and recordings are only added
+where none overlaps, so recovering again adds nothing twice. It is approximate by
+nature (a long rest during a walk makes two recordings) and marked
+*Recovered*.
+
+**Diff area.** What a recording uncovered (`RecordingDiscovery`): the positions
+kept in the location store are exactly those that revealed something new, so
+the area before the recording, near it, is rebuilt in a scratch engine from the
+positions kept before its start within twice the model's reach
+(`DiscoveryModel.maximumReach`: the circle's radius, the view distance) around
+its own; its own positions are added on top, and the difference, tile by tile, is
+the new area. Where the engine simplified an old edge anew, it moved by
+centimetres: new area narrower than 0.5 m (an opening, `PolygonOps.inflate`
+inwards and out) is left out. Results are cached as store layers
+`<layer>@rec:<recording ID>` (with data watermarks, like the days of
+`PeriodDiscovery`), dropped with the recording, and with the unused layers once
+parameters changed (*Discovered area › Delete unused layers*). The
+list works out missing figures (only the figure, newest first) while it is open.
+
+`RecordingAreaView` shows it full screen, opened on the recording's way: the
+switch at the top left shows **Old + new** – everything discovered, as it is
+now, with the new area highlighted – or **New only** – only the new area
+uncovered, the rest under the fog. The highlight is drawn by the fog renderer
+itself (`FogMapRenderer.Content.highlight`): the map inside tinted mint green,
+with a bright outline stroked around every piece (where pieces meet inside the
+area, the tint covers it). The second map uses a smaller piece cache (48 MB)
+and does not remember its region.
+
+*Menu › Recordings* (`RecordingsView`) lists them by month, newest first, with
+the time, duration, distance, area and counts of sights, captures and photos;
+a recording's page (`RecordingDetailView`) shows its figures, *Diff area*, its
+photos and everything that happened in it, in order (sights open their entry).
+Removing a recording forgets only the recording: its positions and
+discoveries stay.
 
 ### Recording on the lock screen
 
@@ -274,23 +334,33 @@ it back. The discovered area is not in it – it is a cache, rebuilt from the
 positions after an import:
 
 ```
-manifest.json                format "mapquest-data", version 1, counts, photo list
+manifest.json                format "mapquest-data", version 2, counts, photo list
 README.txt                   the layout, for people
 positions/samples.json       the key positions (IDs kept; times in seconds since 1970)
 positions/track/<day>.json   every recorded position, one file per UTC day:
                              rows [time, latitude, longitude, altitude, hAcc, vAcc]
 captures/log.json            the capture log (near, discovered, captured, stations, photo records)
+recordings/recordings.json   the recordings with their figures and events (`RecordingLog`)
 photos/<sha256>.jpg          the photos, named by the SHA-256 of their content (stored once)
 settings.json                debug settings, map icons, saving to Photos
+sights/packages.sights.json  the sight packages installed
 ```
+
+Version 2 added the recordings (and their count in the manifest). Exports of
+version 1 are still imported: their recordings are recovered from the imported
+track (`DataArchive.restoreRecordings`, `RecordingRecovery`) with what the
+capture log says happened in them. A photo event names the photo by the app's
+file name, as the capture log does; the manifest's photo list maps it to its
+file in the archive. The recordings' diff areas are not in it – caches, worked
+out again.
 
 Track values keep the track's precision (0.1 s, 10⁻⁶°, 0.1 m), so a round trip
 is exact (tested). JSON is deflated where the platform has it (Apple's
 Compression framework), photos are stored as they are; the reader also takes
 ZIP files re-packed by other tools (stored or deflated, no ZIP64). An import
 either **replaces** the selected data source (a database on the device:
-positions, track, captures, photos and settings; then the layers are rebuilt
-and gaps looked for again) or becomes a **new view-only data source**.
+positions, track, captures, recordings, photos and settings; then the layers are
+rebuilt and gaps looked for again) or becomes a **new view-only data source**.
 
 ### Energy
 

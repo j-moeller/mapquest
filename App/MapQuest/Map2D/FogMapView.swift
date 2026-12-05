@@ -30,6 +30,14 @@ struct FogMapView: UIViewRepresentable {
     var onOpenSight: ((Sight) -> Void)?
     /// Called with the coordinate of a long press (debug: place a test position); `nil` disables it.
     var onLongPress: ((GeoCoordinate) -> Void)?
+    /// An area to highlight over the fog (a recording's new area).
+    var highlight: DiscoveredAreaSnapshot?
+    /// Where the map opens instead of where it was left.
+    var initialRect: WorldRect?
+    /// Whether the map reopens where it is left (the main map; not with an `initialRect`).
+    var remembersRegion = true
+    /// Memory for finished map pieces: less for a second map over the main one.
+    var cacheMegabytes = 128
 
     /// Shown on the very first launch without any known position.
     static let overview = MKCoordinateRegion(
@@ -55,6 +63,17 @@ struct FogMapView: UIViewRepresentable {
         return (overview, true)
     }
 
+    /// A region around `rect` with room for controls above and (more) below, at least 400 m across.
+    static func region(showing rect: MKMapRect) -> MKCoordinateRegion {
+        let center = MKMapPoint(x: rect.midX, y: rect.midY)
+        let minimum = 400 * MKMapPointsPerMeterAtLatitude(center.coordinate.latitude)
+        let width = max(rect.size.width * 1.3, minimum)
+        let height = max(rect.size.height * 1.8, minimum)
+        // The way sits a little above the middle, clear of the figures at the bottom.
+        let shifted = MKMapPoint(x: center.x, y: center.y + height * 0.08)
+        return MKCoordinateRegion(MKMapRect(x: shifted.x - width / 2, y: shifted.y - height / 2, width: width, height: height))
+    }
+
     static func saveRegion(_ region: MKCoordinateRegion) {
         guard isValid(region) else { return }
         UserDefaults.standard.set(
@@ -70,7 +89,10 @@ struct FogMapView: UIViewRepresentable {
     }
 
     func makeCoordinator() -> Coordinator {
-        Coordinator(content: FogMapRenderer.Content(tiles: BaseMapTiles.shared(baseMap), snapshot: snapshot, style: fogStyle))
+        Coordinator(
+            content: FogMapRenderer.Content(tiles: BaseMapTiles.shared(baseMap), snapshot: snapshot, style: fogStyle, highlight: highlight),
+            cacheMegabytes: cacheMegabytes, remembersRegion: remembersRegion && initialRect == nil
+        )
     }
 
     func makeUIView(context: Context) -> MKMapView {
@@ -85,9 +107,15 @@ struct FogMapView: UIViewRepresentable {
         map.showsScale = true
         // The 3D mode shows the city in perspective.
         map.isPitchEnabled = false
-        let start = Self.initialRegion()
-        map.setRegion(start.region, animated: false)
-        context.coordinator.followsFirstFix = start.followsUser
+        if let initialRect {
+            // E.g. a recording's way, clear of the controls above and below.
+            map.setRegion(Self.region(showing: MapPointConversion.mapRect(for: initialRect)), animated: false)
+            context.coordinator.keepsPosition = true
+        } else {
+            let start = Self.initialRegion()
+            map.setRegion(start.region, animated: false)
+            context.coordinator.followsFirstFix = start.followsUser
+        }
         map.register(MapLabelView.self, forAnnotationViewWithReuseIdentifier: MapLabelView.reuseIdentifier)
         map.register(SightAnnotationView.self, forAnnotationViewWithReuseIdentifier: SightAnnotationView.reuseIdentifier)
         map.register(StationAnnotationView.self, forAnnotationViewWithReuseIdentifier: StationAnnotationView.reuseIdentifier)
@@ -138,7 +166,7 @@ struct FogMapView: UIViewRepresentable {
         coordinator.update(style: fogStyle, baseMap: baseMap)
         coordinator.update(
             snapshot: snapshot, identity: identity, version: version, changedTiles: changedTiles,
-            showsFog: aggregate == .fog
+            showsFog: aggregate == .fog, highlight: highlight
         )
         coordinator.heatView.setActive(aggregate == .heatmap)
         if aggregate == .heatmap {
@@ -175,9 +203,16 @@ struct FogMapView: UIViewRepresentable {
         private var prefetch: DispatchWorkItem?
         /// The map opened without a known position: zoom to the first fix.
         var followsFirstFix = false
+        /// The map opened on a given area: it does not move to the user.
+        var keepsPosition = false
+        private let cacheMegabytes: Int
+        /// Whether the region is reopened next time (the main map's).
+        private let remembersRegion: Bool
 
-        init(content: FogMapRenderer.Content) {
+        init(content: FogMapRenderer.Content, cacheMegabytes: Int = 128, remembersRegion: Bool = true) {
             self.content = content
+            self.cacheMegabytes = cacheMegabytes
+            self.remembersRegion = remembersRegion
             super.init()
         }
 
@@ -188,7 +223,7 @@ struct FogMapView: UIViewRepresentable {
                 return MKTileOverlayRenderer(tileOverlay: ground)
             }
             if let fog = overlay as? FogMapOverlay {
-                let renderer = FogMapRenderer(overlay: fog, content: content)
+                let renderer = FogMapRenderer(overlay: fog, content: content, cacheMegabytes: cacheMegabytes)
                 self.renderer = renderer
                 return renderer
             }
@@ -230,7 +265,7 @@ struct FogMapView: UIViewRepresentable {
             heatView.sync()
             updateLabelVisibility(on: mapView)
             // Reopen here next time (its map data is cached by then).
-            FogMapView.saveRegion(mapView.region)
+            if remembersRegion { FogMapView.saveRegion(mapView.region) }
             schedulePrefetch(on: mapView)
         }
 
@@ -252,7 +287,7 @@ struct FogMapView: UIViewRepresentable {
         /// (keeping the zoom). No animation: it would draw every zoom level in between.
         func mapView(_ mapView: MKMapView, didUpdate userLocation: MKUserLocation) {
             heatView.sync()
-            guard !hasCenteredOnUser, let location = userLocation.location, location.horizontalAccuracy >= 0 else { return }
+            guard !hasCenteredOnUser, !keepsPosition, let location = userLocation.location, location.horizontalAccuracy >= 0 else { return }
             hasCenteredOnUser = true
             if followsFirstFix {
                 mapView.setRegion(
@@ -283,7 +318,9 @@ struct FogMapView: UIViewRepresentable {
             }
         }
 
-        func update(snapshot: DiscoveredAreaSnapshot, identity: String, version: Int, changedTiles: Set<TileKey>?, showsFog: Bool) {
+        /// The highlight changes only with the identity (it is part of what the snapshot shows).
+        func update(snapshot: DiscoveredAreaSnapshot, identity: String, version: Int, changedTiles: Set<TileKey>?, showsFog: Bool,
+                    highlight: DiscoveredAreaSnapshot? = nil) {
             let modeChanged = showsFog != self.showsFog
             guard version != drawnVersion || identity != drawnIdentity || modeChanged else { return }
             // Only the next version of the same layer (and period) may be redrawn partially.
@@ -292,7 +329,8 @@ struct FogMapView: UIViewRepresentable {
             drawnIdentity = identity
             self.showsFog = showsFog
             content.snapshot = showsFog ? snapshot : nil
-            renderer?.setSnapshot(content.snapshot, changedTiles: partial)
+            content.highlight = showsFog ? highlight : nil
+            renderer?.setSnapshot(content.snapshot, highlight: content.highlight, changedTiles: partial)
         }
 
         /// Outlines and name labels of the cities (once per set of cities).

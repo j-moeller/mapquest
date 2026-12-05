@@ -2,10 +2,12 @@ import MapQuestCore
 import SwiftUI
 
 /// What a recording brought, over the map when it ends: the time, distance walked,
-/// area uncovered, sights found and captured, and up to three of the photos taken.
-/// A tap anywhere closes it.
+/// area uncovered, sights found and captured, and up to three of the photos taken;
+/// "Diff area" shows the map with what it uncovered. A tap anywhere else closes it.
 struct RecordingSummaryView: View {
     let summary: RecordingSummary
+    /// Shows the map of the area the recording uncovered (`nil`: not kept).
+    var onShowArea: (() -> Void)?
     let onClose: () -> Void
     @State private var appeared = false
 
@@ -47,9 +49,24 @@ struct RecordingSummaryView: View {
                     .accessibilityLabel(trn("{0} photo", "{0} photos", summary.photos.count))
                 }
 
-                Text(tr("Tap anywhere to close"))
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                if let onShowArea {
+                    Button(action: onShowArea) {
+                        Label(tr("Diff area"), systemImage: "square.2.layers.3d.top.filled")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .tint(.newArea)
+                    .accessibilityHint(tr("Shows the map with the area this recording uncovered highlighted"))
+                }
+
+                Button(action: onClose) {
+                    Text(tr("Tap anywhere to close"))
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+                .buttonStyle(.plain)
             }
             .padding(22)
             .frame(maxWidth: 360)
@@ -63,9 +80,8 @@ struct RecordingSummaryView: View {
         .onAppear {
             withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { appeared = true }
         }
-        .accessibilityElement(children: .combine)
-        .accessibilityAddTraits(.isButton)
-        .accessibilityHint(tr("Closes the summary"))
+        .accessibilityElement(children: .contain)
+        .accessibilityAction(.escape, onClose)
     }
 
     /// "14:05–15:17 · 1 h 12 min".
@@ -93,4 +109,9 @@ struct RecordingSummaryView: View {
         .padding(.vertical, 10)
         .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 14))
     }
+}
+
+extension Color {
+    /// The colour of new area (`FogMapRenderer.highlightColor`, a little darker for text and buttons).
+    static let newArea = Color(red: 0.1, green: 0.66, blue: 0.47)
 }

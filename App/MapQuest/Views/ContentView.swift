@@ -23,6 +23,18 @@ struct ContentView: View {
     @AppStorage("ContentView.mode") private var mode: MapMode = .twoD
     @StateObject private var scene3D = Scene3DController()
     @State private var debugDetent = DebugPanelDetent.small
+    /// The recording whose new area is shown (from its summary).
+    @State private var areaRecording: Recording?
+    @EnvironmentObject private var recordings: RecordingLibrary
+
+    /// Closes a recording's summary and shows its diff area (if the recording was kept).
+    private func showArea(of summary: RecordingSummary) -> (() -> Void)? {
+        guard let id = summary.recordingID, let recording = recordings[id] else { return nil }
+        return {
+            model.recordingSummary = nil
+            areaRecording = recording
+        }
+    }
 
     var body: some View {
         ZStack(alignment: .top) {
@@ -101,9 +113,15 @@ struct ContentView: View {
         // What a recording brought, when it ends; a tap anywhere closes it.
         .overlay {
             if let summary = model.recordingSummary {
-                RecordingSummaryView(summary: summary) { model.recordingSummary = nil }
-                    .transition(.opacity)
+                RecordingSummaryView(summary: summary, onShowArea: showArea(of: summary)) {
+                    model.recordingSummary = nil
+                }
+                .transition(.opacity)
             }
+        }
+        // The map of what a recording uncovered.
+        .fullScreenCover(item: $areaRecording) { recording in
+            RecordingAreaView(recording: recording)
         }
         .animation(.easeInOut(duration: 0.25), value: model.recordingSummary)
         .task { await model.recordingChanged(isOn: tracker.isTrackingEnabled, captures: captures) }

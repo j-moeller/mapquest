@@ -42,7 +42,7 @@ struct DataTransferView: View {
             } header: {
                 Text(tr("Export"))
             } footer: {
-                Text(tr("One ZIP file with everything that makes up this data source: every recorded position, the positions the map is computed from, sights and stations, all photos, the settings and the sight packages. Save it in Files or send it to yourself; the discovered area is recomputed from it."))
+                Text(tr("One ZIP file with everything that makes up this data source: every recorded position, the positions the map is computed from, sights and stations, all photos, the recordings, the settings and the sight packages. Save it in Files or send it to yourself; the discovered area is recomputed from it."))
             }
 
             Section {
@@ -116,13 +116,15 @@ struct DataTransferView: View {
         }
     }
 
-    /// "12,345 positions on 12 days · 40 sights discovered, 12 captured · 30 photos".
+    /// "12,345 positions on 12 days · 40 sights discovered, 12 captured · 30 photos · 25 recordings"
+    /// (an export from before recordings were kept: "recordings recovered on import").
     private func summary(_ manifest: DataArchive.Manifest) -> String {
         [
             tr("{0} positions on {1} days", Formatters.number(manifest.trackPoints), Formatters.number(manifest.trackDays.count)),
             tr("{0} sights discovered, {1} captured", Formatters.number(manifest.sightsDiscovered), Formatters.number(manifest.sightsCaptured)),
             trn("{0} station", "{0} stations", manifest.stationsCollected),
             trn("{0} photo", "{0} photos", manifest.photos.count),
+            manifest.recordings.map { trn("{0} recording", "{0} recordings", $0) } ?? tr("recordings recovered on import"),
         ].joined(separator: " · ")
     }
 

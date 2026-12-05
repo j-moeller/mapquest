@@ -15,6 +15,7 @@ struct MapQuestApp: App {
                 .environmentObject(model)
                 .environmentObject(model.tracker)
                 .environmentObject(captures)
+                .environmentObject(model.recordings)
                 .environmentObject(languages)
                 // Dates, numbers and system controls in the app's language.
                 .environment(\.locale, Localization.locale)

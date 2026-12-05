@@ -9,6 +9,7 @@ import Foundation
 ///     positions/samples.json        the key positions the discovered area is computed from
 ///     positions/track/<day>.json    every recorded position (about one per second), one file per UTC day
 ///     captures/log.json             sights near, discovered and captured, stations, photo records
+///     recordings/recordings.json    the recordings, each with its figures and what happened in it (version 2)
 ///     photos/<sha256>.jpg           the photos, named by the SHA-256 of their content (like git's objects)
 ///     settings.json                 the app's settings (opaque to this format)
 ///
@@ -16,9 +17,12 @@ import Foundation
 /// altitudes and accuracies metres (accuracy −1: invalid). Track values keep the
 /// track's own precision (0.1 s, 10⁻⁶ degree, 0.1 m), so an import restores them
 /// exactly; key positions keep their IDs and their times to the microsecond.
+///
+/// Versions: 1 has no recordings – importing it recovers them from the track
+/// (`RecordingRecovery`); 2 adds `recordings/recordings.json` and its count in the manifest.
 public enum DataArchive {
     public static let format = "mapquest-data"
-    public static let version = 1
+    public static let version = 2
 
     public struct Manifest: Codable, Equatable, Sendable {
         public struct Source: Codable, Equatable, Sendable {
@@ -60,6 +64,8 @@ public enum DataArchive {
         public var hasSettings: Bool
         /// The sight packages installed when exported ("id version"; older exports: nil).
         public var sightPackages: [String]?
+        /// How many recordings `recordings/recordings.json` holds (version 1: nil, no file).
+        public var recordings: Int?
     }
 
     /// What to put into an archive.
@@ -74,10 +80,12 @@ public enum DataArchive {
         public var settings: Data?
         /// The installed sight packages: the sights the captures are of.
         public var sightPackages: [SightPackage]
+        /// The recordings.
+        public var recordings: RecordingLog
 
         public init(source: Manifest.Source, app: String? = nil, samples: [LocationSample], track: [TrackPoint],
                     captureLog: CaptureLog? = nil, photoDirectory: URL? = nil, settings: Data? = nil,
-                    sightPackages: [SightPackage] = []) {
+                    sightPackages: [SightPackage] = [], recordings: RecordingLog = RecordingLog()) {
             self.source = source
             self.app = app
             self.samples = samples
@@ -86,6 +94,7 @@ public enum DataArchive {
             self.photoDirectory = photoDirectory
             self.settings = settings
             self.sightPackages = sightPackages
+            self.recordings = recordings
         }
     }
 
@@ -107,6 +116,7 @@ public enum DataArchive {
 
     static let trackColumns = ["time", "latitude", "longitude", "altitude", "horizontalAccuracy", "verticalAccuracy"]
     static let sightPackagesFile = "sights/packages.sights.json"
+    static let recordingsFile = "recordings/recordings.json"
 
     // MARK: Writing
 
@@ -171,6 +181,7 @@ public enum DataArchive {
         if !export.sightPackages.isEmpty {
             try zip.add(sightPackagesFile, data: SightPackageFile.encode(export.sightPackages), modified: now)
         }
+        try zip.add(recordingsFile, data: export.recordings.encoded(pretty: true), modified: now)
         let log = export.captureLog
         let manifest = Manifest(
             format: format, version: version, exportedAt: now, app: export.app, source: export.source,
@@ -179,7 +190,8 @@ public enum DataArchive {
             sightsDiscovered: log?.records.count ?? 0, sightsCaptured: log?.photos.count ?? 0,
             stationsCollected: log?.stations.count ?? 0, photos: photos, missingPhotos: missing,
             hasCaptureLog: log != nil, hasSettings: export.settings != nil,
-            sightPackages: export.sightPackages.isEmpty ? nil : export.sightPackages.map { "\($0.id) \($0.version)" }
+            sightPackages: export.sightPackages.isEmpty ? nil : export.sightPackages.map { "\($0.id) \($0.version)" },
+            recordings: export.recordings.recordings.count
         )
         try zip.add("README.txt", data: Data(readme.utf8), modified: now)
         try zip.add("manifest.json", data: isoEncoder.encode(manifest), modified: now)
@@ -234,13 +246,20 @@ public enum DataArchive {
     positions/track/<day>.json  every recorded position, one file per UTC day; rows are
                                 [time, latitude, longitude, altitude, horizontalAccuracy, verticalAccuracy]
     captures/log.json           sights near, discovered and captured, stations collected, photo records
+    recordings/recordings.json  the recordings: start, end, distance walked, area uncovered per
+                                layer (m²), where they went, and what happened in them (sights
+                                near, discovered and captured, photos, stations, achievements)
     photos/<sha256>.jpg         the photos, named by the SHA-256 of their content
     settings.json               the app's settings
     sights/packages.sights.json the sight packages installed: the sights the captures are of
                                 (docs/09-sight-packages.md)
 
     Times of positions are seconds since 1970-01-01 UTC, coordinates WGS84 degrees,
-    altitudes and accuracies metres (an accuracy of -1 means invalid).
+    altitudes and accuracies metres (an accuracy of -1 means invalid). Other times
+    are ISO 8601.
+
+    Format versions: 1 had no recordings (importing it recovers them from the
+    track); 2 added recordings/recordings.json.
 
     """ // not localized: part of the file format
 
@@ -306,6 +325,11 @@ public enum DataArchive {
             zip.contains("settings.json") ? try zip.data("settings.json") : nil
         }
 
+        /// The recordings (`nil`: a version 1 export, without them – recover them from the track).
+        public func recordings() throws -> RecordingLog? {
+            zip.contains(DataArchive.recordingsFile) ? try RecordingLog.decode(zip.data(DataArchive.recordingsFile)) : nil
+        }
+
         /// The sight packages installed when exported, as one bundle file (`SightPackageFile`).
         public func sightPackages() throws -> Data? {
             zip.contains(DataArchive.sightPackagesFile) ? try zip.data(DataArchive.sightPackagesFile) : nil
@@ -357,5 +381,15 @@ public enum DataArchive {
             if !segments.isEmpty { try await store.putTrackSegments(segments) }
             progress?(Double(index + 1) / Double(max(days.count, 1)))
         }
+    }
+
+    /// The recordings of an archive: its own, or – from a version 1 export – those
+    /// recovered from the track restored into `store` (`restorePositions` first),
+    /// with what the capture log says happened in them.
+    public static func restoreRecordings(from reader: Reader, store: any TrackStore, captureLog: CaptureLog?) async throws -> RecordingLog {
+        if let recordings = try reader.recordings() { return recordings }
+        var log = RecordingLog(recordings: try await RecordingRecovery.recover(from: store), hasRecovered: true)
+        if let captureLog { log.attribute(captureLog) }
+        return log
     }
 }

@@ -150,7 +150,7 @@ final class CaptureModel: ObservableObject {
     }
 
     private var store: (any CaptureStore)?
-    private var sourceID: String?
+    private(set) var sourceID: String?
     /// Only data sources that record this device's positions celebrate captures.
     private var celebrates = false
     /// Sights of packages just added are checked without celebrations: they were

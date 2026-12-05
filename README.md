@@ -92,7 +92,11 @@ simulator. `Tools/screenshots/make_screenshots.sh` makes them again.
   record symbol) and, while recording, shows a stop square with the time so far.
   Stopping a recording of at least two minutes shows what it brought – distance
   walked, area uncovered (the layer on the map), sights found and captured, and
-  up to three of the photos taken – until you tap anywhere. While recording,
+  up to three of the photos taken – until you tap anywhere – and *Diff area*:
+  the map with the area the recording uncovered highlighted in green; the
+  switch at the top left shows everything discovered with the new area
+  highlighted, or only the new area. Every recording is kept (menu ›
+  *Recordings*). While recording,
   the lock screen (and the Dynamic Island) shows the time recorded, distance
   walked, area uncovered and sights found and captured so far – a Live
   Activity that keeps counting with the phone locked.
@@ -104,12 +108,18 @@ simulator. `Tools/screenshots/make_screenshots.sh` makes them again.
   (discovered area per layer, share of the current city, regions, positions,
   cities and districts; distance walked today, this week and all time;
   distance travelled and walked, time recorded and active days of the period shown;
-  sights, stations and achievements); then *Recording*, *Data source*,
+  sights, stations and achievements); then *Recording*, *Recordings* (every
+  recording by month with its distance, area uncovered, sights and photos; each
+  with its diff area and everything that happened in it, in order – those from
+  before recordings were kept are recovered from the track by time and place),
+  *Data source*,
   *Sight packages* (the installed packages by city – what each brings, what it
   builds on, notes; add one from a file or a link, or one that comes with the
   app; share or remove it), *Discovered area*, *Building data*, *Map data*,
   *Export and import* (everything of a data source – positions, track,
-  captures, photos, settings, the sight packages – as one ZIP file, and back), the developer's *Debug
+  captures, photos, recordings, settings, the sight packages – as one ZIP file,
+  and back; older exports without recordings get theirs recovered from the
+  track), the developer's *Debug
   settings* and deleting all data – each its own page. *Language* switches
   between the system's language, English and German.
 * **Sights**: come within about 300 m of one of 184 Berlin sights – from

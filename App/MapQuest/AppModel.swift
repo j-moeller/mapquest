@@ -119,6 +119,8 @@ final class AppModel: ObservableObject {
     @Published var recordingSummary: RecordingSummary?
     /// The recording on the lock screen and in the Dynamic Island while it runs.
     let recordingActivity = RecordingActivityController()
+    /// The recordings of the selected data source (menu › Recordings).
+    let recordings = RecordingLibrary()
     /// The sights, for the recording's figures (given by `recordingChanged`).
     private weak var recordingCaptures: CaptureModel?
     /// The distance walked since the recording started, fix by fix (`nil`: to be read from the track).
@@ -540,6 +542,7 @@ final class AppModel: ObservableObject {
     func reload() async {
         isBusy = true
         defer { isBusy = false }
+        recordings.select(sourceID: profile.id, store: store)
         do {
             if profile.id == BerlinData.demoProfileID {
                 let summary = try await store.trackSummary()
@@ -574,6 +577,8 @@ final class AppModel: ObservableObject {
             refreshView()
             hasLoaded = true
             completeSessionBaseline()
+            // Recordings from before they were kept: found in the track, once.
+            recoverRecordings()
             // Building data may have changed since the layers were computed (downloads,
             // a newer bundled dataset after an app update): refresh those areas.
             Task { [weak self] in await self?.checkBuildingData(fetchingMissing: self?.debug.downloadsBuildings ?? false) }
@@ -739,7 +744,7 @@ final class AppModel: ObservableObject {
             // Cached days of the current layers (time-based views) are kept.
             for layer in try await store.layers() where !used.contains(layer) {
                 let base = DiscoveryLayerID(String(layer.rawValue.prefix { $0 != "@" }))
-                if layer.rawValue.contains("@day:"), used.contains(base) { continue }
+                if layer.rawValue.contains("@day:") || layer.rawValue.contains("@rec:"), used.contains(base) { continue }
                 try await store.removeAllPieces(layer: layer)
             }
             lastOutcome = tr("Unused layers deleted")
@@ -1034,7 +1039,8 @@ final class AppModel: ObservableObject {
             photoDirectory: CaptureModel.photoDirectory(for: profile.id),
             settings: try? JSONEncoder().encode(ExportedSettings(debug: debug, mapIcons: captures.iconFilter,
                                                                  savesToPhotos: CaptureModel.savesToPhotos)),
-            sightPackages: captures.library.packages
+            sightPackages: captures.library.packages,
+            recordings: recordings.log(for: profile.id)
         )
         let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Export", isDirectory: true) // not localized: a folder
         try? FileManager.default.removeItem(at: folder)
@@ -1088,6 +1094,11 @@ final class AppModel: ObservableObject {
         }
         let log = try reader.captureLog()
         let sourceID = profile.id
+        // Its recordings; an export from before they were kept: recovered from its track.
+        if reader.manifest.recordings == nil { lastOutcome = tr("Looking for recordings in the track…") }
+        let recordingLog = try await DataArchive.restoreRecordings(from: reader, store: store, captureLog: log)
+        recordings.replace(with: recordingLog, sourceID: sourceID)
+        progress = 0.85
         try await Task.detached(priority: .userInitiated) {
             try CaptureModel.restorePhotos(from: reader, sourceID: sourceID)
         }.value
@@ -1213,12 +1224,13 @@ final class AppModel: ObservableObject {
         sessionWalkTime = point.time
     }
 
-    /// The sights discovered (places of remembrance aside) and captured during a recording.
+    /// The sights discovered (places of remembrance aside) and captured during a recording:
+    /// reached and photographed meanwhile (as in the recording's events).
     private static func sights(of session: RecordingSession, until end: Date, in captures: CaptureModel) -> (found: Int, captured: Set<String>) {
         let log = captures.log
         let during = { (date: Date) in date >= session.start && date <= end }
         let isGame = { (id: String) in !(captures.catalog[id]?.isPlaceOfRemembrance ?? true) }
-        let found = log.records.values.filter { during($0.recordedAt) && isGame($0.sightID) }.count
+        let found = log.records.values.filter { during($0.capturedAt) && isGame($0.sightID) }.count
         let captured = Set(log.photos.values.filter { during($0.capturedAt) }.map(\.sightID))
         return (found, captured)
     }
@@ -1236,29 +1248,77 @@ final class AppModel: ObservableObject {
         RecordingSession.save(session)
     }
 
+    /// A recording ends: it is kept (menu › Recordings) with its figures and what
+    /// happened in it, and summed up over the map if it was long enough.
     private func summarize(_ session: RecordingSession, captures: CaptureModel) async {
         let end = Date()
-        guard end.timeIntervalSince(session.start) >= Self.minimumSummaryDuration, session.sourceID == profile.id else { return }
+        guard session.sourceID == profile.id else { return }
         await flushTrack()
-        let points = (try? await store.trackPoints(in: DateInterval(start: session.start, end: end))) ?? []
-        let walked = await Task.detached(priority: .userInitiated) { TrackStatistics.walkedMeters(points) }.value
+        let points = (try? await store.trackPoints(in: DateInterval(start: session.start, end: max(end, session.start)))) ?? []
+        var recording = Recording(start: session.start, end: end)
+        recording = await Task.detached(priority: .userInitiated) { [recording] in
+            var measured = recording
+            measured.measure(points)
+            return measured
+        }.value
+        // The area uncovered per layer: the discovered area now, less that at the start.
+        for layer in MapLayer.allCases {
+            guard let engine = engines[layer], let before = session.areaAtStart?[layer.rawValue] else { continue }
+            let now = await engine.snapshot().totalAreaSquareMeters
+            recording.uncovered[engine.layer.rawValue] = max(0, now - before)
+        }
+        if captures.sourceID == profile.id {
+            recording.attribute(captures.log, achievements: Self.completedAchievements(captures))
+        }
+        let long = recording.duration >= Self.minimumSummaryDuration
+        guard long || !recording.events.isEmpty else { return }
+        recordings.add(recording)
+        guard long else { return }
+
         let layer = selectedLayer
-        let now = state(layer).discoveredSquareMeters
-        let uncovered = max(0, now - (session.areaAtStart?[layer.rawValue] ?? now))
         let log = captures.log
-        let during = { (date: Date) in date >= session.start && date <= end }
         let (found, capturedIDs) = Self.sights(of: session, until: end, in: captures)
         // One photo per sight, the newest; sights captured now first.
-        let newestPerSight = Dictionary(grouping: log.album.filter { during($0.takenAt) }, by: \.sightID)
+        let newestPerSight = Dictionary(grouping: log.album.filter { recording.contains($0.takenAt) }, by: \.sightID)
             .compactMap { $0.value.max { $0.takenAt < $1.takenAt } }
         let photos = newestPerSight.sorted {
             let (a, b) = (capturedIDs.contains($0.sightID), capturedIDs.contains($1.sightID))
             return a != b ? a : $0.takenAt > $1.takenAt
         }
+        let uncovered = engines[layer].flatMap { recording.uncovered[$0.layer.rawValue] } ?? 0
         recordingSummary = RecordingSummary(
-            start: session.start, end: end, walkedMeters: walked, uncoveredSquareMeters: uncovered, layer: layer,
-            sightsFound: found, sightsCaptured: capturedIDs.count, photos: Array(photos.prefix(3))
+            start: session.start, end: end, walkedMeters: recording.walkedMeters, uncoveredSquareMeters: uncovered, layer: layer,
+            sightsFound: found, sightsCaptured: capturedIDs.count, photos: Array(photos.prefix(3)), recordingID: recording.id
         )
+    }
+
+    /// When each achievement was completed (for what happened in recordings).
+    static func completedAchievements(_ captures: CaptureModel) -> [String: Date] {
+        Dictionary(captures.achievementProgress.compactMap { progress in progress.completedAt.map { (progress.id, $0) } },
+                   uniquingKeysWith: { min($0, $1) })
+    }
+
+    /// Looks for the recordings from before they were kept in the track (once per
+    /// data source; `again`: once more), outside the recording under way.
+    func recoverRecordings(again: Bool = false) {
+        let running = recordingSession.flatMap { session in
+            session.sourceID == profile.id ? DateInterval(start: session.start, end: .distantFuture) : nil
+        }
+        recordings.recover(again: again, excluding: running) { [weak self] in
+            guard let self, let captures = self.recordingCaptures else { return }
+            self.attributeRecordings(captures)
+        }
+    }
+
+    /// Adds what the capture log says happened in the recordings (where missing).
+    func attributeRecordings(_ captures: CaptureModel) {
+        guard captures.sourceID == profile.id, recordings.sourceID == profile.id else { return }
+        recordings.attribute(captures.log, achievements: Self.completedAchievements(captures))
+    }
+
+    /// The model of a layer (for recordings' new area).
+    func model(for layer: MapLayer) -> any DiscoveryModel {
+        layer == .radius ? circleModel : viewshedModel
     }
 
     /// Deletes all samples and discovered area of the selected data source.
@@ -1282,6 +1342,7 @@ final class AppModel: ObservableObject {
                 try await engine.loadAll()
             }
             sampleCount = 0
+            recordings.deleteAll(sourceID: profile.id)
             await refreshAll()
             // Other components (captures) forget what depended on the deleted area.
             NotificationCenter.default.post(name: .discoveredDataDeleted, object: profile.id)
@@ -1326,6 +1387,8 @@ struct RecordingSummary: Identifiable, Equatable {
     var sightsCaptured: Int
     /// Up to three photos taken meanwhile, those that captured a sight first.
     var photos: [TakenPhoto]
+    /// The recording kept (menu › Recordings), for its map of the new area.
+    var recordingID: UUID?
 
     var duration: TimeInterval { end.timeIntervalSince(start) }
 }

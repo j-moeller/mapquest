@@ -3,13 +3,14 @@ import MapQuestCore
 import SwiftUI
 
 /// The menu: how the map is shown, which icons it shows and the statistics first, then your photos,
-/// recording and the data source, the stored data, the developer settings and deleting.
+/// recording, your recordings and the data source, the stored data, the developer settings and deleting.
 /// Every entry opens its own page.
 struct SettingsView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var tracker: LocationTracker
     @EnvironmentObject private var languages: LanguageSettings
     @EnvironmentObject private var captures: CaptureModel
+    @EnvironmentObject private var recordings: RecordingLibrary
     @Environment(\.dismiss) private var dismiss
     @AppStorage("ContentView.mode") private var mode: MapMode = .twoD
     /// New photos of sights also go to the Photos app (on until switched off).
@@ -78,6 +79,12 @@ struct SettingsView: View {
                         page(RecordingSettingsView())
                     } label: {
                         MenuRow(title: tr("Recording"), systemImage: "location.fill", tint: .green, detail: recordingDetail)
+                    }
+                    NavigationLink {
+                        page(RecordingsView())
+                    } label: {
+                        MenuRow(title: tr("Recordings"), systemImage: "record.circle", tint: .red,
+                                detail: recordings.recordings.isEmpty ? nil : Formatters.number(recordings.recordings.count))
                     }
                     NavigationLink {
                         page(DataSourceView())
