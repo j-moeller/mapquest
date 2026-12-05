@@ -30,10 +30,11 @@ final class VisitDatingTests: XCTestCase {
         for sample in second { _ = try await recorder.record(sample) }
         try await recorder.finishSampling()
 
-        let sight = Sight(id: "s", name: "S", category: .monument, latitude: east(start, 580).latitude,
-                          longitude: east(start, 580).longitude, radius: 40)
-        let station = Station(id: "u", name: "U", system: .ubahn, lines: ["U1"], latitude: east(start, 450).latitude,
-                              longitude: east(start, 450).longitude, radius: 80)
+        // Not a position within 5 m of where they would reach them: no doubt which one does.
+        let sight = Sight(id: "s", name: "S", category: .monument, latitude: east(start, 575).latitude,
+                          longitude: east(start, 575).longitude, radius: 40)
+        let station = Station(id: "u", name: "U", system: .ubahn, lines: ["U1"], latitude: east(start, 455).latitude,
+                              longitude: east(start, 455).longitude, radius: 80)
         let area = [await engine.snapshot()]
         let noticed = base.addingTimeInterval(3_600)
         var log = CaptureLog()
@@ -52,13 +53,15 @@ final class VisitDatingTests: XCTestCase {
         let requests = VisitDating.requests(in: log, sights: [sight], stations: [station], circleRadius: 50,
                                             nearbyTolerance: SightCapture.nearbyTolerance(circleRadius: 50))
         XCTAssertEqual(Set(requests.map(\.kind)), [.discovered, .nearby, .station])
-        let results = await VisitDating.dates(of: requests, in: store)
+        let answers = await VisitDating.dates(of: requests, in: store)
+        XCTAssertFalse(answers.failed)
+        let results = answers.dates
         XCTAssertEqual(results.count, 3)
         XCTAssertTrue(VisitDating.apply(results, to: &log))
 
         // Expected: the first position of the second walk within reach.
         func firstWithin(_ meters: Double, of place: GeoCoordinate) -> Date? {
-            second.first { $0.coordinate.distance(to: place) <= meters + VisitDating.margin }?.timestamp
+            second.first { $0.coordinate.distance(to: place) <= meters }?.timestamp
         }
         let discovered = try XCTUnwrap(firstWithin(50 + sight.captureTolerance, of: sight.coordinate))
         let nearby = try XCTUnwrap(firstWithin(SightCapture.nearbyDistance, of: sight.coordinate))
@@ -77,7 +80,7 @@ final class VisitDatingTests: XCTestCase {
     }
 
     private func request(_ kind: VisitDating.Request.Kind, area: Date, noticed: Date?) -> VisitDating.Request {
-        VisitDating.Request(kind: kind, id: "s", coordinate: east(start, 500), reach: 52, area: area, noticed: noticed)
+        VisitDating.Request(kind: kind, id: "s", coordinate: east(start, 500), circleRadius: 50, tolerance: 0, area: area, noticed: noticed)
     }
 
     /// Only positions between the area's date and when the app noticed count: earlier
@@ -154,8 +157,78 @@ final class VisitDatingTests: XCTestCase {
             func sampleCount() async throws -> Int { 0 }
             func removeAllSamples() async throws {}
         }
-        let results = await VisitDating.dates(of: [request(.discovered, area: base, noticed: nil)], in: Failing())
-        XCTAssertTrue(results.isEmpty)
+        let answers = await VisitDating.dates(of: [request(.discovered, area: base, noticed: nil)], in: Failing())
+        XCTAssertTrue(answers.dates.isEmpty)
+        XCTAssertTrue(answers.failed)
+    }
+
+    /// A position whose circle ends just short of the place did not reach it, however
+    /// close: it is tested as the area is, by the circle's polygon.
+    func testANearMissIsNotAVisit() async throws {
+        let store = InMemoryDataStore()
+        let month = base.addingTimeInterval(-30 * 86_400)
+        try await store.addSamples([
+            LocationSample(coordinate: east(start, 551.5), altitude: 40, timestamp: month),
+            LocationSample(coordinate: east(start, 530), altitude: 40, timestamp: base),
+        ])
+        let date = try await VisitDating.date(of: request(.discovered, area: month, noticed: base.addingTimeInterval(60)), in: store)
+        XCTAssertEqual(date, base)
+    }
+
+    /// A store without positions around the place (a stand-in, or not imported yet) cannot
+    /// tell: nothing is marked. With positions around but none reaching it, none fits.
+    func testAStoreWithoutPositionsThereMarksNothing() async throws {
+        let empty = InMemoryDataStore()
+        let request = request(.discovered, area: base, noticed: base.addingTimeInterval(600))
+        var answers = await VisitDating.dates(of: [request], in: empty)
+        XCTAssertTrue(answers.dates.isEmpty)
+        XCTAssertFalse(answers.failed)
+        let around = InMemoryDataStore()
+        try await around.addSamples([LocationSample(coordinate: east(start, 300), altitude: 40, timestamp: base.addingTimeInterval(10))])
+        answers = await VisitDating.dates(of: [request], in: around)
+        XCTAssertEqual(answers.dates.count, 1)
+        XCTAssertNil(answers.dates.first?.1)
+        // Only positions from before the app noticed show it.
+        try await empty.addSamples([LocationSample(coordinate: east(start, 300), altitude: 40, timestamp: base.addingTimeInterval(900))])
+        answers = await VisitDating.dates(of: [request], in: empty)
+        XCTAssertTrue(answers.dates.isEmpty)
+    }
+
+    /// A nearby mark dated after its discovery was (none fitted that) lifts the discovery.
+    func testANearbyMarkDatedLaterLiftsTheDiscovery() {
+        var log = CaptureLog()
+        let noticed = base.addingTimeInterval(5_000)
+        log.records["s"] = CaptureRecord(sightID: "s", capturedAt: base.addingTimeInterval(-90_000), recordedAt: noticed,
+                                         celebrated: true, exact: false)
+        log.nearby["s"] = base.addingTimeInterval(-90_000)
+        let near = VisitDating.Request(kind: .nearby, id: "s", coordinate: start, circleRadius: 50, tolerance: 250,
+                                       area: base.addingTimeInterval(-90_000), noticed: noticed)
+        XCTAssertTrue(VisitDating.apply([(near, base.addingTimeInterval(1_000))], to: &log))
+        XCTAssertEqual(log.nearby["s"], base.addingTimeInterval(1_000))
+        XCTAssertEqual(log.records["s"]?.capturedAt, base.addingTimeInterval(1_000))
+        XCTAssertEqual(log.records["s"]?.exact, false)
+    }
+
+    /// After a log that could not be read was set aside, the photos in the folder capture
+    /// their sights again – from their first – and nothing twice.
+    func testPhotosInTheFolderCaptureTheirSightsAgain() {
+        let first = base, later = base.addingTimeInterval(3_600)
+        let names = [
+            TakenPhoto.fileName(sightID: "brandenburger-tor", takenAt: later),
+            TakenPhoto.fileName(sightID: "brandenburger-tor", takenAt: first),
+            TakenPhoto.fileName(sightID: "st. marien", takenAt: first),
+            TakenPhoto.fileName(sightID: "gone", takenAt: first),
+            ".DS_Store", "notes.txt", "x-abc.jpg",
+        ]
+        XCTAssertEqual(names[0], "brandenburger-tor-1780003600000.jpg")
+        var log = CaptureLog()
+        XCTAssertEqual(log.recoverPhotos(named: names, sightIDs: ["brandenburger-tor", "st. marien"]), 3)
+        XCTAssertEqual(log.photos["brandenburger-tor"]?.capturedAt, first)
+        XCTAssertEqual(log.photos["brandenburger-tor"]?.takenAt, later, "showing the latest")
+        XCTAssertEqual(log.photos(of: "brandenburger-tor").count, 2)
+        XCTAssertTrue(log.isCaptured("st. marien"))
+        XCTAssertFalse(log.isCaptured("gone"))
+        XCTAssertEqual(log.recoverPhotos(named: names, sightIDs: ["brandenburger-tor", "st. marien"]), 0)
     }
 
     /// The marks survive the file (and logs from before have none).

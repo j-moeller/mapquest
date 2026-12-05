@@ -153,7 +153,7 @@ final class RecordingTests: XCTestCase {
     /// the app noticed them; the log's whole seconds still find their recording.
     func testExactDatesCountAsTheyAre() {
         let older = Recording(start: base.addingTimeInterval(-7_200), end: base.addingTimeInterval(-3_600))
-        let now = Recording(start: base, end: base.addingTimeInterval(3_600))
+        let now = Recording(start: base.addingTimeInterval(0.4), end: base.addingTimeInterval(3_600))
         var log = CaptureLog()
         // Reached in the older recording, noticed only in this one (the app was not running meanwhile).
         log.records["tor"] = CaptureRecord(sightID: "tor", capturedAt: base.addingTimeInterval(-5_000),
@@ -164,8 +164,9 @@ final class RecordingTests: XCTestCase {
         // No position fits: when it was noticed, as before.
         log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: base.addingTimeInterval(-90_000),
                                            recordedAt: base.addingTimeInterval(200), celebrated: true, exact: false)
-        // Came near at the recording's first position (12:00:00.4, kept as 12:00:00 – before it began).
-        log.nearby["kolk"] = base.addingTimeInterval(-0.6)
+        // Came near at the recording's first position (it began at 12:00:00.4, the position
+        // at 12:00:00.7 is kept as 12:00:00 – before it began).
+        log.nearby["kolk"] = base
         log.nearbyExact["kolk"] = true
         var recordings = RecordingLog(recordings: [older, now])
         XCTAssertTrue(recordings.attribute(log))
@@ -173,6 +174,12 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(recordings[now.id]?.events.map(\.id), ["kolk", "dom"])
         XCTAssertEqual(Recording.captureDates(log, recordings: recordings.intervals)["u-alex"], base.addingTimeInterval(-1_000))
         XCTAssertEqual(Recording.index(of: base.addingTimeInterval(-1), in: [now.interval]), nil, "a whole second before: not")
+        // Decided on the second the log keeps, so that it stays where it is once saved.
+        let late = DateInterval(start: base.addingTimeInterval(0.2), duration: 60)
+        XCTAssertNil(Recording.index(of: base.addingTimeInterval(-0.4), in: [late]))
+        XCTAssertNil(Recording.index(of: base.addingTimeInterval(-1), in: [late]))
+        XCTAssertEqual(Recording.index(of: base.addingTimeInterval(0.1), in: [late]), 0)
+        XCTAssertEqual(Recording.index(of: base, in: [late]), 0)
     }
 
     func testNearbySightsKeepWhenTheyWereNoticed() {

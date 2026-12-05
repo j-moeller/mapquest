@@ -146,6 +146,10 @@ final class CaptureModel: ObservableObject {
             if !isInBackground {
                 loadLogIfNeeded()
                 celebrateNext()
+                if !undatable.isEmpty {
+                    undatable = []
+                    dateVisits()
+                }
             }
         }
     }
@@ -167,9 +171,12 @@ final class CaptureModel: ObservableObject {
     private var positions: (any LocationStore)?
     /// The radius of the circles around the positions (metres).
     private var circleRadius: Double = 50
-    private var isDating = false
+    private var datingTask: Task<Void, Never>?
+    /// Counts the dating runs: a run stopped (`stopDating`) changes nothing any more.
+    private var datingRun = 0
     private var datesAgain = false
-    /// What the positions could not be asked about (an error): not asked again until the data source changes.
+    /// What the positions could not answer (the store failed, or has none around the
+    /// place yet): asked again when the app comes to the front or the data source changes.
     private var undatable: Set<VisitDating.Request> = []
     /// Reads a log that could not be read once the device is unlocked.
     private var protectedDataObserver: NSObjectProtocol?
@@ -280,15 +287,17 @@ final class CaptureModel: ObservableObject {
 
     /// Checks sights and stations against where you have been: the radius layer
     /// (all time) of a data source, with circles of `circleRadius` metres around your positions.
-    /// `positions`: the data source's positions, which date the visits.
+    /// `positions`: the data source's store, whose positions date the visits – only if it
+    /// is that data source's (not a stand-in for one that could not be opened, not the
+    /// next one's while the app switches).
     func update(sourceID: String, recordsLocations: Bool, snapshots: [DiscoveredAreaSnapshot], circleRadius: Double,
-                positions: any LocationStore) {
+                positions: any MapQuestDataStore) {
         if sourceID != self.sourceID {
             switchSource(to: sourceID, recordsLocations: recordsLocations)
         } else if !isLogLoaded {
             loadLog()
         }
-        self.positions = positions
+        self.positions = positions.descriptor.id == sourceID ? positions : nil
         self.circleRadius = circleRadius
         nearbyTolerance = SightCapture.nearbyTolerance(circleRadius: circleRadius)
         pending = snapshots
@@ -317,6 +326,7 @@ final class CaptureModel: ObservableObject {
         let deleted = (try? store.delete()) != nil
         guard sourceID == self.sourceID else { return }
         logGeneration += 1
+        stopDating()
         if deleted {
             self.store = store
             isLogLoaded = true
@@ -332,6 +342,7 @@ final class CaptureModel: ObservableObject {
         self.sourceID = sourceID
         celebrates = recordsLocations
         positions = nil
+        stopDating()
         undatable = []
         celebration = nil
         remembranceNotice = nil
@@ -341,30 +352,41 @@ final class CaptureModel: ObservableObject {
     }
 
     /// Reads the selected data source's log. One that cannot be decoded is moved aside
-    /// (kept, not written over) and a new one begun – the area discovers the sights again;
-    /// one that cannot be read now (or moved) stays as it is and is read again with the
-    /// next update. Returns whether the log is loaded.
+    /// (kept, not written over) and a new one begun: the photos in the data source's
+    /// folder capture their sights again, the area discovers the sights again – quietly,
+    /// they were found before. One that cannot be read now (or moved) stays as it is and
+    /// is read again with the next update. Returns whether the log is loaded.
     @discardableResult
     private func loadLog() -> Bool {
         guard let sourceID else { return false }
         let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
         var loaded: CaptureLog?
+        var setAside = false
         do {
             loaded = try store.load()
         } catch is DecodingError {
-            if (try? store.moveAside()) != nil { loaded = CaptureLog() }
+            if (try? store.moveAside()) != nil {
+                loaded = CaptureLog()
+                setAside = true
+            }
         } catch {}
         logGeneration += 1
-        guard let loaded else {
+        stopDating()
+        guard var loaded else {
             self.store = nil
             log = CaptureLog()
             isLogLoaded = false
             return false
         }
+        if setAside {
+            let files = (try? FileManager.default.contentsOfDirectory(atPath: Self.photoDirectory(for: sourceID).path)) ?? []
+            loaded.recoverPhotos(named: files, sightIDs: catalog.sights.map(\.id))
+            checksQuietly = true
+        }
         self.store = store
         log = loaded
         isLogLoaded = true
-        if log.adoptAliases(library.aliases) { persist() }
+        if log.adoptAliases(library.aliases) || setAside { persist() }
         return true
     }
 
@@ -381,6 +403,7 @@ final class CaptureModel: ObservableObject {
         pending = nil
         isEvaluating = true
         let base = log
+        let generation = logGeneration
         let sights = catalog.sights
         let stationList = self.stations.stations
         let celebrate = celebrates && !checksQuietly
@@ -404,6 +427,11 @@ final class CaptureModel: ObservableObject {
             }.value
             guard let self else { return }
             self.isEvaluating = false
+            // Worked out on a log replaced meanwhile (read again, reset, imported): the next update checks the new one.
+            guard self.logGeneration == generation else {
+                self.evaluateIfIdle()
+                return
+            }
             if self.sourceID == sourceID, undoesLineOfSight {
                 for id in forgotten where !self.log.isCaptured(id) {
                     self.log.records[id] = nil
@@ -442,7 +470,7 @@ final class CaptureModel: ObservableObject {
     /// positions kept (`VisitDating`), in the background, a few at a time.
     private func dateVisits() {
         guard isLogLoaded, let positions, let sourceID else { return }
-        guard !isDating else {
+        guard datingTask == nil else {
             datesAgain = true
             return
         }
@@ -450,26 +478,39 @@ final class CaptureModel: ObservableObject {
                                             circleRadius: circleRadius, nearbyTolerance: nearbyTolerance)
             .filter { !undatable.contains($0) }
         guard !requests.isEmpty else { return }
-        isDating = true
+        datingRun += 1
+        let run = datingRun
         let generation = logGeneration
-        Task { [weak self] in
-            for start in stride(from: 0, to: requests.count, by: 40) {
-                let batch = Array(requests[start ..< min(start + 40, requests.count)])
-                let results = await Task.detached(priority: .utility) {
-                    await VisitDating.dates(of: batch, in: positions)
-                }.value
-                guard let self, self.sourceID == sourceID, self.logGeneration == generation else { break }
-                let answered = Set(results.map(\.0))
-                self.undatable.formUnion(batch.filter { !answered.contains($0) })
-                if VisitDating.apply(results, to: &self.log) { self.persist() }
+        datingTask = Task { [weak self] in
+            for start in stride(from: 0, to: requests.count, by: 20) {
+                let batch = Array(requests[start ..< min(start + 20, requests.count)])
+                // Off the main actor (a nonisolated function); stopped with the task.
+                let answers = await VisitDating.dates(of: batch, in: positions)
+                guard let self, self.datingRun == run else { return }
+                guard self.sourceID == sourceID, self.logGeneration == generation else { break }
+                let answered = Set(answers.dates.map(\.0))
+                if VisitDating.apply(answers.dates, to: &self.log) { self.persist() }
+                // Places the store has no positions around yet, or – once it failed – all
+                // that are left: not again for now.
+                self.undatable.formUnion((answers.failed ? requests[start...] : requests[start ..< start + batch.count])
+                    .filter { !answered.contains($0) })
+                if answers.failed { break }
             }
-            guard let self else { return }
-            self.isDating = false
+            guard let self, self.datingRun == run else { return }
+            self.datingTask = nil
             if self.datesAgain {
                 self.datesAgain = false
                 self.dateVisits()
             }
         }
+    }
+
+    /// Stops dating (the log or data source changes): what it finds is not written.
+    private func stopDating() {
+        datingRun += 1
+        datingTask?.cancel()
+        datingTask = nil
+        datesAgain = false
     }
 
     /// A notice for collected stations; a celebration for the lines they complete.
@@ -767,7 +808,8 @@ final class CaptureModel: ObservableObject {
         try reader.restorePhotos(to: folder)
     }
 
-    /// Takes over an imported capture log for a data source (after `restorePhotos`).
+    /// Takes over an imported capture log for a data source (after `restorePhotos`, before
+    /// the area is rebuilt from the imported positions).
     func adopt(_ imported: CaptureLog?, sourceID: String) {
         let restored = imported ?? CaptureLog()
         let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
@@ -775,6 +817,7 @@ final class CaptureModel: ObservableObject {
         thumbnails.removeAllObjects()
         guard sourceID == self.sourceID else { return }
         logGeneration += 1
+        stopDating()
         self.store = store
         isLogLoaded = true
         log = restored
@@ -782,8 +825,11 @@ final class CaptureModel: ObservableObject {
         remembranceNotice = nil
         lineCelebrations = []
         stationToast = nil
-        pending = lastSnapshots
-        evaluateIfIdle()
+        // Checked against the area rebuilt from the imported positions (the next update),
+        // not the one from before; quietly – what it adds was reached before.
+        pending = nil
+        lastSnapshots = []
+        checksQuietly = true
     }
 
     /// Deletes a photo; the sight stays captured.
@@ -850,8 +896,7 @@ final class CaptureModel: ObservableObject {
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         let now = Date()
         // One file per photo: the sight and when it was taken.
-        let stamp = String(Int64((now.timeIntervalSince1970 * 1000).rounded()))
-        let fileName = sight.id.map { $0.isLetter || $0.isNumber || $0 == "-" ? String($0) : "_" }.joined() + "-" + stamp + ".jpg" // not localized
+        let fileName = TakenPhoto.fileName(sightID: sight.id, takenAt: now)
         guard let data = Self.scaled(image, maxSide: 2048).jpegData(compressionQuality: 0.85) else {
             throw CocoaError(.fileWriteUnknown)
         }

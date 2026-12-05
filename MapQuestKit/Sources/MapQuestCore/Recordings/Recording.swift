@@ -129,11 +129,13 @@ public extension Recording {
     /// up to this much before what they stand for.
     static let captureLogPrecision: TimeInterval = 1
 
-    /// Which of the intervals a capture log time belongs to: the one containing it,
-    /// else one starting less than `captureLogPrecision` after it; nil if none.
+    /// Which of the intervals a capture log time belongs to, as the log keeps it (cut
+    /// to the second, so that it belongs to the same one before and after it is saved):
+    /// the one containing that second, else one starting within it; nil if none.
     static func index(of date: Date, in intervals: [DateInterval]) -> Int? {
-        if let index = intervals.firstIndex(where: { $0.contains(date) }) { return index }
-        return intervals.firstIndex { $0.start > date && $0.start.timeIntervalSince(date) < captureLogPrecision }
+        let second = Date(timeIntervalSince1970: (date.timeIntervalSince1970 / captureLogPrecision).rounded(.down) * captureLogPrecision)
+        if let index = intervals.firstIndex(where: { $0.contains(second) }) { return index }
+        return intervals.firstIndex { $0.start > second && $0.start.timeIntervalSince(second) < captureLogPrecision }
     }
 
     /// When something the discovered area found happened, as far as recordings go

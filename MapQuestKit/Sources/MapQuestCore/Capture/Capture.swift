@@ -76,6 +76,16 @@ public struct TakenPhoto: Codable, Hashable, Identifiable, Sendable {
         self.longitude = longitude
         self.fileName = fileName
     }
+
+    /// The file of a photo of a sight taken at `date`: `<sight>-<milliseconds>.jpg`, the
+    /// sight's ID made file-name safe.
+    public static func fileName(sightID: String, takenAt date: Date) -> String {
+        safeName(sightID) + "-" + String(Int64((date.timeIntervalSince1970 * 1000).rounded())) + ".jpg" // not localized: a file name
+    }
+
+    static func safeName(_ sightID: String) -> String {
+        sightID.map { $0.isLetter || $0.isNumber || $0 == "-" ? String($0) : "_" }.joined()
+    }
 }
 
 /// Everything one data source has found: sights you came near (`nearby`: a
@@ -169,6 +179,29 @@ public struct CaptureLog: Codable, Equatable, Sendable {
                                                    celebrated: true, fromAfar: distance.rounded(), exact: true)
         }
         return addPhoto(photo)
+    }
+
+    /// Takes up photos found in the data source's photo folder that the log does not
+    /// have (`TakenPhoto.fileName(sightID:takenAt:)`, of the `sightIDs` known) – after
+    /// a log that could not be read was set aside, they capture their sights again, from
+    /// the first. Where they were taken is not in the name. Returns how many.
+    @discardableResult
+    public mutating func recoverPhotos(named fileNames: [String], sightIDs: [String]) -> Int {
+        var bySafeName: [String: String] = [:]
+        for id in sightIDs.sorted() where bySafeName[TakenPhoto.safeName(id)] == nil {
+            bySafeName[TakenPhoto.safeName(id)] = id
+        }
+        let known = Set(album.map(\.fileName))
+        let found = fileNames.compactMap { name -> TakenPhoto? in
+            guard !known.contains(name), name.hasSuffix(".jpg"), let dash = name.lastIndex(of: "-") else { return nil } // not localized
+            let stamp = name[name.index(after: dash) ..< name.index(name.endIndex, offsetBy: -4)]
+            guard let milliseconds = Int64(stamp), let id = bySafeName[String(name[..<dash])] else { return nil }
+            return TakenPhoto(sightID: id, takenAt: Date(timeIntervalSince1970: Double(milliseconds) / 1000), fileName: name)
+        }
+        for photo in found.sorted(by: { ($0.takenAt, $0.fileName) < ($1.takenAt, $1.fileName) }) {
+            addPhoto(photo)
+        }
+        return found.count
     }
 
     /// Removes a photo from the album. The sight stays captured (a capture is kept

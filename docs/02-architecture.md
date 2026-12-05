@@ -384,7 +384,9 @@ Compression framework), photos are stored as they are; the reader also takes
 ZIP files re-packed by other tools (stored or deflated, no ZIP64). An import
 either **replaces** the selected data source (a database on the device:
 positions, track, captures, recordings, photos and settings; then the layers are
-rebuilt and gaps looked for again) or becomes a **new view-only data source**.
+rebuilt and gaps looked for again, and the imported captures are checked against
+the rebuilt area – quietly, not the area from before) or becomes a **new
+view-only data source**.
 
 ### Energy
 
@@ -523,18 +525,25 @@ it.
   sight reached today next to area of last month would say last month. The
   radius layer is the union of circles around the positions kept (the recorder
   keeps exactly those it merges into the layers), so the area first came within
-  reach of a place when the first position within the circle radius plus the
-  tolerance (300 m for *nearby*, `Sight.captureTolerance` to discover or
-  collect) was kept. After each check `CaptureModel` looks that position up in
-  the data source's store (in the background, a few places at a time), between
-  the area's date and when the app noticed (`recordedAt`, `nearbyNoticed`; a
-  second either way for the log's whole seconds), and makes its time the date
-  of the discovery, the question mark and the station (`CaptureRecord.exact`,
-  `CaptureLog.nearbyExact`: true). Where no position fits – a gap closed around
-  the place, positions gone – the area's date stays, for a discovery no
-  earlier than when you came near (`exact` false); either way it is not looked
-  at again. What the store cannot answer (offline) is asked again after the
-  next launch or source switch. A capture from afar is dated by its photo.
+  reach of a place when the first position whose circle comes within the
+  tolerance of it was kept (300 m minus the circle radius for *nearby*,
+  `Sight.captureTolerance` to discover or collect – tested on the circle's
+  polygon, as the area is: a near miss is no visit). After each check
+  `CaptureModel` looks that position up in the data source's store (in the
+  background, a few places at a time), between the area's date and when the app
+  noticed (`recordedAt`, `nearbyNoticed`; a second either way for the log's
+  whole seconds), and makes its time the date of the discovery, the question
+  mark and the station (`CaptureRecord.exact`, `CaptureLog.nearbyExact`: true).
+  Where no position fits – a gap closed around the place – the area's date
+  stays, for a discovery no earlier than when you came near (`exact` false);
+  either way it is not looked at again. Only the data source's own store is
+  asked (not a stand-in for one that could not be opened), and one without any
+  positions within 500 m of the place (`VisitDating.evidence`; e.g. not
+  imported yet) marks nothing; neither does a store that fails (offline). Those
+  are asked again when the app comes to the front. Changing the log (reset,
+  import, another data source) stops the dating under way. The circle radius
+  and the sight's position are today's: a place dated after a package moved it
+  keeps its area's date. A capture from afar is dated by its photo.
 * **Capturing from afar**: a sight you cannot get closer to – behind a fence,
   on private ground, across water – can be captured from where you are once you
   are within 100 m of where it would be discovered
@@ -619,8 +628,10 @@ it.
   one with their single photo per sight. Dates are whole seconds (ISO 8601),
   which older builds read; new fields are optional, which they ignore. A log
   is never replaced by an empty one it would then be saved over: one that
-  cannot be decoded is moved aside (`<source>.damaged-<time>.json`) and the
-  area discovers the sights anew; one that cannot be read (the iPhone not
+  cannot be decoded is moved aside (`<source>.damaged-<time>.json`), the photos
+  in the data source's folder capture their sights again
+  (`CaptureLog.recoverPhotos`, by their file names `<sight>-<milliseconds>.jpg`)
+  and the area discovers the sights anew, quietly; one that cannot be read (the iPhone not
   unlocked since it started) is read again with the next update, when the app
   comes to the front or the data becomes readable – until then nothing is
   checked, saved, photographed into it or attributed to recordings
