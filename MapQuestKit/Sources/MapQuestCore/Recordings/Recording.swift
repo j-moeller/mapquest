@@ -125,21 +125,33 @@ public struct RecordingEvent: Codable, Hashable, Sendable {
 }
 
 public extension Recording {
+    /// The capture log keeps its dates to the second, cut (not rounded): they may lie
+    /// up to this much before what they stand for.
+    static let captureLogPrecision: TimeInterval = 1
+
+    /// Which of the intervals a capture log time belongs to: the one containing it,
+    /// else one starting less than `captureLogPrecision` after it; nil if none.
+    static func index(of date: Date, in intervals: [DateInterval]) -> Int? {
+        if let index = intervals.firstIndex(where: { $0.contains(date) }) { return index }
+        return intervals.firstIndex { $0.start > date && $0.start.timeIntervalSince(date) < captureLogPrecision }
+    }
+
     /// When something the discovered area found happened, as far as recordings go
-    /// (`recordings`: their times). The area's date (`area`, `PlaceCapture`) is when
-    /// the area that reached it was first discovered – where new area joined older
-    /// area, the older one's, so it can be days early. What the app noticed while a
-    /// recording ran (`noticed`) happened then; anything else (e.g. found when the
-    /// area was worked out again, after an import) is dated by its area.
-    static func eventDate(area: Date, noticed: Date?, recordings: [DateInterval]) -> Date {
-        guard let noticed, recordings.contains(where: { $0.contains(noticed) }) else { return area }
+    /// (`recordings`: their times). An `exact` date is the position that reached it
+    /// (`VisitDating`). Otherwise it is the area's date (`PlaceCapture`), which can be
+    /// days early where new area joined older area: what the app noticed while a
+    /// recording ran (`noticed`) is dated then, anything else by its area.
+    static func eventDate(_ date: Date, exact: Bool, noticed: Date?, recordings: [DateInterval]) -> Date {
+        guard !exact, let noticed, index(of: noticed, in: recordings) != nil else { return date }
         return noticed
     }
 
     /// When the capture log's places were captured, as far as recordings go – what
     /// achievements count: sights by their first photo, stations by `eventDate`.
     static func captureDates(_ log: CaptureLog, recordings: [DateInterval]) -> [String: Date] {
-        var dates = log.stations.mapValues { eventDate(area: $0.capturedAt, noticed: $0.recordedAt, recordings: recordings) }
+        var dates = log.stations.mapValues {
+            eventDate($0.capturedAt, exact: $0.exact == true, noticed: $0.recordedAt, recordings: recordings)
+        }
         for (id, photo) in log.photos { dates[id] = photo.capturedAt }
         return dates
     }
@@ -152,11 +164,11 @@ public extension Recording {
                        recordings: [DateInterval]) -> [RecordingEvent] {
         var events: [RecordingEvent] = []
         for (id, date) in log.nearby {
-            let date = eventDate(area: date, noticed: log.nearbyNoticed[id], recordings: recordings)
+            let date = eventDate(date, exact: log.nearbyExact[id] == true, noticed: log.nearbyNoticed[id], recordings: recordings)
             events.append(RecordingEvent(kind: .nearby, id: id, date: date))
         }
         for record in log.records.values {
-            let date = eventDate(area: record.capturedAt, noticed: record.recordedAt, recordings: recordings)
+            let date = eventDate(record.capturedAt, exact: record.exact == true, noticed: record.recordedAt, recordings: recordings)
             events.append(RecordingEvent(kind: .discovered, id: record.sightID, date: date))
         }
         for photo in log.photos.values {
@@ -166,7 +178,7 @@ public extension Recording {
             events.append(RecordingEvent(kind: .photo, id: photo.sightID, date: photo.takenAt, fileName: photo.fileName))
         }
         for record in log.stations.values {
-            let date = eventDate(area: record.capturedAt, noticed: record.recordedAt, recordings: recordings)
+            let date = eventDate(record.capturedAt, exact: record.exact == true, noticed: record.recordedAt, recordings: recordings)
             events.append(RecordingEvent(kind: .station, id: record.sightID, date: date))
         }
         for (id, date) in completed {
@@ -175,32 +187,26 @@ public extension Recording {
         return events
     }
 
-    /// The kinds of events the capture log dates by the discovered area: worked out
-    /// anew each time (a correction moves them); the others are kept once added.
-    static let datedByArea: Set<RecordingEvent.Kind> = [.nearby, .discovered, .station, .achievement]
-
-    /// Takes the capture log's events (`others`: the times of the other recordings)
-    /// for the recording's time. Returns whether anything changed.
+    /// Takes the capture log's events in the recording's time (`others`: the times of
+    /// the other recordings), as the log has them now. Returns whether anything changed.
     @discardableResult
     mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:], others: [DateInterval] = []) -> Bool {
-        attribute(Self.events(in: log, achievements: completed, recordings: others + [interval]))
+        let intervals = others + [interval]
+        let own = Self.events(in: log, achievements: completed, recordings: intervals)
+            .filter { Self.index(of: $0.date, in: intervals) == intervals.count - 1 }
+        return take(own)
     }
 
-    /// Takes the events (`events(in:)`) in the recording's time: those dated by the
-    /// discovered area as they are now, sights captured and photos taken where
-    /// missing (kept even if the photo is deleted). Returns whether anything changed.
+    /// Takes these events as what happened in it: worked out from the capture log as it
+    /// is now – a correction moves an event, and what the log no longer has (a photo
+    /// deleted, captures reset) is gone. Returns whether anything changed.
     @discardableResult
-    mutating func attribute(_ dated: [RecordingEvent]) -> Bool {
-        let inside = dated.filter { contains($0.date) }
-        var updated = events.filter { !Self.datedByArea.contains($0.kind) }
-        let known = Set(updated.map(EventKey.init))
-        updated += inside.filter { !Self.datedByArea.contains($0.kind) && !known.contains(EventKey($0)) }
-        updated += inside.filter { Self.datedByArea.contains($0.kind) }
-        updated.sort {
+    mutating func take(_ new: [RecordingEvent]) -> Bool {
+        let sorted = new.sorted {
             ($0.date, Self.order($0.kind), $0.id, $0.fileName ?? "") < ($1.date, Self.order($1.kind), $1.id, $1.fileName ?? "")
         }
-        guard !Self.sameEvents(updated, events) else { return false }
-        events = updated
+        guard !Self.sameEvents(sorted, events) else { return false }
+        events = sorted
         return true
     }
 
@@ -213,19 +219,6 @@ public extension Recording {
 
     private static func order(_ kind: RecordingEvent.Kind) -> Int {
         RecordingEvent.Kind.allCases.firstIndex(of: kind) ?? 0
-    }
-
-    /// An event is the same when its kind, subject and photo are (its time may be corrected).
-    private struct EventKey: Hashable {
-        let kind: RecordingEvent.Kind
-        let id: String
-        let fileName: String?
-
-        init(_ event: RecordingEvent) {
-            kind = event.kind
-            id = event.id
-            fileName = event.fileName
-        }
     }
 }
 
@@ -284,14 +277,19 @@ public struct RecordingLog: Codable, Equatable, Sendable {
         return true
     }
 
-    /// Gives every recording the capture log's events in its time (the achievements
-    /// `completed`: ID → when, from `Recording.captureDates`; `running`: a recording
-    /// under way, not kept yet). Returns whether any changed.
+    /// Gives every recording the capture log's events in its time, as the log has them
+    /// now (the achievements `completed`: ID → when, from `Recording.captureDates`;
+    /// `running`: a recording under way, not kept yet). Returns whether any changed.
     @discardableResult
     public mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:], running: DateInterval? = nil) -> Bool {
-        let dated = Recording.events(in: log, achievements: completed, recordings: intervals + (running.map { [$0] } ?? []))
+        let intervals = self.intervals + (running.map { [$0] } ?? [])
+        var own = [[RecordingEvent]](repeating: [], count: recordings.count)
+        for event in Recording.events(in: log, achievements: completed, recordings: intervals) {
+            guard let index = Recording.index(of: event.date, in: intervals), index < recordings.count else { continue }
+            own[index].append(event)
+        }
         var changed = false
-        for index in recordings.indices where recordings[index].attribute(dated) {
+        for index in recordings.indices where recordings[index].take(own[index]) {
             changed = true
         }
         return changed
@@ -379,10 +377,7 @@ public struct FileRecordingStore: Sendable {
     /// (`<name>.damaged-<time>.json`), so that nothing is written over it. Returns where.
     @discardableResult
     public func moveAside(now: Date = Date()) throws -> URL {
-        let name = url.deletingPathExtension().lastPathComponent + ".damaged-\(Int(now.timeIntervalSince1970))" // not localized: a file name
-        let aside = url.deletingLastPathComponent().appendingPathComponent(name).appendingPathExtension(url.pathExtension)
-        try FileManager.default.moveItem(at: url, to: aside)
-        return aside
+        try DamagedFile.moveAside(url, now: now)
     }
 
     public func delete() throws {

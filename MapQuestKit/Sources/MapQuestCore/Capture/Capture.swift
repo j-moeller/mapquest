@@ -5,22 +5,30 @@ import Foundation
 public struct CaptureRecord: Codable, Hashable, Sendable {
     /// The sight's or station's ID.
     public var sightID: String
-    /// When the place was reached: the first discovery of the area that reaches it.
+    /// When the place was reached. At first the area's date (`PlaceCapture.captureDate`:
+    /// when the area reaching it was first discovered – where new area joined older
+    /// area, the older one's, so it can be early); then, where one fits, the time of
+    /// the position that reached it (`VisitDating`, `exact`).
     public var capturedAt: Date
-    /// When the capture was noticed.
+    /// When the capture was noticed (kept to the second, like every date of the log).
     public var recordedAt: Date
     /// Whether the capture has been celebrated (animation shown or skipped).
     public var celebrated: Bool
     /// A sight you could not get closer to, captured from where you were
     /// (`SightCapture.fromAfarReach`): how far away that was, in metres.
     public var fromAfar: Double?
+    /// Whether `capturedAt` is when it happened – the position that reached the place,
+    /// or the photo taken from afar (true) – or the area's date because no position
+    /// fits (false); not looked at yet: nil.
+    public var exact: Bool?
 
-    public init(sightID: String, capturedAt: Date, recordedAt: Date, celebrated: Bool, fromAfar: Double? = nil) {
+    public init(sightID: String, capturedAt: Date, recordedAt: Date, celebrated: Bool, fromAfar: Double? = nil, exact: Bool? = nil) {
         self.sightID = sightID
         self.capturedAt = capturedAt
         self.recordedAt = recordedAt
         self.celebrated = celebrated
         self.fromAfar = fromAfar
+        self.exact = exact
     }
 }
 
@@ -84,12 +92,16 @@ public struct CaptureLog: Codable, Equatable, Sendable {
     public static let currentVersion = 2
     public var version = CaptureLog.currentVersion
     /// Sights you came near (within `SightCapture.nearbyDistance`), and when – a
-    /// question mark on the map until they are discovered. The date is the area's
-    /// (`PlaceCapture.captureDate`): where new area joined older area, the older one's.
+    /// question mark on the map until they are discovered. At first the area's date
+    /// (`PlaceCapture.captureDate`: where new area joined older area, the older one's),
+    /// then, where one fits, the time of the position that came near (`VisitDating`, `nearbyExact`).
     public var nearby: [String: Date] = [:]
     /// When the app marked each nearby sight (logs from before have none) – while a
     /// recording ran, when you came near (`Recording.eventDate`).
     public var nearbyNoticed: [String: Date] = [:]
+    /// Whether a `nearby` date is when you came near (the position, `VisitDating`) or
+    /// the area's because no position fits, like `CaptureRecord.exact`; not looked at yet: none.
+    public var nearbyExact: [String: Bool] = [:]
     /// Discovered sights.
     public var records: [String: CaptureRecord] = [:]
     /// Captured (photographed) sights.
@@ -108,16 +120,17 @@ public struct CaptureLog: Codable, Equatable, Sendable {
     }
 
     enum CodingKeys: String, CodingKey {
-        case version, nearby, nearbyNoticed, records, photos, album, stations, readEntries
+        case version, nearby, nearbyNoticed, nearbyExact, records, photos, album, stations, readEntries
     }
 
-    /// Older logs have no `nearby`, `nearbyNoticed`, `readEntries`, `photos`, `album` or `stations`; without an
+    /// Older logs have no `nearby`, `nearbyNoticed`, `nearbyExact`, `readEntries`, `photos`, `album` or `stations`; without an
     /// album (one photo per sight, replaced by a new one), each sight's photo starts it.
     public init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         version = try container.decode(Int.self, forKey: .version)
         nearby = try container.decodeIfPresent([String: Date].self, forKey: .nearby) ?? [:]
         nearbyNoticed = try container.decodeIfPresent([String: Date].self, forKey: .nearbyNoticed) ?? [:]
+        nearbyExact = try container.decodeIfPresent([String: Bool].self, forKey: .nearbyExact) ?? [:]
         records = try container.decode([String: CaptureRecord].self, forKey: .records)
         photos = try container.decodeIfPresent([String: PhotoCapture].self, forKey: .photos) ?? [:]
         album = try container.decodeIfPresent([TakenPhoto].self, forKey: .album)
@@ -153,7 +166,7 @@ public struct CaptureLog: Codable, Equatable, Sendable {
         if records[photo.sightID] == nil {
             // Celebrated with the capture, not as a discovery of its own.
             records[photo.sightID] = CaptureRecord(sightID: photo.sightID, capturedAt: photo.takenAt, recordedAt: now,
-                                                   celebrated: true, fromAfar: distance.rounded())
+                                                   celebrated: true, fromAfar: distance.rounded(), exact: true)
         }
         return addPhoto(photo)
     }
@@ -225,6 +238,7 @@ public struct CaptureLog: Codable, Equatable, Sendable {
             if let date = nearby[alias], nearby[target] == nil, records[target] == nil {
                 nearby[target] = date
                 nearbyNoticed[target] = nearbyNoticed[alias]
+                nearbyExact[target] = nearbyExact[alias]
                 changed = true
             }
             if readEntries.contains(alias), readEntries.insert(target).inserted {
@@ -435,5 +449,22 @@ public struct FileCaptureStore: CaptureStore {
         if FileManager.default.fileExists(atPath: url.path) {
             try FileManager.default.removeItem(at: url)
         }
+    }
+
+    /// Moves a log that cannot be decoded out of the way (`<name>.damaged-<time>.json`),
+    /// so that nothing is written over it. Returns where.
+    @discardableResult
+    public func moveAside(now: Date = Date()) throws -> URL {
+        try DamagedFile.moveAside(url, now: now)
+    }
+}
+
+/// A file that cannot be decoded, kept next to where it was.
+enum DamagedFile {
+    static func moveAside(_ url: URL, now: Date) throws -> URL {
+        let name = url.deletingPathExtension().lastPathComponent + ".damaged-\(Int(now.timeIntervalSince1970))" // not localized: a file name
+        let aside = url.deletingLastPathComponent().appendingPathComponent(name).appendingPathExtension(url.pathExtension)
+        try FileManager.default.moveItem(at: url, to: aside)
+        return aside
     }
 }

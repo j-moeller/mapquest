@@ -99,10 +99,11 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(recording.events(.achievement).map(\.id), ["cathedrals"])
         XCTAssertFalse(recording.attribute(log, achievements: achievements), "nothing twice")
 
-        // A photo deleted later stays part of what happened.
-        log.album.removeAll { $0.fileName == "dom-2.jpg" }
-        XCTAssertFalse(recording.attribute(log, achievements: achievements))
-        XCTAssertEqual(recording.events(.photo).count, 2)
+        // What happened is what the log says: a photo deleted later goes with it, the capture stays.
+        log.removePhoto(TakenPhoto(sightID: "dom", takenAt: base.addingTimeInterval(320), fileName: "dom-2.jpg"))
+        XCTAssertTrue(recording.attribute(log, achievements: achievements))
+        XCTAssertEqual(recording.events(.photo).compactMap(\.fileName), ["dom-1.jpg"])
+        XCTAssertEqual(recording.events(.captured).map(\.id), ["dom"])
         // Times as files keep them (milliseconds) are the same times.
         var stored = try! RecordingLog.decode(RecordingLog(recordings: [recording]).encoded()).recordings[0]
         XCTAssertFalse(stored.attribute(log, achievements: achievements))
@@ -146,6 +147,32 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(dates["u-alex"], base.addingTimeInterval(800))
         XCTAssertEqual(dates["tor"], base.addingTimeInterval(650))
         XCTAssertEqual(Recording.captureDates(log, recordings: [])["u-alex"], earlier, "noticed outside recordings: the area's date")
+    }
+
+    /// Dated by the positions (`VisitDating`), visits count when they happened, whenever
+    /// the app noticed them; the log's whole seconds still find their recording.
+    func testExactDatesCountAsTheyAre() {
+        let older = Recording(start: base.addingTimeInterval(-7_200), end: base.addingTimeInterval(-3_600))
+        let now = Recording(start: base, end: base.addingTimeInterval(3_600))
+        var log = CaptureLog()
+        // Reached in the older recording, noticed only in this one (the app was not running meanwhile).
+        log.records["tor"] = CaptureRecord(sightID: "tor", capturedAt: base.addingTimeInterval(-5_000),
+                                           recordedAt: base.addingTimeInterval(100), celebrated: true, exact: true)
+        // Reached between the two: in neither.
+        log.stations["u-alex"] = CaptureRecord(sightID: "u-alex", capturedAt: base.addingTimeInterval(-1_000),
+                                               recordedAt: base.addingTimeInterval(100), celebrated: true, exact: true)
+        // No position fits: when it was noticed, as before.
+        log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: base.addingTimeInterval(-90_000),
+                                           recordedAt: base.addingTimeInterval(200), celebrated: true, exact: false)
+        // Came near at the recording's first position (12:00:00.4, kept as 12:00:00 – before it began).
+        log.nearby["kolk"] = base.addingTimeInterval(-0.6)
+        log.nearbyExact["kolk"] = true
+        var recordings = RecordingLog(recordings: [older, now])
+        XCTAssertTrue(recordings.attribute(log))
+        XCTAssertEqual(recordings[older.id]?.events.map(\.id), ["tor"])
+        XCTAssertEqual(recordings[now.id]?.events.map(\.id), ["kolk", "dom"])
+        XCTAssertEqual(Recording.captureDates(log, recordings: recordings.intervals)["u-alex"], base.addingTimeInterval(-1_000))
+        XCTAssertEqual(Recording.index(of: base.addingTimeInterval(-1), in: [now.interval]), nil, "a whole second before: not")
     }
 
     func testNearbySightsKeepWhenTheyWereNoticed() {

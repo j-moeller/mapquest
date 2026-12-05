@@ -243,20 +243,19 @@ it** – `RecordingEvent`s taken from the capture log by time
 (`Recording.attribute`): sights come near, discovered, captured, every photo
 taken (its file), stations collected and achievements completed.
 
-Dating them takes care: the capture log's area dates (`CaptureRecord.capturedAt`,
-`CaptureLog.nearby`, from `PlaceCapture.captureDate`) are when the area that
-reached a place was first discovered, and where new area joins older area in a
-tile, the merged piece keeps the older date – a sight reached today next to
-area of last month gets last month's date. So what the app noticed while a
-recording ran (`CaptureRecord.recordedAt`, `CaptureLog.nearbyNoticed`) is dated
-then, and anything else (found when the area was worked out again, e.g. after an
-import) by its area (`Recording.eventDate`); achievements count stations the
-same way and sights by their first photo (`Recording.captureDates`). The recording
-under way counts as one, so nothing it noticed is dated into an older one. The
-events dated by the area are worked out anew whenever the list is opened (a
-correction moves them); captures and photos are only added, so a photo deleted
-later stays part of what happened. The summary's and the lock screen's sights
-found are those events.
+Dating them takes care. Visits dated by their position (Capture, *When*:
+`exact`) count as they are. The others still carry the area's date, which can
+be days early, so what the app noticed while a recording ran
+(`CaptureRecord.recordedAt`, `CaptureLog.nearbyNoticed`) is dated then, and
+anything else (found when the area was worked out again, e.g. after an import)
+by its area (`Recording.eventDate`); achievements count stations the same way
+and sights by their first photo (`Recording.captureDates`). The log keeps whole
+seconds, cut: a time up to a second before a recording's start belongs to it
+(`Recording.index(of:in:)`). The recording under way counts as one, so nothing
+it noticed is dated into an older one. All events are worked out anew from the
+log whenever the list is opened or a recording ends – a date made exact moves
+its event, a photo deleted goes with it – but never from a log that could not
+be read. The summary's and the lock screen's sights found are those events.
 
 Recordings shorter than two minutes are kept only if something happened in
 them. They are kept per data source as a JSON file (`RecordingLog`,
@@ -512,13 +511,30 @@ it.
   150 m → 100 m). The line of sight does not discover: seeing a sight from afar
   is not having been there (for a while it did; `SightCapture.forgetUnreached`
   undid those discoveries once per data source, except of sights already
-  photographed). It does open the camera for a discovered sight (below). The
-  capture date is the first discovery of the covering area. Captures are kept
+  photographed). It does open the camera for a discovered sight (below). Captures are kept
   once made (a rebuild with other parameters does not take them away);
   deleting a data source's discovered area deletes its captures. A stricter
   rule would bump `CaptureLog.currentVersion` (logs of an older rule are
   discarded – photos included – and the sights checked again). *Debug › Reset
   captured sights* starts afresh on demand.
+* **When** (`VisitDating`): the area gives a first date – the first discovery
+  of the pieces reaching the place (`PlaceCapture.captureDate`) – but where new
+  area joins older area in a tile, the merged piece keeps the older date: a
+  sight reached today next to area of last month would say last month. The
+  radius layer is the union of circles around the positions kept (the recorder
+  keeps exactly those it merges into the layers), so the area first came within
+  reach of a place when the first position within the circle radius plus the
+  tolerance (300 m for *nearby*, `Sight.captureTolerance` to discover or
+  collect) was kept. After each check `CaptureModel` looks that position up in
+  the data source's store (in the background, a few places at a time), between
+  the area's date and when the app noticed (`recordedAt`, `nearbyNoticed`; a
+  second either way for the log's whole seconds), and makes its time the date
+  of the discovery, the question mark and the station (`CaptureRecord.exact`,
+  `CaptureLog.nearbyExact`: true). Where no position fits – a gap closed around
+  the place, positions gone – the area's date stays, for a discovery no
+  earlier than when you came near (`exact` false); either way it is not looked
+  at again. What the store cannot answer (offline) is asked again after the
+  next launch or source switch. A capture from afar is dated by its photo.
 * **Capturing from afar**: a sight you cannot get closer to – behind a fence,
   on private ground, across water – can be captured from where you are once you
   are within 100 m of where it would be discovered
@@ -600,7 +616,15 @@ it.
   photo captures (`photos`, one per captured sight, showing its latest photo),
   every photo taken (`album`) and collected stations (`stations`). Older logs
   without photos or stations load as they are; logs from before the album get
-  one with their single photo per sight.
+  one with their single photo per sight. Dates are whole seconds (ISO 8601),
+  which older builds read; new fields are optional, which they ignore. A log
+  is never replaced by an empty one it would then be saved over: one that
+  cannot be decoded is moved aside (`<source>.damaged-<time>.json`) and the
+  area discovers the sights anew; one that cannot be read (the iPhone not
+  unlocked since it started) is read again with the next update, when the app
+  comes to the front or the data becomes readable – until then nothing is
+  checked, saved, photographed into it or attributed to recordings
+  (`CaptureModel.isLogLoaded`).
 * **App** (`App/MapQuest/Capture`): `CaptureModel` re-checks the
   uncaptured sights (off the main thread) whenever the selected data source's
   discovered area changes. New captures of a recording data source are

@@ -142,7 +142,12 @@ final class CaptureModel: ObservableObject {
     /// Whether the app is in the background. Sights can be discovered there – while recording,
     /// for the lock screen's figures – and are celebrated once the app is back.
     var isInBackground = false {
-        didSet { if !isInBackground { celebrateNext() } }
+        didSet {
+            if !isInBackground {
+                loadLogIfNeeded()
+                celebrateNext()
+            }
+        }
     }
     /// The sight whose entry is shown (from the map or the capture animation).
     @Published var entry: Sight? {
@@ -151,6 +156,23 @@ final class CaptureModel: ObservableObject {
 
     private var store: (any CaptureStore)?
     private(set) var sourceID: String?
+    /// Whether the selected data source's log was read (or it has none yet). One that
+    /// cannot be read now – the device not yet unlocked since it started – is read again
+    /// with the next update; until then nothing is checked or saved, so it is not written over.
+    @Published private(set) var isLogLoaded = false
+    /// Counts the logs taken up (read, reset, imported): what was worked out for an
+    /// earlier one is not written into the next.
+    private var logGeneration = 0
+    /// The selected data source's positions: what dates the visits (`VisitDating`).
+    private var positions: (any LocationStore)?
+    /// The radius of the circles around the positions (metres).
+    private var circleRadius: Double = 50
+    private var isDating = false
+    private var datesAgain = false
+    /// What the positions could not be asked about (an error): not asked again until the data source changes.
+    private var undatable: Set<VisitDating.Request> = []
+    /// Reads a log that could not be read once the device is unlocked.
+    private var protectedDataObserver: NSObjectProtocol?
     /// Only data sources that record this device's positions celebrate captures.
     private var celebrates = false
     /// Sights of packages just added are checked without celebrations: they were
@@ -192,6 +214,11 @@ final class CaptureModel: ObservableObject {
         cityID = savedCity.flatMap { regions.contains($0) ? $0 : nil } ?? regions.first ?? "berlin" // not localized
         unreadablePackages = installed.unreadable
         SightCategory.hierarchy = library.categories
+        protectedDataObserver = NotificationCenter.default.addObserver(
+            forName: UIApplication.protectedDataDidBecomeAvailableNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.loadLogIfNeeded() }
+        }
     }
 
     // MARK: Sight packages
@@ -253,10 +280,16 @@ final class CaptureModel: ObservableObject {
 
     /// Checks sights and stations against where you have been: the radius layer
     /// (all time) of a data source, with circles of `circleRadius` metres around your positions.
-    func update(sourceID: String, recordsLocations: Bool, snapshots: [DiscoveredAreaSnapshot], circleRadius: Double) {
+    /// `positions`: the data source's positions, which date the visits.
+    func update(sourceID: String, recordsLocations: Bool, snapshots: [DiscoveredAreaSnapshot], circleRadius: Double,
+                positions: any LocationStore) {
         if sourceID != self.sourceID {
             switchSource(to: sourceID, recordsLocations: recordsLocations)
+        } else if !isLogLoaded {
+            loadLog()
         }
+        self.positions = positions
+        self.circleRadius = circleRadius
         nearbyTolerance = SightCapture.nearbyTolerance(circleRadius: circleRadius)
         pending = snapshots
         lastSnapshots = snapshots
@@ -280,11 +313,14 @@ final class CaptureModel: ObservableObject {
     /// Forgets the captures (and photos) of a data source whose discovered area was deleted.
     func reset(sourceID: String) {
         try? FileManager.default.removeItem(at: Self.photoDirectory(for: sourceID))
-        guard sourceID == self.sourceID else {
-            try? FileCaptureStore(directory: Self.directory, sourceID: sourceID).delete()
-            return
+        let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
+        let deleted = (try? store.delete()) != nil
+        guard sourceID == self.sourceID else { return }
+        logGeneration += 1
+        if deleted {
+            self.store = store
+            isLogLoaded = true
         }
-        try? store?.delete()
         log = CaptureLog()
         celebration = nil
         remembranceNotice = nil
@@ -295,18 +331,53 @@ final class CaptureModel: ObservableObject {
     private func switchSource(to sourceID: String, recordsLocations: Bool) {
         self.sourceID = sourceID
         celebrates = recordsLocations
-        let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
-        self.store = store
-        log = (try? store.load()) ?? CaptureLog()
-        if log.adoptAliases(library.aliases) { persist() }
+        positions = nil
+        undatable = []
         celebration = nil
         remembranceNotice = nil
         pending = nil
+        loadLog()
+        celebrateNext()
+    }
+
+    /// Reads the selected data source's log. One that cannot be decoded is moved aside
+    /// (kept, not written over) and a new one begun – the area discovers the sights again;
+    /// one that cannot be read now (or moved) stays as it is and is read again with the
+    /// next update. Returns whether the log is loaded.
+    @discardableResult
+    private func loadLog() -> Bool {
+        guard let sourceID else { return false }
+        let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
+        var loaded: CaptureLog?
+        do {
+            loaded = try store.load()
+        } catch is DecodingError {
+            if (try? store.moveAside()) != nil { loaded = CaptureLog() }
+        } catch {}
+        logGeneration += 1
+        guard let loaded else {
+            self.store = nil
+            log = CaptureLog()
+            isLogLoaded = false
+            return false
+        }
+        self.store = store
+        log = loaded
+        isLogLoaded = true
+        if log.adoptAliases(library.aliases) { persist() }
+        return true
+    }
+
+    /// Reads the log if it could not be read before, and checks the area with it.
+    private func loadLogIfNeeded() {
+        guard sourceID != nil, !isLogLoaded, loadLog() else { return }
+        pending = pending ?? lastSnapshots
+        evaluateIfIdle()
         celebrateNext()
     }
 
     private func evaluateIfIdle() {
-        guard !isEvaluating, let snapshots = pending, let sourceID else { return }
+        guard isLogLoaded, !isEvaluating, let snapshots = pending, let sourceID else { return }
         pending = nil
         isEvaluating = true
         let base = log
@@ -362,7 +433,42 @@ final class CaptureModel: ObservableObject {
                 }
                 self.celebrateNext()
             }
+            self.dateVisits()
             self.evaluateIfIdle()
+        }
+    }
+
+    /// Dates the discoveries, nearby marks and stations still dated by their area by the
+    /// positions kept (`VisitDating`), in the background, a few at a time.
+    private func dateVisits() {
+        guard isLogLoaded, let positions, let sourceID else { return }
+        guard !isDating else {
+            datesAgain = true
+            return
+        }
+        let requests = VisitDating.requests(in: log, sights: catalog.sights, stations: stations.stations,
+                                            circleRadius: circleRadius, nearbyTolerance: nearbyTolerance)
+            .filter { !undatable.contains($0) }
+        guard !requests.isEmpty else { return }
+        isDating = true
+        let generation = logGeneration
+        Task { [weak self] in
+            for start in stride(from: 0, to: requests.count, by: 40) {
+                let batch = Array(requests[start ..< min(start + 40, requests.count)])
+                let results = await Task.detached(priority: .utility) {
+                    await VisitDating.dates(of: batch, in: positions)
+                }.value
+                guard let self, self.sourceID == sourceID, self.logGeneration == generation else { break }
+                let answered = Set(results.map(\.0))
+                self.undatable.formUnion(batch.filter { !answered.contains($0) })
+                if VisitDating.apply(results, to: &self.log) { self.persist() }
+            }
+            guard let self else { return }
+            self.isDating = false
+            if self.datesAgain {
+                self.datesAgain = false
+                self.dateVisits()
+            }
         }
     }
 
@@ -650,7 +756,7 @@ final class CaptureModel: ObservableObject {
 
     /// A data source's capture log: the selected one's from memory, others' from their file.
     func log(for sourceID: String) -> CaptureLog? {
-        if sourceID == self.sourceID { return log }
+        if sourceID == self.sourceID, isLogLoaded { return log }
         return try? FileCaptureStore(directory: Self.directory, sourceID: sourceID).load()
     }
 
@@ -664,9 +770,13 @@ final class CaptureModel: ObservableObject {
     /// Takes over an imported capture log for a data source (after `restorePhotos`).
     func adopt(_ imported: CaptureLog?, sourceID: String) {
         let restored = imported ?? CaptureLog()
-        try? FileCaptureStore(directory: Self.directory, sourceID: sourceID).save(restored)
+        let store = FileCaptureStore(directory: Self.directory, sourceID: sourceID)
+        try? store.save(restored)
         thumbnails.removeAllObjects()
         guard sourceID == self.sourceID else { return }
+        logGeneration += 1
+        self.store = store
+        isLogLoaded = true
         log = restored
         celebration = nil
         remembranceNotice = nil
@@ -734,6 +844,8 @@ final class CaptureModel: ObservableObject {
     func saveCapture(_ image: UIImage, of sight: Sight, at location: CLLocation?, fromCamera: Bool = true,
                      fromAfar: CLLocationDistance? = nil) throws -> Celebration? {
         guard let sourceID else { return nil }
+        // Not into a log that could not be read: it would be written over.
+        guard isLogLoaded || loadLog() else { throw CocoaError(.fileReadNoPermission) }
         let directory = Self.photoDirectory(for: sourceID)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         let now = Date()

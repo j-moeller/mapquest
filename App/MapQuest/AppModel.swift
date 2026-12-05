@@ -1193,7 +1193,7 @@ final class AppModel: ObservableObject {
         if let captures = recordingCaptures {
             if isInBackground, let radius = engines[.radius] {
                 captures.update(sourceID: profile.id, recordsLocations: profile.recordsLocations,
-                                snapshots: [await radius.snapshot()], circleRadius: circleModel.radius)
+                                snapshots: [await radius.snapshot()], circleRadius: circleModel.radius, positions: store)
             }
             let sights = Self.sights(of: DateInterval(start: session.start, end: max(Date(), session.start)),
                                      others: recordings.log.intervals, in: captures)
@@ -1281,7 +1281,8 @@ final class AppModel: ObservableObject {
             let now = await engine.snapshot().totalAreaSquareMeters
             recording.uncovered[engine.layer.rawValue] = max(0, now - before)
         }
-        if captures.sourceID == profile.id {
+        // Not from a log that could not be read: its events would be missing.
+        if captures.sourceID == profile.id, captures.isLogLoaded {
             let others = recordings.log.intervals
             recording.attribute(captures.log, achievements: Self.completedAchievements(captures, recordings: others + [recording.interval]),
                                 others: others)
@@ -1334,7 +1335,8 @@ final class AppModel: ObservableObject {
 
     /// Brings what the capture log says happened in the recordings up to date.
     func attributeRecordings(_ captures: CaptureModel) {
-        guard captures.sourceID == profile.id, recordings.sourceID == profile.id else { return }
+        // The events are worked out anew from the log: not from one that could not be read.
+        guard captures.sourceID == profile.id, captures.isLogLoaded, recordings.sourceID == profile.id else { return }
         // The recording under way counts as one: what it noticed is not dated into others.
         let running = recordingSession.flatMap { session in
             session.sourceID == profile.id ? DateInterval(start: session.start, end: max(Date(), session.start)) : nil

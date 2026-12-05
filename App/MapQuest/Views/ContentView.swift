@@ -205,7 +205,7 @@ extension ContentView {
     private func updateCaptures() {
         captures.update(
             sourceID: model.profile.id, recordsLocations: model.profile.recordsLocations,
-            snapshots: [model.state(.radius).snapshot], circleRadius: model.circleModel.radius
+            snapshots: [model.state(.radius).snapshot], circleRadius: model.circleModel.radius, positions: model.store
         )
     }
 }
