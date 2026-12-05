@@ -51,6 +51,14 @@ struct RecordingAreaView: View {
                     .accessibilityLabel(tr("Close"))
                 }
                 Spacer()
+                // Credit for the base map, as on the main map.
+                Text(BaseMapStyle.attribution)
+                    .font(.system(size: 9))
+                    .foregroundStyle(.secondary)
+                    .padding(.horizontal, 5)
+                    .padding(.vertical, 2)
+                    .background(.regularMaterial, in: Capsule())
+                    .frame(maxWidth: .infinity, alignment: .trailing)
                 figures(layer: layer)
             }
             .padding()
