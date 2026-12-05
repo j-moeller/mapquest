@@ -396,6 +396,19 @@ it.
   rule would bump `CaptureLog.currentVersion` (logs of an older rule are
   discarded – photos included – and the sights checked again). *Debug › Reset
   captured sights* starts afresh on demand.
+* **Capturing from afar**: a sight you cannot get closer to – behind a fence,
+  on private ground, across water – can be captured from where you are once you
+  are within 100 m of where it would be discovered
+  (`SightCapture.fromAfarReach`, beyond `Sight.captureTolerance`; e.g. 100 m
+  from a small sight, 230 m from the centre of a 180 m wood), with a current
+  position accurate to 50 m (`fromAfarAccuracy`). The locked entry then offers
+  *Capture it from here* (`CaptureModel.fromAfarDistance(to:from:)`); within
+  300 m it says how close that is, or that the position is not accurate enough
+  yet. The camera opens, and the photo discovers the sight and captures it at
+  once (`CaptureLog.captureFromAfar`): the record keeps how far away you were
+  (`CaptureRecord.fromAfar`, shown in the entry), the capture animation plays,
+  not the discovery's. Cancelled, nothing changes. Places of remembrance are
+  not captured, from afar neither.
 * **Places of remembrance** (`Sight.isPlaceOfRemembrance`: the categories
   memorial and cemetery – memorials, memorial sites such as the Topographie des
   Terrors, the Stasimuseum or the Museum Karlshorst, and cemeteries; 18 in

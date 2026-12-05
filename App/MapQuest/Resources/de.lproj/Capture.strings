@@ -90,9 +90,15 @@
 "Drag, pinch, turn and tilt" = "Ziehen, zoomen, drehen, neigen";
 "Undiscovered {0}" = "Unentdeckt: {0}";
 "Discovered {0}" = "Entdeckt am {0}";
+"Captured from {0} away: you could not get closer." = "Aus {0} Entfernung eingefangen: Näher kamst du nicht heran.";
 "No entry for this sight yet." = "Noch kein Eintrag zu dieser Sehenswürdigkeit.";
 "No entry for this place yet." = "Noch kein Eintrag zu diesem Ort.";
 "This entry is locked." = "Dieser Eintrag ist noch gesperrt.";
+"Can't get any closer?" = "Näher kommst du nicht heran?";
+"You are {0} away. If the way is blocked – a fence, private ground, water – photograph it from here: the photo discovers and captures it." = "Du bist {0} entfernt. Wenn der Weg versperrt ist – ein Zaun, Privatgrund, Wasser –, fotografiere sie von hier: Das Foto entdeckt sie und fängt sie ein.";
+"Capture it from here" = "Von hier einfangen";
+"Your position is not accurate enough to capture it from here (±{0}); wait a moment." = "Dein Standort ist noch zu ungenau, um sie von hier einzufangen (±{0}); warte einen Moment.";
+"Can't get any closer? Within about {0} of it, you can capture it from where you are." = "Näher kommst du nicht heran? Im Umkreis von etwa {0} kannst du sie von dort einfangen, wo du stehst.";
 "Go there to discover it: once the circles of the radius view cover the sight, it appears on your map and its entry opens here – with when it was built and by whom, who ruled {0} then, and the history of the place. Then photograph it from where you can see it to capture it." = "Geh hin, um sie zu entdecken: Sobald die Kreise der Radius-Ebene sie abdecken, erscheint sie auf deiner Karte und ihr Eintrag öffnet sich hier – mit Baujahr und Baumeister, wer damals in {0} regierte, und der Geschichte des Ortes. Dann fotografiere sie von dort, wo du sie siehst, um sie einzufangen.";
 "History" = "Geschichte";
 "Read more" = "Weiterlesen";

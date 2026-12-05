@@ -312,6 +312,56 @@ final class SightInfoTests: XCTestCase {
         encoder.dateEncodingStrategy = .iso8601
         XCTAssertEqual(try decoder.decode(CaptureLog.self, from: encoder.encode(log)), log)
     }
+
+    /// A sight you cannot get closer to (a fence, private ground, water): within about
+    /// 100 m of where it is discovered, a photo from where you are discovers and captures it.
+    func testCapturingASightYouCannotGetCloserTo() throws {
+        let hut = Sight(id: "hut", name: "Hut", category: .landmark, latitude: 52.3311, longitude: 10.2918, radius: 30)
+        let wood = Sight(id: "wood", name: "Wood", category: .park, latitude: 52.3371, longitude: 10.2882, radius: 180)
+        let memorial = Sight(id: "memorial", name: "Memorial", category: .memorial, latitude: 52.34, longitude: 10.29)
+        XCTAssertEqual(SightCapture.fromAfarDistance(of: hut), 100)
+        XCTAssertEqual(SightCapture.fromAfarDistance(of: wood), 230, "from the edge of where a large place is discovered")
+        XCTAssertTrue(SightCapture.canCaptureFromAfar(hut, distance: 80, accuracy: 10))
+        XCTAssertFalse(SightCapture.canCaptureFromAfar(hut, distance: 120, accuracy: 10), "too far")
+        XCTAssertFalse(SightCapture.canCaptureFromAfar(hut, distance: 80, accuracy: 80), "the position is not accurate enough")
+        XCTAssertFalse(SightCapture.canCaptureFromAfar(hut, distance: 80, accuracy: -1), "no position")
+        XCTAssertTrue(SightCapture.canCaptureFromAfar(wood, distance: 220, accuracy: 30))
+        XCTAssertFalse(SightCapture.canCaptureFromAfar(memorial, distance: 10, accuracy: 5), "places of remembrance are not captured")
+
+        // Only nearby (a question mark): the photo discovers it, quietly, and captures it.
+        let date = Date(timeIntervalSince1970: 1_800_000_000)
+        var log = CaptureLog()
+        log.nearby["hut"] = date - 600
+        XCTAssertTrue(log.isNearby("hut"))
+        let photo = TakenPhoto(sightID: "hut", takenAt: date, latitude: 52.3318, longitude: 10.2918, fileName: "hut-1.jpg")
+        XCTAssertTrue(log.captureFromAfar(photo, distance: 78.4, now: date + 1), "the first photo captures it")
+        XCTAssertTrue(log.isDiscovered("hut"))
+        XCTAssertTrue(log.isCaptured("hut"))
+        XCTAssertFalse(log.isNearby("hut"))
+        XCTAssertEqual(log.records["hut"]?.capturedAt, date)
+        XCTAssertEqual(log.records["hut"]?.fromAfar, 78)
+        XCTAssertEqual(log.uncelebrated, [], "celebrated with the capture, not as a discovery of its own")
+        XCTAssertEqual(log.captureDates["hut"], date, "it counts for achievements")
+
+        // A sight discovered before keeps its discovery.
+        let before = CaptureRecord(sightID: "wood", capturedAt: date - 86_400, recordedAt: date - 86_400, celebrated: true)
+        log.records["wood"] = before
+        log.captureFromAfar(TakenPhoto(sightID: "wood", takenAt: date, fileName: "wood-1.jpg"), distance: 200)
+        XCTAssertEqual(log.records["wood"], before)
+        XCTAssertTrue(log.isCaptured("wood"))
+
+        // Going back to the radius layer's rule does not undo it, and it survives a round trip.
+        SightCapture.forgetUnreached(&log, sights: [hut, wood], snapshots: [])
+        XCTAssertTrue(log.isDiscovered("hut"))
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        XCTAssertEqual(try decoder.decode(CaptureLog.self, from: encoder.encode(log)), log)
+        // Older records have no `fromAfar`.
+        let old = #"{"sightID":"a","capturedAt":"2026-11-10T10:00:00Z","recordedAt":"2026-11-10T10:00:00Z","celebrated":true}"#
+        XCTAssertNil(try decoder.decode(CaptureRecord.self, from: Data(old.utf8)).fromAfar)
+    }
 }
 
 final class SightHistoryTests: XCTestCase {

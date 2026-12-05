@@ -11,12 +11,16 @@ public struct CaptureRecord: Codable, Hashable, Sendable {
     public var recordedAt: Date
     /// Whether the capture has been celebrated (animation shown or skipped).
     public var celebrated: Bool
+    /// A sight you could not get closer to, captured from where you were
+    /// (`SightCapture.fromAfarReach`): how far away that was, in metres.
+    public var fromAfar: Double?
 
-    public init(sightID: String, capturedAt: Date, recordedAt: Date, celebrated: Bool) {
+    public init(sightID: String, capturedAt: Date, recordedAt: Date, celebrated: Bool, fromAfar: Double? = nil) {
         self.sightID = sightID
         self.capturedAt = capturedAt
         self.recordedAt = recordedAt
         self.celebrated = celebrated
+        self.fromAfar = fromAfar
     }
 }
 
@@ -134,6 +138,19 @@ public struct CaptureLog: Codable, Equatable, Sendable {
             latitude: photo.latitude, longitude: photo.longitude, fileName: photo.fileName
         )
         return first
+    }
+
+    /// Captures a sight you could not get closer to with a photo taken `distance` metres
+    /// away (`SightCapture.canCaptureFromAfar`): the photo discovers it – unless it was
+    /// discovered already – and captures it. Returns whether it was the sight's first photo.
+    @discardableResult
+    public mutating func captureFromAfar(_ photo: TakenPhoto, distance: Double, now: Date = Date()) -> Bool {
+        if records[photo.sightID] == nil {
+            // Celebrated with the capture, not as a discovery of its own.
+            records[photo.sightID] = CaptureRecord(sightID: photo.sightID, capturedAt: photo.takenAt, recordedAt: now,
+                                                   celebrated: true, fromAfar: distance.rounded())
+        }
+        return addPhoto(photo)
     }
 
     /// Removes a photo from the album. The sight stays captured (a capture is kept
@@ -267,6 +284,24 @@ public struct LineOfSightView: Sendable {
 public enum SightCapture {
     /// How close (metres) your positions must come for a sight to be marked as nearby.
     public static let nearbyDistance: Double = 300
+
+    /// How far beyond where it is discovered (`Sight.captureTolerance`) a sight you
+    /// cannot get closer to – behind a fence, on private ground, across water – may be
+    /// captured from: photographing it from there discovers and captures it.
+    public static let fromAfarReach: Double = 100
+    /// How accurate (metres) your position must be for that.
+    public static let fromAfarAccuracy: Double = 50
+
+    /// How far from its position a sight may be captured from afar.
+    public static func fromAfarDistance(of sight: Sight) -> Double {
+        sight.captureTolerance + fromAfarReach
+    }
+
+    /// Whether a sight `distance` metres away (your position accurate to `accuracy`
+    /// metres) may be captured from where you are. Places of remembrance are not captured.
+    public static func canCaptureFromAfar(_ sight: Sight, distance: Double, accuracy: Double) -> Bool {
+        !sight.isPlaceOfRemembrance && (0...fromAfarAccuracy).contains(accuracy) && distance <= fromAfarDistance(of: sight)
+    }
 
     /// How far from a sight the radius layer – circles of `circleRadius` around your
     /// positions – may end for the sight to be nearby.

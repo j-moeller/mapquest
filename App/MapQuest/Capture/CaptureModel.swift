@@ -697,6 +697,18 @@ final class CaptureModel: ObservableObject {
         return meters <= sight.radius + Self.photoReach
     }
 
+    /// Whether this data source captures sights (it records this device's positions).
+    var takesCaptures: Bool { celebrates }
+
+    /// How far away an undiscovered sight is, if you may capture it from where you are because
+    /// you cannot get closer (`SightCapture.canCaptureFromAfar`: within about 100 m), else `nil`.
+    func fromAfarDistance(to sight: Sight, from location: CLLocation?) -> CLLocationDistance? {
+        guard celebrates, !sight.isPlaceOfRemembrance, !log.isDiscovered(sight.id) else { return nil }
+        guard let location, let meters = distance(to: sight, from: location) else { return photosAnywhere ? 0 : nil }
+        if photosAnywhere { return meters }
+        return SightCapture.canCaptureFromAfar(sight, distance: meters, accuracy: location.horizontalAccuracy) ? meters : nil
+    }
+
     /// A view counts for the camera while you are still near where it was seen from (25 m, two minutes).
     static func isCurrent(_ view: LineOfSightView, at location: CLLocation) -> Bool {
         guard location.horizontalAccuracy >= 0, location.timestamp.timeIntervalSince(view.sample.timestamp) < 120 else { return false }
@@ -707,8 +719,11 @@ final class CaptureModel: ObservableObject {
     /// Keeps a photo of a sight – every photo is kept; the first captures the sight –
     /// and, when switched on in the menu, saves it to the Photos app as well (camera
     /// photos only: one picked from the library is there already).
+    /// `fromAfar`: the photo of a sight you could not get closer to, taken that many metres
+    /// away – it discovers the sight as well (`fromAfarDistance(to:from:)`).
     /// Returns the celebration of a first capture, with the achievements it completes.
-    func saveCapture(_ image: UIImage, of sight: Sight, at location: CLLocation?, fromCamera: Bool = true) throws -> Celebration? {
+    func saveCapture(_ image: UIImage, of sight: Sight, at location: CLLocation?, fromCamera: Bool = true,
+                     fromAfar: CLLocationDistance? = nil) throws -> Celebration? {
         guard let sourceID else { return nil }
         let directory = Self.photoDirectory(for: sourceID)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
@@ -720,10 +735,11 @@ final class CaptureModel: ObservableObject {
             throw CocoaError(.fileWriteUnknown)
         }
         try data.write(to: directory.appendingPathComponent(fileName), options: .atomic)
-        let first = log.addPhoto(TakenPhoto(
+        let photo = TakenPhoto(
             sightID: sight.id, takenAt: now,
             latitude: location?.coordinate.latitude, longitude: location?.coordinate.longitude, fileName: fileName
-        ))
+        )
+        let first = fromAfar.map { log.captureFromAfar(photo, distance: $0, now: now) } ?? log.addPhoto(photo)
         persist()
         if fromCamera && Self.savesToPhotos {
             PhotoLibrary.save(image, location: location, date: now)

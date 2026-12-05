@@ -23,6 +23,9 @@ struct SightEntryView: View {
     @State private var showsCamera = false
     /// The source the camera sheet was opened with (kept while it is open).
     @State private var pickerSource: UIImagePickerController.SourceType = .camera
+    /// The camera was opened to capture the sight from where you are, this many metres away:
+    /// you could not get closer (`CaptureModel.fromAfarDistance(to:from:)`).
+    @State private var cameraFromAfar: CLLocationDistance?
     /// The capture animation, over the entry, after a first photo.
     @State private var celebration: Celebration?
     @State private var saveError: String?
@@ -100,18 +103,29 @@ struct SightEntryView: View {
     private func openCamera() {
         guard let source = cameraSource else { return }
         pickerSource = source
+        cameraFromAfar = nil
+        showsCamera = true
+    }
+
+    /// Opens the camera for a sight you cannot get closer to: the photo discovers and captures it.
+    private func openCameraFromAfar(_ meters: CLLocationDistance) {
+        guard let source = CameraPicker.source(allowingLibrary: captures.photosAnywhere) else { return }
+        pickerSource = source
+        cameraFromAfar = meters
         showsCamera = true
     }
 
     /// Keeps the photo: the first captures the sight (the animation plays), later ones join its photos.
     private func save(_ image: UIImage) {
         do {
-            if let shown = try captures.saveCapture(image, of: sight, at: tracker.currentLocation, fromCamera: pickerSource == .camera) {
+            if let shown = try captures.saveCapture(image, of: sight, at: tracker.currentLocation, fromCamera: pickerSource == .camera,
+                                                    fromAfar: cameraFromAfar) {
                 celebration = shown
             }
         } catch {
             saveError = error.localizedDescription
         }
+        cameraFromAfar = nil
     }
 
     /// The photo capture: your photos once captured, else how to capture it.
@@ -289,6 +303,11 @@ struct SightEntryView: View {
             Label(tr("Discovered {0}", Formatters.date(record.capturedAt, .long)), systemImage: "checkmark.seal.fill")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(.orange)
+            if let meters = record.fromAfar {
+                Label(tr("Captured from {0} away: you could not get closer.", Formatters.away(meters)), systemImage: "binoculars.fill")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
             captureCard
             if let info {
                 ForEach(Array(info.paragraphs.enumerated()), id: \.offset) { _, paragraph in
@@ -373,10 +392,57 @@ struct SightEntryView: View {
                 Label(tr("{0} away", Formatters.away(meters)), systemImage: "location.fill")
                     .font(.subheadline)
             }
+            fromAfarCard
             SightAchievements(sight: sight)
             actions
         }
         .padding(.horizontal)
+    }
+
+    /// A sight you cannot get closer to – behind a fence, on private ground, across water:
+    /// within about 100 m of it, photographing it from where you are discovers and captures it.
+    @ViewBuilder
+    private var fromAfarCard: some View {
+        let location = tracker.currentLocation
+        if let meters = captures.fromAfarDistance(to: sight, from: location) {
+            let camera = CameraPicker.source(allowingLibrary: captures.photosAnywhere)
+            VStack(alignment: .leading, spacing: 8) {
+                Label(tr("Can't get any closer?"), systemImage: "binoculars.fill")
+                    .font(.headline)
+                    .foregroundStyle(Color.orange)
+                Text(camera == nil
+                     ? tr("This device has no camera.")
+                     : tr("You are {0} away. If the way is blocked – a fence, private ground, water – photograph it from here: the photo discovers and captures it.",
+                          Formatters.away(meters)))
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                Button {
+                    openCameraFromAfar(meters)
+                } label: {
+                    Label(tr("Capture it from here"), systemImage: "camera.fill")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(.orange)
+                .disabled(camera == nil)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+        } else if captures.takesCaptures, !isRemembrance, let location, let meters = captures.distance(to: sight, from: location),
+                  meters <= SightCapture.nearbyDistance {
+            let reach = SightCapture.fromAfarDistance(of: sight)
+            Label(meters <= reach
+                  ? tr("Your position is not accurate enough to capture it from here (±{0}); wait a moment.",
+                       Formatters.distance(location.horizontalAccuracy))
+                  : tr("Can't get any closer? Within about {0} of it, you can capture it from where you are.",
+                       Formatters.distance(reach)),
+                  systemImage: "binoculars")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
     }
 
     /// The history of the place: the first two paragraphs, the rest on request.
