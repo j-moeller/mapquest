@@ -1,3 +1,4 @@
+import ActivityKit
 import Combine
 import CoreLocation
 import Foundation
@@ -116,6 +117,14 @@ final class AppModel: ObservableObject {
     @Published private(set) var recordingSession = RecordingSession.load()
     /// The summary of the recording just ended, until it is tapped away.
     @Published var recordingSummary: RecordingSummary?
+    /// The recording on the lock screen and in the Dynamic Island while it runs.
+    let recordingActivity = RecordingActivityController()
+    /// The sights, for the recording's figures (given by `recordingChanged`).
+    private weak var recordingCaptures: CaptureModel?
+    /// The distance walked since the recording started, fix by fix (`nil`: to be read from the track).
+    private var sessionWalk: TrackStatistics.WalkTracer?
+    /// The time of the last fix it took.
+    private var sessionWalkTime: Int64?
     /// Whether the layers of the selected data source have been loaded once.
     private var hasLoaded = false
     /// What the last evaluated position revealed, shown when `debug.showsEvaluation` is on.
@@ -264,6 +273,7 @@ final class AppModel: ObservableObject {
             for await sample in samples {
                 guard let self else { return }
                 await self.process(sample)
+                await self.refreshRecordingActivity(force: false)
             }
         }
         // Buildings are downloaded only around the cities with bundled 3D data (elsewhere:
@@ -487,6 +497,8 @@ final class AppModel: ObservableObject {
             return
         }
         publishTrackSummary(force: true)
+        // The lock screen recording can only start in the foreground (e.g. after a relaunch in the background).
+        Task { [weak self] in await self?.refreshRecordingActivity(force: true) }
         let deferred = deferredLayerChanges
         deferredLayerChanges = [:]
         Task { [weak self] in
@@ -770,7 +782,9 @@ final class AppModel: ObservableObject {
 
     private func appendToTrack(_ sample: LocationSample) async {
         do {
-            if try await trackWriter.append(TrackPoint(sample)) {
+            let point = TrackPoint(sample)
+            if try await trackWriter.append(point) {
+                addToSessionWalk(point)
                 liveTrackSummary.pointCount += 1
                 liveTrackSummary.last = sample.timestamp
                 if liveTrackSummary.first == nil { liveTrackSummary.first = sample.timestamp }
@@ -1122,16 +1136,91 @@ final class AppModel: ObservableObject {
     /// Follows the record button (and every other switch of tracking): starting
     /// begins a session, stopping ends it with a summary.
     func recordingChanged(isOn: Bool, captures: CaptureModel) async {
+        recordingCaptures = captures
         if isOn {
-            guard recordingSession == nil, profile.recordsLocations else { return }
-            recordingSession = RecordingSession(start: Date(), sourceID: profile.id, areaAtStart: hasLoaded ? currentAreas() : nil)
-            RecordingSession.save(recordingSession)
+            if recordingSession == nil {
+                guard profile.recordsLocations else { return }
+                recordingSession = RecordingSession(start: Date(), sourceID: profile.id, areaAtStart: hasLoaded ? currentAreas() : nil)
+                RecordingSession.save(recordingSession)
+            }
+            // New, or still under way after a relaunch: on the lock screen, the distance from the track.
+            sessionWalk = nil
+            await refreshRecordingActivity(force: true)
         } else {
+            recordingActivity.end()
+            sessionWalk = nil
             guard let session = recordingSession else { return }
             recordingSession = nil
             RecordingSession.save(nil)
             await summarize(session, captures: captures)
         }
+    }
+
+    /// Works out the recording's figures for the lock screen – at most every
+    /// `RecordingActivityController.interval` unless `force`d – and shows them. In the
+    /// background (the screen locked) the map does not follow, and the sights not with it:
+    /// they are checked here, so that the sights found count there too.
+    func refreshRecordingActivity(force: Bool) async {
+        guard let session = recordingSession, session.sourceID == profile.id, force || recordingActivity.isDue,
+              ActivityAuthorizationInfo().areActivitiesEnabled else { return }
+        if sessionWalk == nil {
+            await readSessionWalk(session)
+        }
+        let layer = selectedLayer
+        let area = await engines[layer]?.snapshot().totalAreaSquareMeters ?? state(layer).discoveredSquareMeters
+        let uncovered = max(0, area - (session.areaAtStart?[layer.rawValue] ?? area))
+        var found = 0, captured = 0
+        if let captures = recordingCaptures {
+            if isInBackground, let radius = engines[.radius] {
+                captures.update(sourceID: profile.id, recordsLocations: profile.recordsLocations,
+                                snapshots: [await radius.snapshot()], circleRadius: circleModel.radius)
+            }
+            let sights = Self.sights(of: session, until: Date(), in: captures)
+            found = sights.found
+            captured = sights.captured.count
+        }
+        guard recordingSession == session else { return } // stopped meanwhile
+        recordingActivity.show(
+            start: session.start,
+            labels: RecordingActivityAttributes.Labels(
+                title: tr("Recording"), walked: tr("Walked"), uncovered: tr("Area uncovered"),
+                found: tr("Sights found"), captured: tr("Sights captured"), stale: tr("No new positions for a while")
+            ),
+            state: RecordingActivityAttributes.ContentState(
+                walked: Formatters.distance(sessionWalk?.meters ?? 0), uncovered: Formatters.area(uncovered),
+                sightsFound: found, sightsCaptured: captured
+            ),
+            canStart: !isInBackground
+        )
+    }
+
+    /// The distance walked so far in the recording, from the track (when it starts, or after a relaunch).
+    private func readSessionWalk(_ session: RecordingSession) async {
+        try? await trackWriter.flush()
+        let points = (try? await store.trackPoints(in: DateInterval(start: session.start, end: max(Date(), session.start)))) ?? []
+        var walk = TrackStatistics.WalkTracer()
+        for point in points { walk.add(point) }
+        sessionWalk = walk
+        sessionWalkTime = points.last?.time
+    }
+
+    /// A new fix of the track: the recording's distance walked goes on with it.
+    private func addToSessionWalk(_ point: TrackPoint) {
+        guard let session = recordingSession, var walk = sessionWalk, point.timestamp >= session.start,
+              point.time > sessionWalkTime ?? .min else { return }
+        walk.add(point)
+        sessionWalk = walk
+        sessionWalkTime = point.time
+    }
+
+    /// The sights discovered (places of remembrance aside) and captured during a recording.
+    private static func sights(of session: RecordingSession, until end: Date, in captures: CaptureModel) -> (found: Int, captured: Set<String>) {
+        let log = captures.log
+        let during = { (date: Date) in date >= session.start && date <= end }
+        let isGame = { (id: String) in !(captures.catalog[id]?.isPlaceOfRemembrance ?? true) }
+        let found = log.records.values.filter { during($0.recordedAt) && isGame($0.sightID) }.count
+        let captured = Set(log.photos.values.filter { during($0.capturedAt) }.map(\.sightID))
+        return (found, captured)
     }
 
     /// The discovered area of every layer now (m²).
@@ -1158,9 +1247,7 @@ final class AppModel: ObservableObject {
         let uncovered = max(0, now - (session.areaAtStart?[layer.rawValue] ?? now))
         let log = captures.log
         let during = { (date: Date) in date >= session.start && date <= end }
-        let isGame = { (id: String) in !(captures.catalog[id]?.isPlaceOfRemembrance ?? true) }
-        let found = log.records.values.filter { during($0.recordedAt) && isGame($0.sightID) }.count
-        let capturedIDs = Set(log.photos.values.filter { during($0.capturedAt) }.map(\.sightID))
+        let (found, capturedIDs) = Self.sights(of: session, until: end, in: captures)
         // One photo per sight, the newest; sights captured now first.
         let newestPerSight = Dictionary(grouping: log.album.filter { during($0.takenAt) }, by: \.sightID)
             .compactMap { $0.value.max { $0.takenAt < $1.takenAt } }

@@ -58,6 +58,8 @@
 	<string>MapQuest lifts the fog of war where you go. Your position is used to reveal the parts of the map you visit and is stored only on this iPhone.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>Allow MapQuest to keep discovering the map while it is in the background, so places you pass are revealed even when the app is closed. Positions are stored only on this iPhone.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>location</string>

@@ -25,6 +25,8 @@ targets:
       Release: App/Config/MapQuest.xcconfig
     sources:
       - path: App/MapQuest
+      # Shared with the widget extension (the Live Activity's data).
+      - path: App/Shared
     # Location simulation for the iOS Simulator (Product › Scheme › Edit Scheme › Run › Options).
     fileGroups:
       - App/Simulation
@@ -34,6 +36,8 @@ targets:
           - MapQuestCore
           - MapQuestSQLite
           - MapQuestRemote
+      - target: MapQuestWidgets
+        embed: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(MQ_BUNDLE_ID_PREFIX).MapQuest
@@ -47,6 +51,29 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         CODE_SIGN_STYLE: Automatic
         ENABLE_PREVIEWS: YES
+  # The recording on the lock screen and in the Dynamic Island (a Live Activity,
+  # docs/02-architecture.md "Recording on the lock screen").
+  MapQuestWidgets:
+    type: app-extension
+    platform: iOS
+    configFiles:
+      Debug: App/Config/MapQuest.xcconfig
+      Release: App/Config/MapQuest.xcconfig
+    sources:
+      - path: App/MapQuestWidgets
+      - path: App/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MQ_BUNDLE_ID_PREFIX).MapQuest.Widgets
+        PRODUCT_NAME: MapQuestWidgets
+        INFOPLIST_FILE: App/MapQuestWidgets/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
   MapQuestUITests:
     type: bundle.ui-testing
     platform: iOS

@@ -92,7 +92,10 @@ simulator. `Tools/screenshots/make_screenshots.sh` makes them again.
   record symbol) and, while recording, shows a stop square with the time so far.
   Stopping a recording of at least two minutes shows what it brought – distance
   walked, area uncovered (the layer on the map), sights found and captured, and
-  up to three of the photos taken – until you tap anywhere.
+  up to three of the photos taken – until you tap anywhere. While recording,
+  the lock screen (and the Dynamic Island) shows the time recorded, distance
+  walked, area uncovered and sights found and captured so far – a Live
+  Activity that keeps counting with the phone locked.
 * **The menu**: *Map view* (2D map or 3D scene, fog of war or heatmap,
   *Radius / Line of sight*, *All time / Day / Week / Month / Year* with ‹ ›
   to step through periods and *Show today*, the map style), *Map icons* (show

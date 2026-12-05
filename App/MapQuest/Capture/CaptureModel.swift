@@ -139,6 +139,11 @@ final class CaptureModel: ObservableObject {
     @Published var showsList = false {
         didSet { if !showsList { celebrateNext() } }
     }
+    /// Whether the app is in the background. Sights can be discovered there – while recording,
+    /// for the lock screen's figures – and are celebrated once the app is back.
+    var isInBackground = false {
+        didSet { if !isInBackground { celebrateNext() } }
+    }
     /// The sight whose entry is shown (from the map or the capture animation).
     @Published var entry: Sight? {
         didSet { if entry == nil { celebrateNext() } }
@@ -382,7 +387,7 @@ final class CaptureModel: ObservableObject {
     /// (e.g. the first check of discoveries made before).
     private func celebrateNext() {
         // Not behind the list or an entry: after they close.
-        guard celebration == nil, remembranceNotice == nil, celebrates, entry == nil, !showsList else { return }
+        guard celebration == nil, remembranceNotice == nil, celebrates, entry == nil, !showsList, !isInBackground else { return }
         // Places of remembrance are not celebrated: a quiet note, all of them at once.
         let remembered = log.uncelebrated.filter { catalog[$0.sightID]?.isPlaceOfRemembrance ?? false }
         if !remembered.isEmpty {

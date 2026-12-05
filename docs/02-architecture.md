@@ -238,6 +238,34 @@ growth of the discovered area of the layer shown, sights discovered meanwhile
 photographed meanwhile, and up to three photos taken meanwhile – one per sight,
 those that captured a sight first.
 
+### Recording on the lock screen
+
+While recording, the same figures are on the lock screen and in the Dynamic
+Island: a Live Activity (`RecordingActivityAttributes` in `App/Shared`, shared by
+the app and the widget extension `App/MapQuestWidgets`, target
+`MapQuestWidgets`). The lock screen shows a red dot, *Recording*, the time
+recorded (it runs by itself, `Text(_:style: .timer)`), and the distance walked,
+area uncovered, sights found and sights captured; the Dynamic Island shows the
+walker and the time, expanded all five. A tap opens the app.
+
+`RecordingActivityController` starts it with the session (only in the foreground,
+as iOS requires; after a relaunch in the background, once the app comes back),
+takes over the one still shown when the app was quit during a recording, and
+ends it – and any left over – when recording stops. `AppModel.refreshRecordingActivity`
+works the figures out after a fix at most every 15 s and sends them when they
+changed (unchanged, every 5 minutes): the distance fix by fix
+(`TrackStatistics.WalkTracer`, read from the track when the session starts or
+the app relaunches – the same as the summary's), the area from the layer's
+engine (in the background the map is not updated), and the sights from the
+capture log. In the background the sights are checked against the radius
+layer's engine there too, so that sights found while the phone is locked count
+at once; their celebrations wait until the app is back
+(`CaptureModel.isInBackground`). The app writes all texts in its own language:
+the extension does not know the language chosen in the app. Without an update
+for 10 minutes (no positions, or the app was closed) the lock screen says so
+(`staleDate`). Live Activities can be switched off for the app in the iOS
+Settings; the recording goes on without them.
+
 ### Export and import
 
 *Menu › Export and import* writes everything of the selected data source into

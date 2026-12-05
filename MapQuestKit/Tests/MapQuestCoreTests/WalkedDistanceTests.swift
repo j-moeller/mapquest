@@ -26,6 +26,20 @@ final class WalkedDistanceTests: XCTestCase {
         XCTAssertEqual(TrackStatistics.walkedMeters(walk), 840, accuracy: 50)
     }
 
+    /// A recording's distance on the lock screen grows fix by fix: the same as the whole track at once.
+    func testFixByFixAsTheWholeTrack() {
+        let walk = (0...300).map { fix(Double($0), east: Double($0) * 1.3 + noise(2), north: noise(2)) }
+        var tracer = TrackStatistics.WalkTracer()
+        for (index, point) in walk.enumerated() {
+            tracer.add(point)
+            if index == 150 {
+                XCTAssertEqual(tracer.meters, TrackStatistics.walkedMeters(Array(walk.prefix(151))), accuracy: 0.001)
+            }
+        }
+        XCTAssertEqual(tracer.meters, TrackStatistics.walkedMeters(walk), accuracy: 0.001)
+        XCTAssertGreaterThan(tracer.meters, 300)
+    }
+
     func testStandingStillAddsNothing() {
         // Ten minutes in one place, ±3 m of jitter around a position drifting 10 m.
         let still = (0...600).map { second -> TrackPoint in

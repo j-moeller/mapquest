@@ -1,7 +1,8 @@
 // Copy to App/Config/Local.xcconfig (git-ignored) and fill in.
 // `xcodegen generate` leaves these settings alone.
 
-// A reverse domain you own, e.g. de.yourname (bundle ID: de.yourname.MapQuest).
+// A reverse domain you own, e.g. de.yourname (bundle IDs: de.yourname.MapQuest and,
+// for the lock screen recording, de.yourname.MapQuest.Widgets).
 MQ_BUNDLE_ID_PREFIX = com.example
 
 // Your team ID: Xcode › Settings › Accounts › your team, or

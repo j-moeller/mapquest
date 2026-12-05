@@ -32,6 +32,7 @@ struct MapQuestApp: App {
             // In the background the maps rest and the tracker may save power.
             if phase != .inactive {
                 model.setInBackground(phase == .background)
+                captures.isInBackground = phase == .background
             }
         }
     }

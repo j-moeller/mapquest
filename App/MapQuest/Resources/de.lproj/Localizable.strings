@@ -348,6 +348,9 @@
 "Tap anywhere to close" = "Tippe irgendwo, um zu schließen";
 "Closes the summary" = "Schließt die Zusammenfassung";
 
+/* AppModel.swift: the recording on the lock screen (Live Activity) */
+"No new positions for a while" = "Seit einer Weile keine neuen Positionen";
+
 /* StatisticsView.swift: per city */
 "Sights in {0}" = "Sehenswertes in {0}";
 

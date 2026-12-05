@@ -84,16 +84,19 @@ public struct TrackStatistics: Hashable, Sendable {
         return result
     }
 
-    /// Draws the walked line fix by fix.
-    struct WalkTracer {
-        private(set) var meters = 0.0
+    /// Draws the walked line fix by fix (chronologically): `walkedMeters(_:)` as it goes,
+    /// e.g. for a recording under way.
+    public struct WalkTracer: Sendable {
+        public private(set) var meters = 0.0
         /// The last point of the line (smoothed) and when it was reached.
         private var anchor: (coordinate: GeoCoordinate, time: Int64)?
         /// The last usable fix, and the recent ones for smoothing.
         private var previous: TrackPoint?
         private var recent: [TrackPoint] = []
 
-        mutating func add(_ point: TrackPoint) {
+        public init() {}
+
+        public mutating func add(_ point: TrackPoint) {
             guard point.hasValidPosition, point.horizontalAccuracy <= TrackStatistics.walkingAccuracy else { return }
             defer { previous = point }
             if let previous, Double(point.time - previous.time) / 10 > TrackStatistics.walkingGap {
