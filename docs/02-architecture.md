@@ -230,29 +230,48 @@ The record button (`TrackingButton`) switches tracking on and off. A
 `RecordingSession` (start, data source, discovered area of every layer at the
 start; kept in the user defaults, so it survives the app being closed) runs from
 record to stop; a session that starts before the layers are loaded takes their
-area once they are.
+area once they are. Switching to another data source ends it there (it is kept
+with that source); if recording goes on, a new one starts in the new source.
 
 Stopping keeps a **`Recording`** (MapQuestCore, `Recordings/`): start and end,
 the track's figures (positions, distance walked – `TrackStatistics.walkedMeters`
 – and where it went), the area uncovered per discovery layer (keyed by the
 layer ID, which changes with the parameters, so a figure never goes stale:
-here the growth of each layer's area since the start) and **what happened in
+at first the growth of each layer's area since the start, replaced by the diff
+area once that is worked out – `Recording.measured`) and **what happened in
 it** – `RecordingEvent`s taken from the capture log by time
-(`Recording.attribute`): sights come near, discovered (when they were reached,
-`CaptureRecord.capturedAt`), captured, every photo taken (its file), stations
-collected and achievements completed (`AchievementProgress.completedAt`).
-Events are only ever added, so a photo deleted later stays part of what
-happened; the list adds missing ones whenever it is opened. Recordings shorter
-than two minutes are kept only if something happened in them. They are kept per
-data source as a JSON file (`RecordingLog`, `FileRecordingStore`;
-`Application Support/MapQuest/Recordings`), read leniently (an unknown kind of
-event or a damaged recording is skipped, not the file), and owned in the app by
-`RecordingLibrary`.
+(`Recording.attribute`): sights come near, discovered, captured, every photo
+taken (its file), stations collected and achievements completed.
+
+Dating them takes care: the capture log's area dates (`CaptureRecord.capturedAt`,
+`CaptureLog.nearby`, from `PlaceCapture.captureDate`) are when the area that
+reached a place was first discovered, and where new area joins older area in a
+tile, the merged piece keeps the older date – a sight reached today next to
+area of last month gets last month's date. So what the app noticed while a
+recording ran (`CaptureRecord.recordedAt`, `CaptureLog.nearbyNoticed`) is dated
+then, and anything else (found when the area was worked out again, e.g. after an
+import) by its area (`Recording.eventDate`); achievements count stations the
+same way and sights by their first photo (`Recording.captureDates`). The recording
+under way counts as one, so nothing it noticed is dated into an older one. The
+events dated by the area are worked out anew whenever the list is opened (a
+correction moves them); captures and photos are only added, so a photo deleted
+later stays part of what happened. The summary's and the lock screen's sights
+found are those events.
+
+Recordings shorter than two minutes are kept only if something happened in
+them. They are kept per data source as a JSON file (`RecordingLog`,
+`FileRecordingStore`; `Application Support/MapQuest/Recordings`; times to the
+millisecond), read leniently (an unknown kind of event or a damaged recording
+is skipped, not the file), and owned in the app by `RecordingLibrary`. A file
+that cannot be decoded is moved aside (`<source>.damaged-<time>.json`) and the
+recordings recovered anew; one that cannot be read at all (the iPhone not
+unlocked since it started) is neither written over nor recovered, and read
+again with the next reload.
 
 A recording of at least two minutes shows a `RecordingSummary`
 (`RecordingSummaryView`, a tap anywhere closes it): distance walked, the growth
-of the discovered area of the layer shown, sights discovered meanwhile (reached
-meanwhile; places of remembrance not counted), sights first photographed
+of the discovered area of the layer shown, sights discovered meanwhile (its
+events; places of remembrance not counted), sights first photographed
 meanwhile, up to three photos taken meanwhile – one per sight, those that
 captured a sight first – and **Diff area**.
 
@@ -264,7 +283,9 @@ when the track goes on at least 500 m away (recording was off on the way);
 stretches shorter than two minutes or with fewer than ten positions are dropped.
 The time of the recordings kept and of the one under way is left out. A
 recovered recording's ID follows from its start, and recordings are only added
-where none overlaps, so recovering again adds nothing twice. It is approximate by
+where none overlaps, so recovering again adds nothing twice. Its times reach
+half a track step (0.05 s) beyond the track's, which are rounded to 0.1 s, so
+that they include the exact times of its positions. It is approximate by
 nature (a long rest during a walk makes two recordings) and marked
 *Recovered*.
 
@@ -274,13 +295,17 @@ the area before the recording, near it, is rebuilt in a scratch engine from the
 positions kept before its start within twice the model's reach
 (`DiscoveryModel.maximumReach`: the circle's radius, the view distance) around
 its own; its own positions are added on top, and the difference, tile by tile, is
-the new area. Where the engine simplified an old edge anew, it moved by
+the new area. Positions up to a second before its start or after its end count
+as its own (`RecordingDiscovery.timeSlack`: files from before milliseconds were
+kept have whole seconds). Where the engine simplified an old edge anew, it moved by
 centimetres: new area narrower than 0.5 m (an opening, `PolygonOps.inflate`
 inwards and out) is left out. Results are cached as store layers
 `<layer>@rec:<recording ID>` (with data watermarks, like the days of
 `PeriodDiscovery`), dropped with the recording, and with the unused layers once
-parameters changed (*Discovered area › Delete unused layers*). The
-list works out missing figures (only the figure, newest first) while it is open.
+parameters changed (*Discovered area › Delete unused layers*). Every result
+becomes the recording's figure; the list works out those still missing or only
+estimated from the growth of the area (only the figure, newest first) while it
+is open.
 
 `RecordingAreaView` shows it full screen, opened on the recording's way: the
 switch at the top left shows **Old + new** – everything discovered, as it is
@@ -288,8 +313,8 @@ now, with the new area highlighted – or **New only** – only the new area
 uncovered, the rest under the fog. The highlight is drawn by the fog renderer
 itself (`FogMapRenderer.Content.highlight`): the map inside tinted mint green,
 with a bright outline stroked around every piece (where pieces meet inside the
-area, the tint covers it). The second map uses a smaller piece cache (48 MB)
-and does not remember its region.
+area, the tint covers it). The second map uses a smaller piece cache (48 MB),
+does not remember its region, and credits the base map like the main one.
 
 *Menu › Recordings* (`RecordingsView`) lists them by month, newest first, with
 the time, duration, distance, area and counts of sights, captures and photos;

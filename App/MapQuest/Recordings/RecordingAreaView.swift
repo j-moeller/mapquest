@@ -79,8 +79,9 @@ struct RecordingAreaView: View {
     }
 
     private func figures(layer: MapLayer) -> some View {
+        // The diff area's own figure once worked out; until then the one kept.
         let key = model.model(for: layer).layer.rawValue
-        let uncovered = recordings[recording.id]?.uncovered[key] ?? newArea?.totalAreaSquareMeters
+        let uncovered = newArea?.totalAreaSquareMeters ?? recordings[recording.id]?.uncovered[key]
         return VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
                 RoundedRectangle(cornerRadius: 3)

@@ -79,9 +79,12 @@ public enum RecordingRecovery {
             guard let start, lastTime != .min else { return nil }
             let end = Date(timeIntervalSince1970: Double(lastTime) / 10)
             guard end.timeIntervalSince(start) >= configuration.minimumDuration, fixes >= configuration.minimumFixes else { return nil }
+            // Track times are rounded to 0.1 s; the positions kept have their exact times,
+            // which the recording must include (`RecordingDiscovery`).
+            let margin = RecordingRecovery.timeMargin
             return Recording(
-                id: RecordingRecovery.id(start: start), start: start, end: end, isRecovered: true,
-                fixes: fixes, walkedMeters: walk.meters, bounds: bounds
+                id: RecordingRecovery.id(start: start), start: start.addingTimeInterval(-margin), end: end.addingTimeInterval(margin),
+                isRecovered: true, fixes: fixes, walkedMeters: walk.meters, bounds: bounds
             )
         }
     }
@@ -106,8 +109,12 @@ public enum RecordingRecovery {
         return cutter.finish()
     }
 
-    /// A recovered recording's ID follows from its start, so that recovering
-    /// again finds the same recordings ("MQREC" + the start in deciseconds).
+    /// How much a recovered recording reaches beyond its first and last track times:
+    /// half the track's time step.
+    public static let timeMargin: TimeInterval = 0.05
+
+    /// A recovered recording's ID follows from its start (its first track time), so
+    /// that recovering again finds the same recordings ("MQREC" + the start in deciseconds).
     public static func id(start: Date) -> UUID {
         let time = UInt64(bitPattern: Int64((start.timeIntervalSince1970 * 10).rounded())).bigEndian
         var bytes = [UInt8](repeating: 0, count: 16)

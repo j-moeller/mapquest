@@ -84,8 +84,12 @@ public struct CaptureLog: Codable, Equatable, Sendable {
     public static let currentVersion = 2
     public var version = CaptureLog.currentVersion
     /// Sights you came near (within `SightCapture.nearbyDistance`), and when – a
-    /// question mark on the map until they are discovered.
+    /// question mark on the map until they are discovered. The date is the area's
+    /// (`PlaceCapture.captureDate`): where new area joined older area, the older one's.
     public var nearby: [String: Date] = [:]
+    /// When the app marked each nearby sight (logs from before have none) – while a
+    /// recording ran, when you came near (`Recording.eventDate`).
+    public var nearbyNoticed: [String: Date] = [:]
     /// Discovered sights.
     public var records: [String: CaptureRecord] = [:]
     /// Captured (photographed) sights.
@@ -104,15 +108,16 @@ public struct CaptureLog: Codable, Equatable, Sendable {
     }
 
     enum CodingKeys: String, CodingKey {
-        case version, nearby, records, photos, album, stations, readEntries
+        case version, nearby, nearbyNoticed, records, photos, album, stations, readEntries
     }
 
-    /// Older logs have no `nearby`, `readEntries`, `photos`, `album` or `stations`; without an
+    /// Older logs have no `nearby`, `nearbyNoticed`, `readEntries`, `photos`, `album` or `stations`; without an
     /// album (one photo per sight, replaced by a new one), each sight's photo starts it.
     public init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         version = try container.decode(Int.self, forKey: .version)
         nearby = try container.decodeIfPresent([String: Date].self, forKey: .nearby) ?? [:]
+        nearbyNoticed = try container.decodeIfPresent([String: Date].self, forKey: .nearbyNoticed) ?? [:]
         records = try container.decode([String: CaptureRecord].self, forKey: .records)
         photos = try container.decodeIfPresent([String: PhotoCapture].self, forKey: .photos) ?? [:]
         album = try container.decodeIfPresent([TakenPhoto].self, forKey: .album)
@@ -219,6 +224,7 @@ public struct CaptureLog: Codable, Equatable, Sendable {
             }
             if let date = nearby[alias], nearby[target] == nil, records[target] == nil {
                 nearby[target] = date
+                nearbyNoticed[target] = nearbyNoticed[alias]
                 changed = true
             }
             if readEntries.contains(alias), readEntries.insert(target).inserted {
@@ -310,11 +316,11 @@ public enum SightCapture {
     }
 
     /// Marks the sights the area comes within `tolerance` metres of as nearby (when
-    /// first), unless they are discovered or marked already. Places of remembrance
-    /// are not part of the game. Returns the sights marked.
+    /// first, noticed `now`), unless they are discovered or marked already. Places of
+    /// remembrance are not part of the game. Returns the sights marked.
     @discardableResult
     public static func updateNearby(
-        _ log: inout CaptureLog, sights: [Sight], snapshots: [DiscoveredAreaSnapshot], tolerance: Double
+        _ log: inout CaptureLog, sights: [Sight], snapshots: [DiscoveredAreaSnapshot], tolerance: Double, now: Date = Date()
     ) -> [String] {
         var marked: [String] = []
         for sight in sights where !sight.isPlaceOfRemembrance && log.nearby[sight.id] == nil && !log.isDiscovered(sight.id) {
@@ -322,6 +328,7 @@ public enum SightCapture {
                 at: sight.point, tolerance: max(tolerance, sight.captureTolerance), in: snapshots
             ) else { continue }
             log.nearby[sight.id] = date
+            log.nearbyNoticed[sight.id] = now
             marked.append(sight.id)
         }
         return marked

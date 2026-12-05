@@ -612,6 +612,12 @@ final class AppModel: ObservableObject {
     /// Switches the whole app to another data source (another user, a demo, …).
     func select(_ profile: DataProfile) async {
         guard profile.id != self.profile.id else { return }
+        // A recording under way belongs to the data source it records into: it ends
+        // and is kept there; if recording goes on, a new one starts in the new source.
+        let wasRecording = recordingSession?.sourceID == self.profile.id
+        if wasRecording, let captures = recordingCaptures {
+            await recordingChanged(isOn: false, captures: captures)
+        }
         do {
             let store = try catalog.openStore(for: profile)
             let engines = Self.makeEngines(store: store, circle: circleModel, viewshed: viewshedModel)
@@ -634,6 +640,9 @@ final class AppModel: ObservableObject {
             await reload()
         } catch {
             errorMessage = tr("Could not open {0}: {1}", profile.name, error.localizedDescription)
+        }
+        if wasRecording, tracker.isTrackingEnabled, let captures = recordingCaptures {
+            await recordingChanged(isOn: true, captures: captures)
         }
     }
 
@@ -1186,7 +1195,8 @@ final class AppModel: ObservableObject {
                 captures.update(sourceID: profile.id, recordsLocations: profile.recordsLocations,
                                 snapshots: [await radius.snapshot()], circleRadius: circleModel.radius)
             }
-            let sights = Self.sights(of: session, until: Date(), in: captures)
+            let sights = Self.sights(of: DateInterval(start: session.start, end: max(Date(), session.start)),
+                                     others: recordings.log.intervals, in: captures)
             found = sights.found
             captured = sights.captured.count
         }
@@ -1224,15 +1234,19 @@ final class AppModel: ObservableObject {
         sessionWalkTime = point.time
     }
 
-    /// The sights discovered (places of remembrance aside) and captured during a recording:
-    /// reached and photographed meanwhile (as in the recording's events).
-    private static func sights(of session: RecordingSession, until end: Date, in captures: CaptureModel) -> (found: Int, captured: Set<String>) {
-        let log = captures.log
-        let during = { (date: Date) in date >= session.start && date <= end }
+    /// The sights discovered (places of remembrance aside) and captured during a recording
+    /// (`others`: the times of the other recordings) – as in its events (`Recording.eventDate`).
+    private static func sights(of interval: DateInterval, others: [DateInterval], in captures: CaptureModel) -> (found: Int, captured: Set<String>) {
+        var recording = Recording(start: interval.start, end: interval.end)
+        recording.attribute(captures.log, others: others)
+        return sights(in: recording, captures: captures)
+    }
+
+    /// The sights a recording discovered (places of remembrance aside) and captured.
+    private static func sights(in recording: Recording, captures: CaptureModel) -> (found: Int, captured: Set<String>) {
         let isGame = { (id: String) in !(captures.catalog[id]?.isPlaceOfRemembrance ?? true) }
-        let found = log.records.values.filter { during($0.capturedAt) && isGame($0.sightID) }.count
-        let captured = Set(log.photos.values.filter { during($0.capturedAt) }.map(\.sightID))
-        return (found, captured)
+        let found = Set(recording.events(.discovered).map(\.id).filter(isGame)).count
+        return (found, Set(recording.events(.captured).map(\.id)))
     }
 
     /// The discovered area of every layer now (m²).
@@ -1268,16 +1282,20 @@ final class AppModel: ObservableObject {
             recording.uncovered[engine.layer.rawValue] = max(0, now - before)
         }
         if captures.sourceID == profile.id {
-            recording.attribute(captures.log, achievements: Self.completedAchievements(captures))
+            let others = recordings.log.intervals
+            recording.attribute(captures.log, achievements: Self.completedAchievements(captures, recordings: others + [recording.interval]),
+                                others: others)
         }
         let long = recording.duration >= Self.minimumSummaryDuration
         guard long || !recording.events.isEmpty else { return }
         recordings.add(recording)
+        // What it noticed is no longer dated by the area in the others.
+        attributeRecordings(captures)
         guard long else { return }
 
         let layer = selectedLayer
         let log = captures.log
-        let (found, capturedIDs) = Self.sights(of: session, until: end, in: captures)
+        let (found, capturedIDs) = Self.sights(in: recording, captures: captures)
         // One photo per sight, the newest; sights captured now first.
         let newestPerSight = Dictionary(grouping: log.album.filter { recording.contains($0.takenAt) }, by: \.sightID)
             .compactMap { $0.value.max { $0.takenAt < $1.takenAt } }
@@ -1292,10 +1310,14 @@ final class AppModel: ObservableObject {
         )
     }
 
-    /// When each achievement was completed (for what happened in recordings).
-    static func completedAchievements(_ captures: CaptureModel) -> [String: Date] {
-        Dictionary(captures.achievementProgress.compactMap { progress in progress.completedAt.map { (progress.id, $0) } },
-                   uniquingKeysWith: { min($0, $1) })
+    /// When each achievement was completed, as far as recordings go (`recordings`:
+    /// the times of all of them; `Recording.captureDates`).
+    static func completedAchievements(_ captures: CaptureModel, recordings: [DateInterval]) -> [String: Date] {
+        let book = captures.achievements
+        let dates = Recording.captureDates(captures.log, recordings: recordings)
+        return Dictionary(book.entries.compactMap { entry in
+            book.progress(of: entry, captured: dates).completedAt.map { (entry.achievement.id, $0) }
+        }, uniquingKeysWith: { min($0, $1) })
     }
 
     /// Looks for the recordings from before they were kept in the track (once per
@@ -1310,10 +1332,16 @@ final class AppModel: ObservableObject {
         }
     }
 
-    /// Adds what the capture log says happened in the recordings (where missing).
+    /// Brings what the capture log says happened in the recordings up to date.
     func attributeRecordings(_ captures: CaptureModel) {
         guard captures.sourceID == profile.id, recordings.sourceID == profile.id else { return }
-        recordings.attribute(captures.log, achievements: Self.completedAchievements(captures))
+        // The recording under way counts as one: what it noticed is not dated into others.
+        let running = recordingSession.flatMap { session in
+            session.sourceID == profile.id ? DateInterval(start: session.start, end: max(Date(), session.start)) : nil
+        }
+        recordings.attribute(captures.log, achievements: Self.completedAchievements(
+            captures, recordings: recordings.log.intervals + (running.map { [$0] } ?? [])
+        ), running: running)
     }
 
     /// The model of a layer (for recordings' new area).

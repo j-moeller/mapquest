@@ -38,8 +38,9 @@ final class RecordingTests: XCTestCase {
         let recordings = RecordingRecovery.recordings(in: points)
         XCTAssertEqual(recordings.count, 3)
         XCTAssertEqual(recordings.map(\.fixes), [600, 300, 500])
-        XCTAssertEqual(recordings[0].start, base)
-        XCTAssertEqual(recordings[0].end.timeIntervalSince(base), 599, accuracy: 0.05)
+        // Half a track step wider than the track's times (0.1 s), which the positions' exact times may pass.
+        XCTAssertEqual(recordings[0].start, base.addingTimeInterval(-RecordingRecovery.timeMargin))
+        XCTAssertEqual(recordings[0].end.timeIntervalSince(base), 599 + RecordingRecovery.timeMargin, accuracy: 0.001)
         XCTAssertEqual(recordings[0].walkedMeters, 599 * 1.2, accuracy: 25)
         XCTAssertTrue(recordings.allSatisfy(\.isRecovered))
         XCTAssertEqual(recordings[2].bounds?.minLatitude ?? 0, 52.53, accuracy: 1e-6)
@@ -65,7 +66,7 @@ final class RecordingTests: XCTestCase {
         var log = RecordingLog(recordings: [Recording(start: kept.start, end: kept.end)])
         XCTAssertEqual(log.merge(recovered: recovered), 2)
         XCTAssertEqual(log.merge(recovered: recovered), 0, "recovering twice adds nothing")
-        XCTAssertEqual(log.recordings.map(\.start), [base, kept.start, recovered[1].start])
+        XCTAssertEqual(log.recordings.map(\.start), [recovered[0].start, kept.start, recovered[1].start])
         // Overlapping recordings are not added.
         XCTAssertEqual(log.merge(recovered: RecordingRecovery.recordings(in: points)), 0)
     }
@@ -78,24 +79,87 @@ final class RecordingTests: XCTestCase {
         log.nearby["museum"] = base.addingTimeInterval(60)
         log.nearby["old"] = base.addingTimeInterval(-60)
         log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: base.addingTimeInterval(120), recordedAt: base.addingTimeInterval(130), celebrated: true)
+        // Reached now, where the new area joined area of an hour ago: its area's date is
+        // early, but the app noticed it during the recording.
         log.records["tor"] = CaptureRecord(sightID: "tor", capturedAt: base.addingTimeInterval(-3_600), recordedAt: base.addingTimeInterval(200), celebrated: true)
+        // Found when the area was worked out again later (e.g. after an import): its area's date.
+        log.records["kolk"] = CaptureRecord(sightID: "kolk", capturedAt: base.addingTimeInterval(500), recordedAt: base.addingTimeInterval(90_000), celebrated: true)
         log.addPhoto(TakenPhoto(sightID: "dom", takenAt: base.addingTimeInterval(300), fileName: "dom-1.jpg"))
         log.addPhoto(TakenPhoto(sightID: "dom", takenAt: base.addingTimeInterval(320), fileName: "dom-2.jpg"))
         log.addPhoto(TakenPhoto(sightID: "tor", takenAt: base.addingTimeInterval(7_200), fileName: "tor-1.jpg"))
         log.stations["alex-u"] = CaptureRecord(sightID: "alex-u", capturedAt: base.addingTimeInterval(900), recordedAt: base.addingTimeInterval(900), celebrated: true)
+        let achievements = ["cathedrals": base.addingTimeInterval(300), "later": base.addingTimeInterval(9_000)]
 
         var recording = Recording(start: start, end: end)
-        XCTAssertTrue(recording.attribute(log, achievements: ["cathedrals": base.addingTimeInterval(300), "later": base.addingTimeInterval(9_000)]))
-        XCTAssertEqual(recording.events.map(\.kind), [.nearby, .discovered, .captured, .photo, .achievement, .photo, .station])
+        XCTAssertTrue(recording.attribute(log, achievements: achievements))
+        XCTAssertEqual(recording.events.map(\.kind), [.nearby, .discovered, .discovered, .captured, .photo, .achievement, .photo, .discovered, .station])
         XCTAssertEqual(recording.events(.photo).compactMap(\.fileName), ["dom-1.jpg", "dom-2.jpg"])
-        XCTAssertEqual(recording.events(.discovered).map(\.id), ["dom"], "discoveries count when the sight was reached")
+        XCTAssertEqual(recording.events(.discovered).map(\.id), ["dom", "tor", "kolk"], "discoveries count when they were noticed")
+        XCTAssertEqual(recording.events(.discovered).map { $0.date.timeIntervalSince(base) }, [130, 200, 500])
         XCTAssertEqual(recording.events(.achievement).map(\.id), ["cathedrals"])
-        XCTAssertFalse(recording.attribute(log), "nothing twice")
+        XCTAssertFalse(recording.attribute(log, achievements: achievements), "nothing twice")
 
         // A photo deleted later stays part of what happened.
         log.album.removeAll { $0.fileName == "dom-2.jpg" }
-        XCTAssertFalse(recording.attribute(log))
+        XCTAssertFalse(recording.attribute(log, achievements: achievements))
         XCTAssertEqual(recording.events(.photo).count, 2)
+        // Times as files keep them (milliseconds) are the same times.
+        var stored = try! RecordingLog.decode(RecordingLog(recordings: [recording]).encoded()).recordings[0]
+        XCTAssertFalse(stored.attribute(log, achievements: achievements))
+    }
+
+    /// Where new area joins older area, the area's date is the older one's: what the
+    /// app noticed while a recording ran belongs to it, not to the older recording.
+    func testWhatWasNoticedDuringARecordingIsNotDatedByOlderArea() throws {
+        let older = Recording(start: base.addingTimeInterval(-86_400), end: base.addingTimeInterval(-82_800))
+        let now = Recording(start: base, end: base.addingTimeInterval(3_600))
+        var log = CaptureLog()
+        let earlier = base.addingTimeInterval(-86_000)
+        log.records["tor"] = CaptureRecord(sightID: "tor", capturedAt: earlier, recordedAt: base.addingTimeInterval(600), celebrated: false)
+        log.nearby["dom"] = earlier
+        log.nearbyNoticed["dom"] = base.addingTimeInterval(700)
+        log.nearby["kolk"] = earlier  // from before the app noted when: its area's date
+        log.stations["u-alex"] = CaptureRecord(sightID: "u-alex", capturedAt: earlier, recordedAt: base.addingTimeInterval(800), celebrated: true)
+
+        // The older recording had them by the area's date (as before this was known).
+        var wrong = older
+        wrong.events = [RecordingEvent(kind: .discovered, id: "tor", date: earlier)]
+        var recordings = RecordingLog(recordings: [wrong, now])
+        XCTAssertTrue(recordings.attribute(log))
+        XCTAssertEqual(recordings[older.id]?.events.map(\.id), ["kolk"], "only what its area dates")
+        let events = try XCTUnwrap(recordings[now.id]?.events)
+        XCTAssertEqual(events.map(\.kind), [.discovered, .nearby, .station])
+        XCTAssertEqual(events.map { $0.date.timeIntervalSince(base) }, [600, 700, 800])
+
+        // While the recording is under way (not kept yet), it counts already.
+        var kept = RecordingLog(recordings: [older])
+        kept.attribute(log, running: DateInterval(start: base, end: base.addingTimeInterval(1_000)))
+        XCTAssertEqual(kept[older.id]?.events.map(\.id), ["kolk"])
+        // A recording on its own, with the others' times.
+        var single = now
+        single.attribute(log, others: [older.interval])
+        XCTAssertEqual(single.events.map(\.id), ["tor", "dom", "u-alex"])
+
+        // Achievements count stations from when they were noticed, sights from their first photo.
+        log.addPhoto(TakenPhoto(sightID: "tor", takenAt: base.addingTimeInterval(650), fileName: "tor.jpg"))
+        let dates = Recording.captureDates(log, recordings: [older.interval, now.interval])
+        XCTAssertEqual(dates["u-alex"], base.addingTimeInterval(800))
+        XCTAssertEqual(dates["tor"], base.addingTimeInterval(650))
+        XCTAssertEqual(Recording.captureDates(log, recordings: [])["u-alex"], earlier, "noticed outside recordings: the area's date")
+    }
+
+    func testNearbySightsKeepWhenTheyWereNoticed() {
+        let sight = Sight(id: "s", name: "S", category: .monument, latitude: 52.52, longitude: 13.40, radius: 40)
+        let area = snapshot([piece(around: sight.coordinate, half: 10, discovered: base)])
+        var log = CaptureLog()
+        let noticed = base.addingTimeInterval(86_400)
+        XCTAssertEqual(SightCapture.updateNearby(&log, sights: [sight], snapshots: [area], tolerance: 300, now: noticed), ["s"])
+        XCTAssertEqual(log.nearby["s"], base)
+        XCTAssertEqual(log.nearbyNoticed["s"], noticed)
+        let decoded = try? JSONDecoder().decode(CaptureLog.self, from: JSONEncoder().encode(log))
+        XCTAssertEqual(decoded?.nearbyNoticed["s"], noticed)
+        // Logs from before have none.
+        XCTAssertEqual(try? JSONDecoder().decode(CaptureLog.self, from: Data(#"{"version": 2, "records": {}}"#.utf8)).nearbyNoticed, [:])
     }
 
     func testRecordingsAreKeptAsJSONAndSurviveUnknownEvents() throws {
@@ -199,6 +263,53 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(strip.totalAreaSquareMeters, 480 * 1.113, accuracy: 480 * 1.113 * 0.15)
     }
 
+    /// A recording's times may be less precise than its positions' (track steps of
+    /// 0.1 s; whole seconds in files from before milliseconds were kept): positions
+    /// at its very ends are still its own.
+    func testPositionsAtTheEndsBelongToTheRecording() async throws {
+        let model = CircleDiscoveryModel(radius: 50)
+        let metersPerDegree = 111_320 * cos(52.52 * .pi / 180)
+        let store = InMemoryDataStore()
+        // Two circles 150 m apart, the first fix 0.07 s after the start of the walk, the last 0.6 s before its end.
+        try await store.addSamples([sample(52.52, 13.40, at: 0.07), sample(52.52, 13.40 + 150 / metersPerDegree, at: 299.4)])
+        let track = [TrackPoint(timestamp: base.addingTimeInterval(0.07), latitude: 52.52, longitude: 13.40, altitude: 40, horizontalAccuracy: 5, verticalAccuracy: 3)]
+            + walk(from: 1, seconds: 299)
+        let recovered = try XCTUnwrap(RecordingRecovery.recordings(in: track).first)
+        XCTAssertLessThanOrEqual(recovered.start, base.addingTimeInterval(0.07), "its track time was rounded up to 0.1 s")
+        // As kept in a file from before milliseconds were (whole seconds: 0 to 299).
+        let truncated = Recording(id: recovered.id, start: base, end: base.addingTimeInterval(299), isRecovered: true)
+        let circle = Double.pi * 50 * 50
+        for recording in [recovered, truncated] {
+            let area = try await RecordingDiscovery(store: store).newArea(of: recording, model: model, caches: false)
+            XCTAssertEqual(area.totalAreaSquareMeters, 2 * circle, accuracy: 2 * circle * 0.02)
+        }
+
+        // Kept to the millisecond now; files with whole seconds still read.
+        let precise = Recording(start: base.addingTimeInterval(0.07), end: base.addingTimeInterval(299.95))
+        let read = try RecordingLog.decode(RecordingLog(recordings: [precise]).encoded()).recordings[0]
+        XCTAssertEqual(read.start.timeIntervalSince(base), 0.07, accuracy: 0.001)
+        XCTAssertEqual(read.end.timeIntervalSince(base), 299.95, accuracy: 0.001)
+        let old = #"{"version": 1, "hasRecovered": true, "recordings": [{"id": "\#(precise.id)", "start": "2026-05-28T20:26:40Z", "end": "2026-05-28T20:31:39Z"}]}"#
+        XCTAssertEqual(try RecordingLog.decode(Data(old.utf8)).recordings.first?.start, base)
+    }
+
+    func testAMeasuredFigureIsKnownAndADamagedFileIsKeptAside() throws {
+        var recording = Recording(start: base, end: base.addingTimeInterval(600), uncovered: ["circle-50m": 1_000, "viewshed": 5_000])
+        recording.measured = ["circle-50m"]
+        let read = try RecordingLog.decode(RecordingLog(recordings: [recording]).encoded()).recordings[0]
+        XCTAssertEqual(read.measured, ["circle-50m"])
+        XCTAssertEqual(try RecordingLog.decode(Data(#"{"recordings": [{"id": "\#(UUID())", "start": "2026-05-28T20:26:40Z", "end": "2026-05-28T20:31:39Z", "uncovered": {"circle-50m": 3}}]}"#.utf8)).recordings[0].measured, [],
+                       "figures from before were the growth of the whole area")
+
+        let store = FileRecordingStore(directory: directory, sourceID: "me")
+        try Data("{ not json".utf8).write(to: store.url)
+        XCTAssertThrowsError(try store.load()) { XCTAssertTrue($0 is DecodingError) }
+        let aside = try store.moveAside(now: base)
+        XCTAssertEqual(aside.lastPathComponent, "me.damaged-1780000000.json")
+        XCTAssertEqual(try Data(contentsOf: aside), Data("{ not json".utf8))
+        XCTAssertEqual(try store.load(), RecordingLog(), "the next file starts afresh")
+    }
+
     // MARK: Export
 
     func testExportsCarryRecordingsAndOlderOnesRecoverThem() async throws {
@@ -218,11 +329,15 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(manifest.version, 2)
         XCTAssertEqual(manifest.recordings, 2)
         let reader = try DataArchive.Reader(url: url)
-        XCTAssertEqual(try reader.recordings(), recordings)
+        // Times to the millisecond: as written, read back the same.
+        XCTAssertEqual(try reader.recordings()?.encoded(), try recordings.encoded())
         let restored = InMemoryDataStore()
         try await DataArchive.restorePositions(from: reader, into: restored)
         let fromV2 = try await DataArchive.restoreRecordings(from: reader, store: restored, captureLog: log)
-        XCTAssertEqual(fromV2, recordings)
+        XCTAssertEqual(try fromV2.encoded(), try recordings.encoded())
+        for (read, written) in zip(fromV2.recordings, recordings.recordings) {
+            XCTAssertEqual(read.start.timeIntervalSince(written.start), 0, accuracy: 0.001)
+        }
 
         // The same export as version 1 wrote it: no recordings file, no count.
         let v1 = directory.appendingPathComponent("v1.zip")
@@ -248,6 +363,7 @@ final class RecordingTests: XCTestCase {
         let recovered = try await DataArchive.restoreRecordings(from: old, store: into, captureLog: try old.captureLog())
         XCTAssertTrue(recovered.hasRecovered)
         XCTAssertEqual(recovered.recordings.map(\.start), recordings.recordings.map(\.start))
+        XCTAssertEqual(recovered.recordings[0].measured, [], "worked out again from the positions")
         XCTAssertEqual(recovered.recordings[1].events(.discovered).map(\.id), ["dom"])
     }
 }

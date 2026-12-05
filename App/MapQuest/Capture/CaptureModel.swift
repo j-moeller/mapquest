@@ -319,16 +319,17 @@ final class CaptureModel: ObservableObject {
         let undoesLineOfSight = !UserDefaults.standard.bool(forKey: undoKey) && snapshots.contains { $0.pieceCount > 0 }
         let nearbyTolerance = self.nearbyTolerance
         Task { [weak self] in
-            let (forgotten, nearby, added, collected) = await Task.detached(priority: .utility) {
-                () -> ([String], [String: Date], [CaptureRecord], [CaptureRecord]) in
+            let (forgotten, nearby, noticed, added, collected) = await Task.detached(priority: .utility) {
+                () -> ([String], [String: Date], [String: Date], [CaptureRecord], [CaptureRecord]) in
                 var updated = base
                 let forgotten = undoesLineOfSight
                     ? SightCapture.forgetUnreached(&updated, sights: sights, snapshots: snapshots) : []
                 let added = SightCapture.update(&updated, sights: sights, snapshots: snapshots, celebrate: celebrate)
                 let marked = SightCapture.updateNearby(&updated, sights: sights, snapshots: snapshots, tolerance: nearbyTolerance)
                 let nearby = Dictionary(uniqueKeysWithValues: marked.compactMap { id in updated.nearby[id].map { (id, $0) } })
+                let noticed = Dictionary(uniqueKeysWithValues: marked.compactMap { id in updated.nearbyNoticed[id].map { (id, $0) } })
                 let collected = StationCapture.update(&updated, stations: stationList, snapshots: snapshots)
-                return (forgotten, nearby, added, collected)
+                return (forgotten, nearby, noticed, added, collected)
             }.value
             guard let self else { return }
             self.isEvaluating = false
@@ -341,7 +342,10 @@ final class CaptureModel: ObservableObject {
             }
             // Sights you came near: question marks on the map.
             if self.sourceID == sourceID, !nearby.isEmpty {
-                self.log.nearby.merge(nearby) { old, _ in old }
+                for (id, date) in nearby where self.log.nearby[id] == nil {
+                    self.log.nearby[id] = date
+                    self.log.nearbyNoticed[id] = noticed[id]
+                }
                 if added.isEmpty && collected.isEmpty { self.persist() }
             }
             if self.sourceID == sourceID, !added.isEmpty || !collected.isEmpty {

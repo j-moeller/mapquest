@@ -29,9 +29,10 @@ final class RecordingLibrary: ObservableObject {
 
     subscript(id: UUID) -> Recording? { log[id] }
 
-    /// Follows the selected data source (after its store is open).
+    /// Follows the selected data source (after its store is open); reads its file
+    /// again if it could not be read before.
     func select(sourceID: String, store: any MapQuestDataStore) {
-        guard sourceID != self.sourceID || !isCurrent(store) else { return }
+        guard sourceID != self.sourceID || !isCurrent(store) || file == nil else { return }
         recovery?.cancel()
         recovery = nil
         isRecovering = false
@@ -39,8 +40,20 @@ final class RecordingLibrary: ObservableObject {
         self.store = store
         discovery = RecordingDiscovery(store: store)
         let file = FileRecordingStore(directory: Self.directory, sourceID: sourceID)
-        self.file = file
-        log = (try? file.load()) ?? RecordingLog()
+        do {
+            log = try file.load()
+            self.file = file
+        } catch is DecodingError {
+            // Damaged: kept aside, and the recordings recovered from the track instead.
+            _ = try? file.moveAside()
+            log = RecordingLog()
+            self.file = file
+        } catch {
+            // Not readable now (e.g. the iPhone not unlocked since it started): nothing
+            // is written over it or recovered; it is read again with the next reload.
+            log = RecordingLog(hasRecovered: true)
+            self.file = nil
+        }
     }
 
     /// The recordings of any data source (for exports).
@@ -79,18 +92,22 @@ final class RecordingLibrary: ObservableObject {
         Task { try? await discovery?.deleteCaches(keeping: Set(self.log.recordings.map(\.id))) }
     }
 
-    /// What the capture log says happened in the recordings (added where missing).
-    func attribute(_ captureLog: CaptureLog, achievements completed: [String: Date]) {
-        if log.attribute(captureLog, achievements: completed) { save() }
+    /// What the capture log says happened in the recordings (`running`: the recording
+    /// under way, not kept yet).
+    func attribute(_ captureLog: CaptureLog, achievements completed: [String: Date], running: DateInterval? = nil) {
+        if log.attribute(captureLog, achievements: completed, running: running) { save() }
     }
 
     /// Replaces a data source's recordings (an import).
     func replace(with imported: RecordingLog, sourceID: String) {
-        try? FileRecordingStore(directory: Self.directory, sourceID: sourceID).save(imported)
+        let file = FileRecordingStore(directory: Self.directory, sourceID: sourceID)
+        try? file.save(imported)
         guard sourceID == self.sourceID else { return }
         recovery?.cancel()
+        recovery = nil
         isRecovering = false
         log = imported
+        self.file = file
         if let store { discovery = RecordingDiscovery(store: store) }
     }
 
@@ -125,24 +142,32 @@ final class RecordingLibrary: ObservableObject {
     // MARK: Areas
 
     /// The area a recording uncovered for a model's layer (cached in the store);
-    /// its figure is kept with the recording if it had none.
+    /// its figure becomes the recording's (`Recording.measured`).
     func newArea(of recording: Recording, model: any DiscoveryModel,
                  progress: (@Sendable (Int, Int) -> Void)? = nil) async throws -> DiscoveredAreaSnapshot {
-        guard let discovery else { return .empty(layer: model.layer) }
+        guard let discovery, let store else { return .empty(layer: model.layer) }
         let area = try await discovery.newArea(of: recording, model: model, progress: progress)
-        let key = model.layer.rawValue
-        if log[recording.id]?.uncovered[key] == nil {
-            update(recording.id) { $0.uncovered[key] = area.totalAreaSquareMeters }
-        }
+        if isCurrent(store) { keep(area.totalAreaSquareMeters, of: recording.id, layer: model.layer) }
         return area
     }
 
-    /// Works out the area of recordings that have no figure for the model's layer
-    /// yet, newest first, one by one (while the list is shown: cancel the task to stop).
+    /// A recording's diff area figure for a layer.
+    private func keep(_ squareMeters: Double, of id: UUID, layer: DiscoveryLayerID) {
+        let key = layer.rawValue
+        guard let recording = log[id], recording.uncovered[key] != squareMeters || !recording.measured.contains(key) else { return }
+        update(id) {
+            $0.uncovered[key] = squareMeters
+            $0.measured.insert(key)
+        }
+    }
+
+    /// Works out the diff area of recordings that have no such figure for the model's
+    /// layer yet (none, or how much the whole area grew), newest first, one by one
+    /// (while the list is shown: cancel the task to stop).
     func measureMissing(model: any DiscoveryModel) async {
         guard let store else { return }
         let key = model.layer.rawValue
-        let missing = log.recordings.filter { $0.uncovered[key] == nil }.reversed()
+        let missing = log.recordings.filter { !$0.measured.contains(key) }.reversed()
         measuring = missing.count
         defer { measuring = 0 }
         for recording in missing {
@@ -152,7 +177,7 @@ final class RecordingLibrary: ObservableObject {
                 try await RecordingDiscovery(store: store).newArea(of: recording, model: model, caches: false)
             }.value
             guard let area, !Task.isCancelled, isCurrent(store) else { return }
-            update(recording.id) { $0.uncovered[key] = area.totalAreaSquareMeters }
+            keep(area.totalAreaSquareMeters, of: recording.id, layer: model.layer)
             measuring -= 1
         }
     }

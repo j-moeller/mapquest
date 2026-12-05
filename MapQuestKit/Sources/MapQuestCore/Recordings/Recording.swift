@@ -15,15 +15,21 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
     public var walkedMeters: Double
     /// Where it went (`nil`: no valid position).
     public var bounds: GeoBoundingBox?
-    /// The area it uncovered, per discovery layer (`DiscoveryLayerID` → m²), where computed
-    /// (`RecordingDiscovery`). New parameters make a new layer, so a figure never goes stale.
+    /// The area it uncovered, per discovery layer (`DiscoveryLayerID` → m²). New
+    /// parameters make a new layer, so a figure never goes stale. For the layers in
+    /// `measured` it is the diff area, worked out from its positions
+    /// (`RecordingDiscovery`); for the others, how much the whole area grew while it
+    /// ran (shown at once when it ends; building data or a layer worked out again
+    /// meanwhile can make that differ).
     public var uncovered: [String: Double]
+    /// The layers whose `uncovered` figure is the diff area.
+    public var measured: Set<String>
     /// What happened in it, in order of time.
     public var events: [RecordingEvent]
 
     public init(
         id: UUID = UUID(), start: Date, end: Date, isRecovered: Bool = false, fixes: Int = 0, walkedMeters: Double = 0,
-        bounds: GeoBoundingBox? = nil, uncovered: [String: Double] = [:], events: [RecordingEvent] = []
+        bounds: GeoBoundingBox? = nil, uncovered: [String: Double] = [:], measured: Set<String> = [], events: [RecordingEvent] = []
     ) {
         self.id = id
         self.start = start
@@ -33,6 +39,7 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
         self.walkedMeters = walkedMeters
         self.bounds = bounds
         self.uncovered = uncovered
+        self.measured = measured
         self.events = events
     }
 
@@ -53,7 +60,7 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
     // MARK: Codable (lenient: later versions may add kinds of events)
 
     private enum CodingKeys: String, CodingKey {
-        case id, start, end, isRecovered, fixes, walkedMeters, bounds, uncovered, events
+        case id, start, end, isRecovered, fixes, walkedMeters, bounds, uncovered, measured, events
     }
 
     public init(from decoder: Decoder) throws {
@@ -66,6 +73,7 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
         walkedMeters = try c.decodeIfPresent(Double.self, forKey: .walkedMeters) ?? 0
         bounds = try c.decodeIfPresent(GeoBoundingBox.self, forKey: .bounds)
         uncovered = try c.decodeIfPresent([String: Double].self, forKey: .uncovered) ?? [:]
+        measured = try c.decodeIfPresent(Set<String>.self, forKey: .measured) ?? []
         events = (try c.decodeIfPresent([Lenient<RecordingEvent>].self, forKey: .events) ?? []).compactMap(\.value)
     }
 
@@ -79,6 +87,7 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
         try c.encode(walkedMeters, forKey: .walkedMeters)
         try c.encodeIfPresent(bounds, forKey: .bounds)
         try c.encode(uncovered, forKey: .uncovered)
+        try c.encode(measured.sorted(), forKey: .measured)
         try c.encode(events, forKey: .events)
     }
 }
@@ -116,38 +125,90 @@ public struct RecordingEvent: Codable, Hashable, Sendable {
 }
 
 public extension Recording {
-    /// Adds what the capture log holds for the recording's time, nothing twice: sights
-    /// come near, discovered (when they were reached), captured, photos taken,
-    /// stations collected, and the achievements `completed` (ID → when).
-    /// Returns whether anything was added.
+    /// When something the discovered area found happened, as far as recordings go
+    /// (`recordings`: their times). The area's date (`area`, `PlaceCapture`) is when
+    /// the area that reached it was first discovered – where new area joined older
+    /// area, the older one's, so it can be days early. What the app noticed while a
+    /// recording ran (`noticed`) happened then; anything else (e.g. found when the
+    /// area was worked out again, after an import) is dated by its area.
+    static func eventDate(area: Date, noticed: Date?, recordings: [DateInterval]) -> Date {
+        guard let noticed, recordings.contains(where: { $0.contains(noticed) }) else { return area }
+        return noticed
+    }
+
+    /// When the capture log's places were captured, as far as recordings go – what
+    /// achievements count: sights by their first photo, stations by `eventDate`.
+    static func captureDates(_ log: CaptureLog, recordings: [DateInterval]) -> [String: Date] {
+        var dates = log.stations.mapValues { eventDate(area: $0.capturedAt, noticed: $0.recordedAt, recordings: recordings) }
+        for (id, photo) in log.photos { dates[id] = photo.capturedAt }
+        return dates
+    }
+
+    /// Everything the capture log holds, dated for recordings (`recordings`: the times
+    /// of all of them): sights come near and discovered and stations collected
+    /// (`eventDate`), sights captured and photos taken, and the achievements
+    /// `completed` (ID → when, from `captureDates`).
+    static func events(in log: CaptureLog, achievements completed: [String: Date] = [:],
+                       recordings: [DateInterval]) -> [RecordingEvent] {
+        var events: [RecordingEvent] = []
+        for (id, date) in log.nearby {
+            let date = eventDate(area: date, noticed: log.nearbyNoticed[id], recordings: recordings)
+            events.append(RecordingEvent(kind: .nearby, id: id, date: date))
+        }
+        for record in log.records.values {
+            let date = eventDate(area: record.capturedAt, noticed: record.recordedAt, recordings: recordings)
+            events.append(RecordingEvent(kind: .discovered, id: record.sightID, date: date))
+        }
+        for photo in log.photos.values {
+            events.append(RecordingEvent(kind: .captured, id: photo.sightID, date: photo.capturedAt))
+        }
+        for photo in log.album {
+            events.append(RecordingEvent(kind: .photo, id: photo.sightID, date: photo.takenAt, fileName: photo.fileName))
+        }
+        for record in log.stations.values {
+            let date = eventDate(area: record.capturedAt, noticed: record.recordedAt, recordings: recordings)
+            events.append(RecordingEvent(kind: .station, id: record.sightID, date: date))
+        }
+        for (id, date) in completed {
+            events.append(RecordingEvent(kind: .achievement, id: id, date: date))
+        }
+        return events
+    }
+
+    /// The kinds of events the capture log dates by the discovered area: worked out
+    /// anew each time (a correction moves them); the others are kept once added.
+    static let datedByArea: Set<RecordingEvent.Kind> = [.nearby, .discovered, .station, .achievement]
+
+    /// Takes the capture log's events (`others`: the times of the other recordings)
+    /// for the recording's time. Returns whether anything changed.
     @discardableResult
-    mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:]) -> Bool {
-        var found: [RecordingEvent] = []
-        for (id, date) in log.nearby where contains(date) {
-            found.append(RecordingEvent(kind: .nearby, id: id, date: date))
-        }
-        for record in log.records.values where contains(record.capturedAt) {
-            found.append(RecordingEvent(kind: .discovered, id: record.sightID, date: record.capturedAt))
-        }
-        for photo in log.photos.values where contains(photo.capturedAt) {
-            found.append(RecordingEvent(kind: .captured, id: photo.sightID, date: photo.capturedAt))
-        }
-        for photo in log.album where contains(photo.takenAt) {
-            found.append(RecordingEvent(kind: .photo, id: photo.sightID, date: photo.takenAt, fileName: photo.fileName))
-        }
-        for record in log.stations.values where contains(record.capturedAt) {
-            found.append(RecordingEvent(kind: .station, id: record.sightID, date: record.capturedAt))
-        }
-        for (id, date) in completed where contains(date) {
-            found.append(RecordingEvent(kind: .achievement, id: id, date: date))
-        }
-        let known = Set(events.map(EventKey.init))
-        let added = found.filter { !known.contains(EventKey($0)) }
-        guard !added.isEmpty else { return false }
-        events = (events + added).sorted {
+    mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:], others: [DateInterval] = []) -> Bool {
+        attribute(Self.events(in: log, achievements: completed, recordings: others + [interval]))
+    }
+
+    /// Takes the events (`events(in:)`) in the recording's time: those dated by the
+    /// discovered area as they are now, sights captured and photos taken where
+    /// missing (kept even if the photo is deleted). Returns whether anything changed.
+    @discardableResult
+    mutating func attribute(_ dated: [RecordingEvent]) -> Bool {
+        let inside = dated.filter { contains($0.date) }
+        var updated = events.filter { !Self.datedByArea.contains($0.kind) }
+        let known = Set(updated.map(EventKey.init))
+        updated += inside.filter { !Self.datedByArea.contains($0.kind) && !known.contains(EventKey($0)) }
+        updated += inside.filter { Self.datedByArea.contains($0.kind) }
+        updated.sort {
             ($0.date, Self.order($0.kind), $0.id, $0.fileName ?? "") < ($1.date, Self.order($1.kind), $1.id, $1.fileName ?? "")
         }
+        guard !Self.sameEvents(updated, events) else { return false }
+        events = updated
         return true
+    }
+
+    /// The same events, their times to the millisecond (as files keep them).
+    private static func sameEvents(_ a: [RecordingEvent], _ b: [RecordingEvent]) -> Bool {
+        a.count == b.count && zip(a, b).allSatisfy { x, y in
+            x.kind == y.kind && x.id == y.id && x.fileName == y.fileName && abs(x.date.timeIntervalSince(y.date)) < 0.002
+        }
     }
 
     private static func order(_ kind: RecordingEvent.Kind) -> Int {
@@ -223,15 +284,21 @@ public struct RecordingLog: Codable, Equatable, Sendable {
         return true
     }
 
-    /// Adds the capture log's events to every recording; returns whether any changed.
+    /// Gives every recording the capture log's events in its time (the achievements
+    /// `completed`: ID → when, from `Recording.captureDates`; `running`: a recording
+    /// under way, not kept yet). Returns whether any changed.
     @discardableResult
-    public mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:]) -> Bool {
+    public mutating func attribute(_ log: CaptureLog, achievements completed: [String: Date] = [:], running: DateInterval? = nil) -> Bool {
+        let dated = Recording.events(in: log, achievements: completed, recordings: intervals + (running.map { [$0] } ?? []))
         var changed = false
-        for index in recordings.indices where recordings[index].attribute(log, achievements: completed) {
+        for index in recordings.indices where recordings[index].attribute(dated) {
             changed = true
         }
         return changed
     }
+
+    /// The recordings' times.
+    public var intervals: [DateInterval] { recordings.map(\.interval) }
 
     // MARK: Codable (lenient about single damaged recordings)
 
@@ -254,19 +321,33 @@ public struct RecordingLog: Codable, Equatable, Sendable {
         try c.encode(hasRecovered, forKey: .hasRecovered)
     }
 
-    /// The JSON of the log (ISO 8601 dates), as stored and exported.
+    /// The JSON of the log (ISO 8601 dates to the millisecond), as stored and exported.
     public func encoded(pretty: Bool = false) throws -> Data {
         let encoder = JSONEncoder()
-        encoder.dateEncodingStrategy = .iso8601
+        encoder.dateEncodingStrategy = .custom { date, encoder in
+            var container = encoder.singleValueContainer()
+            try container.encode(date.formatted(Self.preciseDates))
+        }
         encoder.outputFormatting = pretty ? [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes] : [.sortedKeys]
         return try encoder.encode(self)
     }
 
+    /// Reads the JSON of a log (dates with or without fractions of a second).
     public static func decode(_ data: Data) throws -> RecordingLog {
         let decoder = JSONDecoder()
-        decoder.dateDecodingStrategy = .iso8601
+        decoder.dateDecodingStrategy = .custom { decoder in
+            let container = try decoder.singleValueContainer()
+            let text = try container.decode(String.self)
+            if let date = try? preciseDates.parse(text) { return date }
+            if let date = try? Date.ISO8601FormatStyle().parse(text) { return date }
+            throw DecodingError.dataCorruptedError(in: container, debugDescription: "Not an ISO 8601 date: \(text)") // not localized
+        }
         return try decoder.decode(RecordingLog.self, from: data)
     }
+
+    /// ISO 8601 with milliseconds: a recording's times must not cut off the
+    /// positions at its ends (`RecordingDiscovery`).
+    static let preciseDates = Date.ISO8601FormatStyle(includingFractionalSeconds: true)
 }
 
 /// The recordings of a data source as a JSON file (like `FileCaptureStore`).
@@ -292,6 +373,16 @@ public struct FileRecordingStore: Sendable {
     public func save(_ log: RecordingLog) throws {
         try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
         try log.encoded().write(to: url, options: .atomic)
+    }
+
+    /// Moves a file that cannot be read out of the way, next to it
+    /// (`<name>.damaged-<time>.json`), so that nothing is written over it. Returns where.
+    @discardableResult
+    public func moveAside(now: Date = Date()) throws -> URL {
+        let name = url.deletingPathExtension().lastPathComponent + ".damaged-\(Int(now.timeIntervalSince1970))" // not localized: a file name
+        let aside = url.deletingLastPathComponent().appendingPathComponent(name).appendingPathExtension(url.pathExtension)
+        try FileManager.default.moveItem(at: url, to: aside)
+        return aside
     }
 
     public func delete() throws {

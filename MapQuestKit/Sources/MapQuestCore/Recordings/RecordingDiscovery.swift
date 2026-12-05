@@ -26,6 +26,12 @@ public actor RecordingDiscovery {
 
     static let marker = "@rec:"
 
+    /// Positions this close (seconds) before a recording's start or after its end are
+    /// its own: its times may be less precise than theirs (recovered ones come from
+    /// the track's 0.1 s steps; files from before milliseconds were kept have whole
+    /// seconds). Only a recording started again within a second shares area this way.
+    public static let timeSlack: TimeInterval = 1
+
     /// The area the recording uncovered for the model's layer; `caches`: keep the
     /// result in the store (not needed for its figure alone). `progress`: positions done / to do.
     public func newArea(
@@ -35,14 +41,17 @@ public actor RecordingDiscovery {
         if empty.contains(layer) { return .empty(layer: model.layer) }
         if let cached = try await cached(layer, model: model) { return cached }
 
-        let during = try await store.samples(matching: LocationQuery(from: recording.start, to: recording.end.addingTimeInterval(0.001)))
+        let slack = Self.timeSlack
+        let during = try await store.samples(matching: LocationQuery(
+            from: recording.start.addingTimeInterval(-slack), to: recording.end.addingTimeInterval(slack)
+        ))
         guard let box = GeoBoundingBox(containing: during.map(\.coordinate)) else {
             empty.insert(layer)
             return .empty(layer: model.layer)
         }
         let near = box.expanded(byMeters: 2 * model.maximumReach + 10)
         let before = try await store.samples(matching: LocationQuery(
-            tiles: TileRange(covering: near, zoom: DiscoveryGrid.zoom), boundingBox: near, to: recording.start
+            tiles: TileRange(covering: near, zoom: DiscoveryGrid.zoom), boundingBox: near, to: recording.start.addingTimeInterval(-slack)
         ))
         let scratch = InMemoryDataStore()
         let (area, _) = try await Self.newArea(during: during, before: before, model: model, scratch: scratch, progress: progress)
