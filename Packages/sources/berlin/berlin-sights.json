@@ -421,10 +421,10 @@
    "name": "Zoologischer Garten (Elefantentor)",
    "nameEn": "Berlin Zoo (Elephant Gate)",
    "category": "zoo",
-   "latitude": 52.5051,
-   "longitude": 13.3377,
+   "latitude": 52.5057,
+   "longitude": 13.3398,
    "radius": 50,
-   "district": "Charlottenburg-Wilmersdorf"
+   "district": "Mitte"
   },
   {
    "id": "maerkisches-museum",

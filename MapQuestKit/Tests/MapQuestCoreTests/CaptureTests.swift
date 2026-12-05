@@ -54,6 +54,33 @@ final class CaptureTests: XCTestCase {
         XCTAssertEqual(catalog["neptunbrunnen"]?.category, .fountain)
         XCTAssertEqual(catalog["reichstag"]?.category, .government)
         XCTAssertEqual(catalog["markthalle-neun"]?.district, "Friedrichshain-Kreuzberg")
+        // The zoo is the Elephant Gate on Budapester Straße (Wikidata Q1326294), next
+        // to the aquarium – not 150 m further west, where it was until 2026.12.05.
+        let zoo = try XCTUnwrap(catalog["zoo"])
+        XCTAssertLessThan(zoo.coordinate.distance(to: GeoCoordinate(latitude: 52.505658, longitude: 13.339771)), 15)
+        XCTAssertEqual(zoo.district, "Mitte")
+    }
+
+    /// A sight moved by a package update keeps its capture: captures are kept by the
+    /// sight's ID, and even the one-off undoing of discoveries the area does not reach
+    /// leaves photographed sights alone.
+    func testMovedSightKeepsItsCapture() throws {
+        let before = Sight(id: "zoo", name: "Zoo", category: .zoo, latitude: 52.5051, longitude: 13.3377, radius: 50)
+        let after = Sight(id: "zoo", name: "Zoo", category: .zoo, latitude: 52.5057, longitude: 13.3398, radius: 50)
+        let early = Date(timeIntervalSince1970: 1_000)
+        let area = snapshot([piece(around: before.coordinate, half: 60, discovered: early)])
+        var log = CaptureLog()
+        XCTAssertEqual(SightCapture.update(&log, sights: [before], snapshots: [area]).map(\.sightID), ["zoo"])
+        log.addPhoto(TakenPhoto(sightID: "zoo", takenAt: early.addingTimeInterval(60), latitude: 52.5051, longitude: 13.3377, fileName: "zoo.jpg"))
+        let stored = try JSONDecoder().decode(CaptureLog.self, from: JSONEncoder().encode(log))
+        var moved = stored
+        XCTAssertNil(SightCapture.captureDate(of: after, in: [area]), "the area no longer reaches it")
+        XCTAssertEqual(SightCapture.forgetUnreached(&moved, sights: [after], snapshots: [area]), [])
+        XCTAssertTrue(SightCapture.update(&moved, sights: [after], snapshots: [area]).isEmpty)
+        XCTAssertTrue(moved.isDiscovered("zoo"))
+        XCTAssertTrue(moved.isCaptured("zoo"))
+        XCTAssertEqual(moved.records["zoo"]?.capturedAt, early)
+        XCTAssertEqual(moved.photos(of: "zoo").map(\.fileName), ["zoo.jpg"])
     }
 
     func testCaptureRule() throws {

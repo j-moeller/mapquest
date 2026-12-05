@@ -2,7 +2,7 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.berlin",
- "version": "2026.11.18",
+ "version": "2026.12.05",
  "title": {
   "en": "Berlin",
   "de": "Berlin"
@@ -3332,10 +3332,10 @@
     "en": "Berlin Zoo (Elephant Gate)"
    },
    "category": "zoo",
-   "latitude": 52.5051,
-   "longitude": 13.3377,
+   "latitude": 52.5057,
+   "longitude": 13.3398,
    "radius": 50,
-   "district": "Charlottenburg-Wilmersdorf",
+   "district": "Mitte",
    "wikidata": "Q154828",
    "entry": {
     "en": {
