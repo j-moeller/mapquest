@@ -10,9 +10,9 @@ Berlin, where it comes from, and how to regenerate it.
 | Base map | OpenStreetMap vector tiles from OpenFreeMap (OpenMapTiles schema), drawn on the device without labels | ODbL 1.0 (© OpenStreetMap contributors), © OpenMapTiles; OpenFreeMap: free, no key | – (loaded on demand, cached on the device) |
 | District boundaries (12 Bezirke) | Amt für Statistik Berlin-Brandenburg, merged from localities by [m-hoerz/berlin-shapes](https://github.com/m-hoerz/berlin-shapes) | CC BY 3.0 DE | `App/MapQuest/Resources/Berlin/berlin-districts.geojson` |
 | City outline | Union of the districts (slivers closed, simplified to 2 m) | CC BY 3.0 DE | `App/MapQuest/Resources/Berlin/berlin-boundary.geojson` |
-| Sights (184, all 12 districts) | Curated list (`Tools/capture/berlin_sights.csv`); positions from OpenStreetMap points of interest via OpenFreeMap vector tiles (`Tools/capture/locate_sights.py`), about 50 placed by hand or from Wikidata; district from the district polygons | ODbL 1.0 (© OpenStreetMap contributors); Wikidata CC0 | `Packages/sources/berlin/berlin-sights.json` |
+| Sights (249, all 12 districts) | Curated list (`Tools/capture/berlin_sights.csv`); positions from OpenStreetMap points of interest via OpenFreeMap vector tiles (`Tools/capture/locate_sights.py`), about 50 placed by hand or from Wikidata; district from the district polygons | ODbL 1.0 (© OpenStreetMap contributors); Wikidata CC0 | `Packages/sources/berlin/berlin-sights.json` |
 | U-Bahn and S-Bahn stations (343) and lines (25) | OpenStreetMap route relations of the lines (`Tools/transit/build_stations.py`); the U6 north from Wikipedia | ODbL 1.0 (© OpenStreetMap contributors) | `Packages/sources/berlin/berlin-stations.json` |
-| Achievements (102) | Hand-written rules over the sights and their historical facts | – | `Packages/sources/berlin/berlin-achievements.json` |
+| Achievements (107) | Hand-written rules over the sights and their historical facts | – | `Packages/sources/berlin/berlin-achievements.json` |
 | German versions | Entries: German Wikipedia introductions; history: German articles and translated facts; achievements and remembrance guide translated by hand; English sight names and station explanations by hand ([docs/08](08-localization.md)) | CC BY-SA 4.0 (texts) | `berlin-sight-info-de.json`, `berlin-sight-history-de.json`, `berlin-remembrance-de.json`, `"de"` in `berlin-achievements.json`, `nameEn` in `berlin-sights.json` and `berlin-stations.json` |
 | Remembrance guide (5 chapters, 2 walks) | Hand-written: what each of the 18 places of remembrance remembers, in chapters of history, and walks between them | – | `Packages/sources/berlin/berlin-remembrance.json` |
 | Sight entries (text and photo) | Wikipedia introductions (English, else German) and lead photos from Wikimedia Commons (`Tools/capture/fetch_sight_info.py`) | Texts CC BY-SA 4.0; photos per entry (author and licence in the file) | `Packages/sources/berlin/berlin-sight-info.json` |
@@ -50,7 +50,7 @@ python3 Tools/berlin/make_demo_data.py
 
 ### Sights
 
-The capture component's sights are a curated list of 184 places in all twelve
+The capture component's sights are a curated list of 249 places in all twelve
 districts – landmarks, museums, palaces, churches, viewpoints, memorials,
 parks, squares, fountains, markets and market halls, seats of government and
 town halls, cemeteries, arenas and concert halls, clubs (Berghain, Tresor,
@@ -63,7 +63,17 @@ Hahneberg and Gatow airfield in Spandau; Karlshorst, where the war in Europe
 ended, in Lichtenberg; the Spreepark, the Olympic regatta course and the
 Müggelsee in Köpenick; the windmill, the Gründerzeitmuseum and the memorial
 to the Sinti and Roma camp in Marzahn; the Weißensee Jewish cemetery, the
-Schönholzer Heide memorial and Bürgerpark in Pankow.
+Schönholzer Heide memorial and Bürgerpark in Pankow. Historic churches and the
+great parks have the most: 23 village churches, from Marienfelde's of about
+1220 to the Baroque ones of Schöneberg, Zehlendorf and Lübars; town churches
+from the Parochialkirche to Fritz Höger's church on Hohenzollernplatz and the
+Russian Orthodox cathedral, with Schinkel's four suburban churches; the
+Tiergarten, Treptower Park, Viktoriapark, Görlitzer Park, Park am Gleisdreieck,
+the Südgelände and the Volksparks from Friedrichshain (1848) to Prenzlauer Berg.
+Lichtenberg and Stralau have their own: the Stralauer Spitze, the Rummelsburger
+Bucht, the Erlöserkirche, St. Mauritius, the Coptic church in the former
+Glaubenskirche, the Theater an der Parkaue, the Stadtpark, the Fennpfuhlpark, the
+Landschaftspark Herzberge and the Dong Xuan Center.
 `Tools/capture/locate_sights.py` finds each one by name among the
 OpenStreetMap points of interest of the zoom-14 OpenFreeMap tiles around its
 approximate position: stops, entrances and signs only if nothing else

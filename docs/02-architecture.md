@@ -477,7 +477,7 @@ districts): docs/07-peine-data.md.
 
 ## Capture (the capture component)
 
-A separate component on top of the discovered area: **sights** – 184 places
+A separate component on top of the discovered area: **sights** – 249 places
 all over Berlin (every district) and 55 in Braunschweig, from curated lists –
 are *discovered* once the fog of war around them is lifted (their entries
 unlock) and *captured* once you photograph them there; **stations** – the 343
@@ -750,7 +750,7 @@ it.
 ## Achievements
 
 Goals made of sights (`MapQuestCore/Capture/Achievement.swift`, the packages'
-`achievements`; Berlin has 102, Braunschweig 33; each package's are resolved
+`achievements`; Berlin has 107, Braunschweig 33; each package's are resolved
 against its own scope only – its sights and those of the packages it includes,
 `AchievementBook.merged` of one book per package – so Berlin's churches never
 include Braunschweig's). Each has a group, title,

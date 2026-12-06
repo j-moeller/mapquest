@@ -358,7 +358,7 @@ copies the bundles into the app (`App/MapQuest/Resources/Packages`, unless
 | `mapquest.peine.churches` – Peine churches | | 17 | 1 | both chronicles |
 | `mapquest.peine.remembrance` – Peine remembers | | 8 places of remembrance | | 2 chapters, a walk |
 
-Together: Berlin 184 sights and 102 achievements, Braunschweig 55 and 33 – as
+Together: Berlin 249 sights and 107 achievements, Braunschweig 55 and 33 – as
 before packages – and Peine 57 and 28 ([docs/07](07-peine-data.md)). Duttenstedt's
 church is in two parts (Duttenstedt, churches): the same ID, one sight. Licences: texts Wikipedia (CC BY-SA 4.0), photos Wikimedia
 Commons (per photo), facts Wikidata (CC0, hand-checked), positions

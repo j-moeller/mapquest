@@ -45,9 +45,9 @@ CITIES = {
         "name": {"en": "Berlin"},
         "parts": [
             {"suffix": "churches", "title": {"en": "Berlin churches", "de": "Berliner Kirchen"},
-             "summary": {"en": "Berlin's churches – from the medieval town churches to the cathedral – with their history and an achievement for all of them.",
-                         "de": "Berlins Kirchen – von den mittelalterlichen Stadtkirchen bis zum Dom – mit ihrer Geschichte und einem Erfolg für alle."},
-             "categories": {"church"}, "achievements": {"churches"}},
+             "summary": {"en": "Berlin's churches – from the medieval town and village churches to the cathedral – with their history, an achievement for all of them, one for the village churches and one for Schinkel's suburban churches.",
+                         "de": "Berlins Kirchen – von den mittelalterlichen Stadt- und Dorfkirchen bis zum Dom – mit ihrer Geschichte, einem Erfolg für alle, einem für die Dorfkirchen und einem für Schinkels Vorstadtkirchen."},
+             "categories": {"church"}, "achievements": {"churches", "village-churches", "schinkel-suburban-churches"}},
             {"suffix": "remembrance", "title": {"en": "Berlin remembers", "de": "Berlin erinnert"},
              "summary": {"en": "Berlin's memorials, memorial sites and cemeteries as a short history in chapters, with walks. Outside the game.",
                          "de": "Berlins Gedenkstätten, Mahnmale und Friedhöfe als kurze Geschichte in Kapiteln, mit Spaziergängen. Außerhalb des Spiels."},
@@ -58,8 +58,8 @@ CITIES = {
              "transit": True},
         ],
         "title": {"en": "Berlin", "de": "Berlin"},
-        "summary": {"en": "184 sights in all of Berlin's districts with their entries and history – who built them and who ruled then – achievements, Berlin's places of remembrance and its U-Bahn and S-Bahn.",
-                    "de": "184 Sehenswürdigkeiten in allen Berliner Bezirken mit Einträgen und Geschichte – wer sie erbaute und wer damals regierte –, Erfolgen, Berlins Gedenkorten und seiner U- und S-Bahn."},
+        "summary": {"en": "249 sights in all of Berlin's districts with their entries and history – who built them and who ruled then – achievements, Berlin's places of remembrance and its U-Bahn and S-Bahn.",
+                    "de": "249 Sehenswürdigkeiten in allen Berliner Bezirken mit Einträgen und Geschichte – wer sie erbaute und wer damals regierte –, Erfolgen, Berlins Gedenkorten und seiner U- und S-Bahn."},
     },
     "braunschweig": {
         "name": {"en": "Braunschweig"},

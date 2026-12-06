@@ -1,5 +1,5 @@
 {
- "source": "Curated list (Tools/capture/berlin_sights.csv), positions from OpenStreetMap points of interest via OpenFreeMap vector tiles (© OpenStreetMap contributors, ODbL); positions marked @manual from Wikidata (CC0)",
+ "source": "Curated list (Tools/capture/berlin_sights.csv), positions from OpenStreetMap points of interest via OpenFreeMap vector tiles (© OpenStreetMap contributors, ODbL); positions marked @manual from Wikidata (CC0) or the Wikipedia lists of listed monuments (Niedersächsischer Denkmalatlas)",
  "sights": [
   {
    "id": "brandenburger-tor",
@@ -1774,6 +1774,652 @@
    "longitude": 13.39691,
    "radius": 30,
    "district": "Mitte"
+  },
+  {
+   "id": "stralauer-spitze",
+   "name": "Stralauer Spitze",
+   "nameEn": "Stralau Point",
+   "category": "park",
+   "latitude": 52.488797,
+   "longitude": 13.482676,
+   "radius": 60,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "dorfkirche-stralau",
+   "name": "Dorfkirche Stralau",
+   "nameEn": "Stralau Village Church",
+   "category": "church",
+   "latitude": 52.491169,
+   "longitude": 13.479136,
+   "radius": 30,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "rummelsburger-bucht",
+   "name": "Rummelsburger Bucht",
+   "nameEn": "Rummelsburg Bay",
+   "category": "park",
+   "latitude": 52.4948,
+   "longitude": 13.4795,
+   "radius": 150,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "erloeserkirche-rummelsburg",
+   "name": "Erlöserkirche Rummelsburg",
+   "nameEn": "Church of the Redeemer (Rummelsburg)",
+   "category": "church",
+   "latitude": 52.501417,
+   "longitude": 13.481238,
+   "radius": 30,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "st-mauritius-lichtenberg",
+   "name": "St. Mauritius (Lichtenberg)",
+   "nameEn": "St. Maurice's Church (Lichtenberg)",
+   "category": "church",
+   "latitude": 52.511677,
+   "longitude": 13.477848,
+   "radius": 30,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "theater-an-der-parkaue",
+   "name": "Theater an der Parkaue",
+   "category": "culture",
+   "latitude": 52.516995,
+   "longitude": 13.477204,
+   "radius": 40,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "stadtpark-lichtenberg",
+   "name": "Stadtpark Lichtenberg",
+   "nameEn": "Lichtenberg Town Park",
+   "category": "park",
+   "latitude": 52.518398,
+   "longitude": 13.477199,
+   "radius": 60,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "koptische-kirche-lichtenberg",
+   "name": "Koptisch-orthodoxe Kirche St. Antonius und St. Schenuti",
+   "nameEn": "Coptic Orthodox Church of St. Anthony and St. Shenouda",
+   "category": "church",
+   "latitude": 52.514902,
+   "longitude": 13.489618,
+   "radius": 30,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "dong-xuan-center",
+   "name": "Dong Xuan Center",
+   "category": "market",
+   "latitude": 52.5267,
+   "longitude": 13.4909,
+   "radius": 80,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "fennpfuhlpark",
+   "name": "Fennpfuhlpark",
+   "nameEn": "Fennpfuhl Park",
+   "category": "park",
+   "latitude": 52.529874,
+   "longitude": 13.476282,
+   "radius": 80,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "alte-pfarrkirche-lichtenberg",
+   "name": "Alte Pfarrkirche Lichtenberg",
+   "nameEn": "Old Parish Church Lichtenberg",
+   "category": "church",
+   "latitude": 52.521202,
+   "longitude": 13.479913,
+   "radius": 30,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "landschaftspark-herzberge",
+   "name": "Landschaftspark Herzberge",
+   "nameEn": "Herzberge Landscape Park",
+   "category": "park",
+   "latitude": 52.520357,
+   "longitude": 13.508222,
+   "radius": 100,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "volkspark-friedrichshain",
+   "name": "Volkspark Friedrichshain",
+   "nameEn": "Friedrichshain People's Park",
+   "category": "park",
+   "latitude": 52.527159,
+   "longitude": 13.432149,
+   "radius": 120,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "volkspark-prenzlauer-berg",
+   "name": "Volkspark Prenzlauer Berg",
+   "nameEn": "Prenzlauer Berg People's Park",
+   "category": "park",
+   "latitude": 52.53579,
+   "longitude": 13.463209,
+   "radius": 100,
+   "district": "Pankow"
+  },
+  {
+   "id": "volkspark-anton-saefkow",
+   "name": "Volkspark Anton Saefkow",
+   "nameEn": "Anton Saefkow People's Park",
+   "category": "park",
+   "latitude": 52.537402,
+   "longitude": 13.440109,
+   "radius": 80,
+   "district": "Pankow"
+  },
+  {
+   "id": "volkspark-am-weinbergsweg",
+   "name": "Volkspark am Weinbergsweg",
+   "nameEn": "Weinbergsweg People's Park",
+   "category": "park",
+   "latitude": 52.532374,
+   "longitude": 13.401282,
+   "radius": 60,
+   "district": "Mitte"
+  },
+  {
+   "id": "volkspark-wuhlheide",
+   "name": "Volkspark Wuhlheide",
+   "nameEn": "Wuhlheide People's Park",
+   "category": "park",
+   "latitude": 52.466667,
+   "longitude": 13.526389,
+   "radius": 150,
+   "district": "Treptow-Köpenick"
+  },
+  {
+   "id": "volkspark-hasenheide",
+   "name": "Volkspark Hasenheide",
+   "nameEn": "Hasenheide People's Park",
+   "category": "park",
+   "latitude": 52.484505,
+   "longitude": 13.416731,
+   "radius": 120,
+   "district": "Neukölln"
+  },
+  {
+   "id": "volkspark-jungfernheide",
+   "name": "Volkspark Jungfernheide",
+   "nameEn": "Jungfernheide People's Park",
+   "category": "park",
+   "latitude": 52.543889,
+   "longitude": 13.290833,
+   "radius": 120,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "volkspark-wilmersdorf",
+   "name": "Volkspark Wilmersdorf",
+   "nameEn": "Wilmersdorf People's Park",
+   "category": "park",
+   "latitude": 52.483385,
+   "longitude": 13.325504,
+   "radius": 100,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "volkspark-mariendorf",
+   "name": "Volkspark Mariendorf",
+   "nameEn": "Mariendorf People's Park",
+   "category": "park",
+   "latitude": 52.442471,
+   "longitude": 13.389738,
+   "radius": 100,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "tiergarten",
+   "name": "Großer Tiergarten",
+   "nameEn": "Tiergarten",
+   "category": "park",
+   "latitude": 52.513333,
+   "longitude": 13.358333,
+   "radius": 150,
+   "district": "Mitte"
+  },
+  {
+   "id": "treptower-park",
+   "name": "Treptower Park",
+   "category": "park",
+   "latitude": 52.490278,
+   "longitude": 13.47,
+   "radius": 100,
+   "district": "Treptow-Köpenick"
+  },
+  {
+   "id": "viktoriapark",
+   "name": "Viktoriapark",
+   "nameEn": "Victoria Park",
+   "category": "park",
+   "latitude": 52.488889,
+   "longitude": 13.380556,
+   "radius": 80,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "goerlitzer-park",
+   "name": "Görlitzer Park",
+   "category": "park",
+   "latitude": 52.496578,
+   "longitude": 13.437604,
+   "radius": 100,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "park-am-gleisdreieck",
+   "name": "Park am Gleisdreieck",
+   "nameEn": "Gleisdreieck Park",
+   "category": "park",
+   "latitude": 52.494997,
+   "longitude": 13.376251,
+   "radius": 120,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "lietzenseepark",
+   "name": "Lietzenseepark",
+   "nameEn": "Lietzensee Park",
+   "category": "park",
+   "latitude": 52.508431,
+   "longitude": 13.290265,
+   "radius": 80,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "suedgelaende",
+   "name": "Natur-Park Schöneberger Südgelände",
+   "nameEn": "Schöneberg Südgelände Nature Park",
+   "category": "park",
+   "latitude": 52.463982,
+   "longitude": 13.359557,
+   "radius": 100,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "kleistpark",
+   "name": "Heinrich-von-Kleist-Park",
+   "nameEn": "Kleist Park",
+   "category": "park",
+   "latitude": 52.492083,
+   "longitude": 13.359091,
+   "radius": 60,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "parochialkirche",
+   "name": "Parochialkirche",
+   "nameEn": "Parochial Church",
+   "category": "church",
+   "latitude": 52.517024,
+   "longitude": 13.412998,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "sophienkirche",
+   "name": "Sophienkirche",
+   "nameEn": "Sophia Church",
+   "category": "church",
+   "latitude": 52.525559,
+   "longitude": 13.400166,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "friedrichswerdersche-kirche",
+   "name": "Friedrichswerdersche Kirche",
+   "nameEn": "Friedrichswerder Church",
+   "category": "church",
+   "latitude": 52.515888,
+   "longitude": 13.397516,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "matthaeuskirche",
+   "name": "St.-Matthäus-Kirche",
+   "nameEn": "St. Matthew's Church",
+   "category": "church",
+   "latitude": 52.507945,
+   "longitude": 13.367465,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "elisabethkirche",
+   "name": "Elisabethkirche",
+   "nameEn": "St. Elizabeth's Church",
+   "category": "church",
+   "latitude": 52.533098,
+   "longitude": 13.397205,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "johanniskirche-moabit",
+   "name": "Johanniskirche Moabit",
+   "nameEn": "St. John's Church (Moabit)",
+   "category": "church",
+   "latitude": 52.525031,
+   "longitude": 13.349821,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "paulskirche-gesundbrunnen",
+   "name": "St.-Pauls-Kirche Gesundbrunnen",
+   "nameEn": "St. Paul's Church (Gesundbrunnen)",
+   "category": "church",
+   "latitude": 52.552184,
+   "longitude": 13.380489,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "st-michael",
+   "name": "St.-Michael-Kirche",
+   "nameEn": "St. Michael's Church",
+   "category": "church",
+   "latitude": 52.507197,
+   "longitude": 13.419381,
+   "radius": 30,
+   "district": "Mitte"
+  },
+  {
+   "id": "thomaskirche",
+   "name": "St.-Thomas-Kirche",
+   "nameEn": "St. Thomas' Church",
+   "category": "church",
+   "latitude": 52.505362,
+   "longitude": 13.42658,
+   "radius": 30,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "emmauskirche",
+   "name": "Emmauskirche",
+   "nameEn": "Emmaus Church",
+   "category": "church",
+   "latitude": 52.499971,
+   "longitude": 13.430851,
+   "radius": 30,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "samariterkirche",
+   "name": "Samariterkirche",
+   "nameEn": "Samaritan Church",
+   "category": "church",
+   "latitude": 52.51798,
+   "longitude": 13.466524,
+   "radius": 30,
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "luisenkirche",
+   "name": "Luisenkirche",
+   "nameEn": "Luise Church",
+   "category": "church",
+   "latitude": 52.51721,
+   "longitude": 13.302469,
+   "radius": 30,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kirche-am-hohenzollernplatz",
+   "name": "Kirche am Hohenzollernplatz",
+   "nameEn": "Church on Hohenzollernplatz",
+   "category": "church",
+   "latitude": 52.494255,
+   "longitude": 13.327135,
+   "radius": 30,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "auferstehungskathedrale",
+   "name": "Christi-Auferstehungs-Kathedrale",
+   "nameEn": "Russian Orthodox Cathedral of the Resurrection",
+   "category": "church",
+   "latitude": 52.488023,
+   "longitude": 13.307823,
+   "radius": 30,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "st-laurentius-koepenick",
+   "name": "Stadtkirche St. Laurentius",
+   "nameEn": "St. Lawrence's Church (Köpenick)",
+   "category": "church",
+   "latitude": 52.446607,
+   "longitude": 13.57569,
+   "radius": 30,
+   "district": "Treptow-Köpenick"
+  },
+  {
+   "id": "dorfkirche-marienfelde",
+   "name": "Dorfkirche Marienfelde",
+   "nameEn": "Marienfelde Village Church",
+   "category": "church",
+   "latitude": 52.412174,
+   "longitude": 13.367642,
+   "radius": 30,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "dorfkirche-mariendorf",
+   "name": "Dorfkirche Mariendorf",
+   "nameEn": "Mariendorf Village Church",
+   "category": "church",
+   "latitude": 52.439475,
+   "longitude": 13.387157,
+   "radius": 30,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "dorfkirche-tempelhof",
+   "name": "Dorfkirche Tempelhof",
+   "nameEn": "Tempelhof Village Church",
+   "category": "church",
+   "latitude": 52.463586,
+   "longitude": 13.383182,
+   "radius": 30,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "dorfkirche-lichtenrade",
+   "name": "Dorfkirche Lichtenrade",
+   "nameEn": "Lichtenrade Village Church",
+   "category": "church",
+   "latitude": 52.391558,
+   "longitude": 13.410471,
+   "radius": 30,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "dorfkirche-schoeneberg",
+   "name": "Dorfkirche Schöneberg",
+   "nameEn": "Schöneberg Village Church",
+   "category": "church",
+   "latitude": 52.482917,
+   "longitude": 13.349444,
+   "radius": 30,
+   "district": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "dorfkirche-britz",
+   "name": "Dorfkirche Britz",
+   "nameEn": "Britz Village Church",
+   "category": "church",
+   "latitude": 52.447921,
+   "longitude": 13.436649,
+   "radius": 30,
+   "district": "Neukölln"
+  },
+  {
+   "id": "dorfkirche-buckow",
+   "name": "Dorfkirche Buckow",
+   "nameEn": "Buckow Village Church",
+   "category": "church",
+   "latitude": 52.421895,
+   "longitude": 13.430915,
+   "radius": 30,
+   "district": "Neukölln"
+  },
+  {
+   "id": "dorfkirche-rudow",
+   "name": "Dorfkirche Rudow",
+   "nameEn": "Rudow Village Church",
+   "category": "church",
+   "latitude": 52.418375,
+   "longitude": 13.497638,
+   "radius": 30,
+   "district": "Neukölln"
+  },
+  {
+   "id": "bethlehemskirche-rixdorf",
+   "name": "Bethlehemskirche (Rixdorf)",
+   "nameEn": "Bethlehem Church (Rixdorf)",
+   "category": "church",
+   "latitude": 52.474142,
+   "longitude": 13.447759,
+   "radius": 30,
+   "district": "Neukölln"
+  },
+  {
+   "id": "dorfkirche-dahlem",
+   "name": "St.-Annen-Kirche Dahlem",
+   "nameEn": "St. Anne's Church (Dahlem)",
+   "category": "church",
+   "latitude": 52.45868,
+   "longitude": 13.286591,
+   "radius": 30,
+   "district": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "dorfkirche-zehlendorf",
+   "name": "Dorfkirche Zehlendorf",
+   "nameEn": "Zehlendorf Village Church",
+   "category": "church",
+   "latitude": 52.435538,
+   "longitude": 13.25987,
+   "radius": 30,
+   "district": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "dorfkirche-schmargendorf",
+   "name": "Dorfkirche Schmargendorf",
+   "nameEn": "Schmargendorf Village Church",
+   "category": "church",
+   "latitude": 52.473821,
+   "longitude": 13.293988,
+   "radius": 30,
+   "district": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "dorfkirche-gatow",
+   "name": "Dorfkirche Gatow",
+   "nameEn": "Gatow Village Church",
+   "category": "church",
+   "latitude": 52.486514,
+   "longitude": 13.181646,
+   "radius": 30,
+   "district": "Spandau"
+  },
+  {
+   "id": "dorfkirche-staaken",
+   "name": "Dorfkirche Staaken",
+   "nameEn": "Staaken Village Church",
+   "category": "church",
+   "latitude": 52.530882,
+   "longitude": 13.140222,
+   "radius": 30,
+   "district": "Spandau"
+  },
+  {
+   "id": "dorfkirche-reinickendorf",
+   "name": "Dorfkirche Reinickendorf",
+   "nameEn": "Reinickendorf Village Church",
+   "category": "church",
+   "latitude": 52.575023,
+   "longitude": 13.352342,
+   "radius": 30,
+   "district": "Reinickendorf"
+  },
+  {
+   "id": "dorfkirche-luebars",
+   "name": "Dorfkirche Lübars",
+   "nameEn": "Lübars Village Church",
+   "category": "church",
+   "latitude": 52.620696,
+   "longitude": 13.357369,
+   "radius": 30,
+   "district": "Reinickendorf"
+  },
+  {
+   "id": "dorfkirche-pankow",
+   "name": "Dorfkirche Pankow",
+   "nameEn": "Pankow Village Church",
+   "category": "church",
+   "latitude": 52.570651,
+   "longitude": 13.408674,
+   "radius": 30,
+   "district": "Pankow"
+  },
+  {
+   "id": "taborkirche-hohenschoenhausen",
+   "name": "Taborkirche Hohenschönhausen",
+   "nameEn": "Tabor Church (Hohenschönhausen)",
+   "category": "church",
+   "latitude": 52.548752,
+   "longitude": 13.507653,
+   "radius": 30,
+   "district": "Lichtenberg"
+  },
+  {
+   "id": "dorfkirche-biesdorf",
+   "name": "Dorfkirche Biesdorf",
+   "nameEn": "Biesdorf Village Church",
+   "category": "church",
+   "latitude": 52.509071,
+   "longitude": 13.555461,
+   "radius": 30,
+   "district": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "dorfkirche-kaulsdorf",
+   "name": "Dorfkirche Kaulsdorf",
+   "nameEn": "Kaulsdorf Village Church",
+   "category": "church",
+   "latitude": 52.508222,
+   "longitude": 13.58085,
+   "radius": 30,
+   "district": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "dorfkirche-mahlsdorf",
+   "name": "Alte Pfarrkirche Mahlsdorf",
+   "nameEn": "Old Parish Church Mahlsdorf",
+   "category": "church",
+   "latitude": 52.5061,
+   "longitude": 13.612441,
+   "radius": 30,
+   "district": "Marzahn-Hellersdorf"
   }
  ]
 }
