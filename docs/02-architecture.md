@@ -378,6 +378,13 @@ file name, as the capture log does; the manifest's photo list maps it to its
 file in the archive. The recordings' diff areas are not in it – caches, worked
 out again.
 
+Times outside the positions are ISO 8601 in whole seconds, which every version
+of the app reads – the capture log as on the device (with `exact` marks and
+when visits were noticed), the recordings with their start and end also to the
+millisecond beside them (`preciseStart`, `preciseEnd`: the first version with
+recordings drops a recording whose times have fractions). Fields added later
+are optional and ignored by older versions, so the format version stays 2.
+
 Track values keep the track's precision (0.1 s, 10⁻⁶°, 0.1 m), so a round trip
 is exact (tested). JSON is deflated where the platform has it (Apple's
 Compression framework), photos are stored as they are; the reader also takes
@@ -386,7 +393,15 @@ either **replaces** the selected data source (a database on the device:
 positions, track, captures, recordings, photos and settings; then the layers are
 rebuilt and gaps looked for again, and the imported captures are checked against
 the rebuilt area – quietly, not the area from before) or becomes a **new
-view-only data source**.
+view-only data source**. It first reads and checks everything – key positions,
+every day of the track, capture log, recordings (`DataArchive.Reader.check`) –
+and writes the photos, each checked against its hash, into a folder of their
+own (`CaptureModel.stagePhotos`): a damaged export replaces nothing. Only then
+are the positions replaced and the photo folder swapped in. A recording under
+way in the data source replaced ends without being kept (its positions are
+replaced) and starts again afterwards. An export fails rather than leave out a
+capture log or recordings file that cannot be read (the iPhone not unlocked
+since it started): imported again, it would replace them with nothing.
 
 ### Energy
 

@@ -346,6 +346,37 @@ final class RecordingTests: XCTestCase {
 
     // MARK: Export
 
+    /// The first version with recordings reads their times as whole seconds and drops a
+    /// recording that has fractions: the files keep whole seconds holding the recording, the
+    /// milliseconds beside them; files in between (milliseconds in `start`, `end`) still read.
+    func testRecordingFilesStayReadableByTheFirstVersion() throws {
+        let start = base.addingTimeInterval(0.25), end = base.addingTimeInterval(600.5)
+        var recording = Recording(start: start, end: end, isRecovered: true)
+        recording.events = [RecordingEvent(kind: .discovered, id: "dom", date: base.addingTimeInterval(30.7))]
+        let data = try RecordingLog(recordings: [recording], hasRecovered: true).encoded()
+        // As that version decodes (strict ISO 8601).
+        struct First: Decodable {
+            struct Event: Decodable { var kind: String; var id: String; var date: Date }
+            struct Entry: Decodable { var id: UUID; var start: Date; var end: Date; var events: [Event] }
+            var recordings: [Entry]
+        }
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        let first = try decoder.decode(First.self, from: data)
+        XCTAssertEqual(first.recordings.first?.start, base, "the second it began in")
+        XCTAssertEqual(first.recordings.first?.end, base.addingTimeInterval(601), "the second after it ended")
+        XCTAssertEqual(first.recordings.first?.events.first?.date, base.addingTimeInterval(30))
+        // This version: to the millisecond.
+        let read = try RecordingLog.decode(data).recordings[0]
+        XCTAssertEqual(read.start.timeIntervalSince(start), 0, accuracy: 0.001)
+        XCTAssertEqual(read.end.timeIntervalSince(end), 0, accuracy: 0.001)
+        // A file in between.
+        let between = #"{"version":1,"hasRecovered":true,"recordings":[{"id":"\#(recording.id.uuidString)","start":"2026-05-28T20:26:40.250Z","end":"2026-05-28T20:36:40.500Z","events":[]}]}"#
+        let old = try RecordingLog.decode(Data(between.utf8)).recordings[0]
+        XCTAssertEqual(old.start.timeIntervalSince(start), 0, accuracy: 0.001)
+        XCTAssertEqual(old.end.timeIntervalSince(end), 0, accuracy: 0.001)
+    }
+
     func testExportsCarryRecordingsAndOlderOnesRecoverThem() async throws {
         let points = walk(from: 0, seconds: 900) + walk(from: 3_600, seconds: 900)
         let store = InMemoryDataStore()

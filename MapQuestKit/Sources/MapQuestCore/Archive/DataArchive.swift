@@ -16,7 +16,11 @@ import Foundation
 /// Times of positions are seconds since 1970-01-01 UTC; coordinates WGS84 degrees;
 /// altitudes and accuracies metres (accuracy −1: invalid). Track values keep the
 /// track's own precision (0.1 s, 10⁻⁶ degree, 0.1 m), so an import restores them
-/// exactly; key positions keep their IDs and their times to the microsecond.
+/// exactly; key positions keep their IDs and their times to the microsecond. Other
+/// times are ISO 8601 in whole seconds, which every version reads (the capture log's
+/// and the recordings' files are the same); recordings also keep their start and end
+/// to the millisecond (`Recording` coding). Fields added later are optional, and
+/// older versions ignore them – the format version changes only when they could not.
 ///
 /// Versions: 1 has no recordings – importing it recovers them from the track
 /// (`RecordingRecovery`); 2 adds `recordings/recordings.json` and its count in the manifest.
@@ -245,7 +249,8 @@ public enum DataArchive {
     positions/samples.json      the key positions the discovered area is computed from
     positions/track/<day>.json  every recorded position, one file per UTC day; rows are
                                 [time, latitude, longitude, altitude, horizontalAccuracy, verticalAccuracy]
-    captures/log.json           sights near, discovered and captured, stations collected, photo records
+    captures/log.json           sights near, discovered and captured, stations collected, photo records;
+                                a visit dated by the position that reached the place has "exact": true
     recordings/recordings.json  the recordings: start, end, distance walked, area uncovered per
                                 layer (m²), where they went, and what happened in them (sights
                                 near, discovered and captured, photos, stations, achievements)
@@ -256,7 +261,8 @@ public enum DataArchive {
 
     Times of positions are seconds since 1970-01-01 UTC, coordinates WGS84 degrees,
     altitudes and accuracies metres (an accuracy of -1 means invalid). Other times
-    are ISO 8601.
+    are ISO 8601 in whole seconds; a recording's start and end are also kept to the
+    millisecond (preciseStart, preciseEnd).
 
     Format versions: 1 had no recordings (importing it recovers them from the
     track); 2 added recordings/recordings.json.
@@ -333,6 +339,23 @@ public enum DataArchive {
         /// The sight packages installed when exported, as one bundle file (`SightPackageFile`).
         public func sightPackages() throws -> Data? {
             zip.contains(DataArchive.sightPackagesFile) ? try zip.data(DataArchive.sightPackagesFile) : nil
+        }
+
+        /// Reads everything an import takes – key positions, every day of the track, the
+        /// capture log, the recordings – without keeping it: an import checks first, so
+        /// that a damaged export replaces nothing. (The photos are checked as they are
+        /// restored – into a folder of their own first: `restorePhotos`.) `progress`: the share done.
+        public func check(progress: ((Double) -> Void)? = nil) throws {
+            let steps = Double(manifest.trackDays.count + 2)
+            _ = try samples()
+            progress?(1 / steps)
+            for (index, day) in manifest.trackDays.enumerated() {
+                _ = try trackPoints(day: day)
+                progress?(Double(index + 2) / steps)
+            }
+            _ = try captureLog()
+            _ = try recordings()
+            progress?(1)
         }
 
         /// Writes the photos under their own file names into `directory`, each checked

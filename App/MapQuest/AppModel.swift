@@ -1044,12 +1044,12 @@ final class AppModel: ObservableObject {
         let track = try await store.trackPoints()
         let export = DataArchive.Export(
             source: .init(id: profile.id, name: profile.name), app: Self.appVersion,
-            samples: samples, track: track, captureLog: captures.log(for: profile.id),
+            samples: samples, track: track, captureLog: try captures.logForExport(profile.id),
             photoDirectory: CaptureModel.photoDirectory(for: profile.id),
             settings: try? JSONEncoder().encode(ExportedSettings(debug: debug, mapIcons: captures.iconFilter,
                                                                  savesToPhotos: CaptureModel.savesToPhotos)),
             sightPackages: captures.library.packages,
-            recordings: recordings.log(for: profile.id)
+            recordings: try recordings.logForExport(profile.id)
         )
         let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Export", isDirectory: true) // not localized: a folder
         try? FileManager.default.removeItem(at: folder)
@@ -1076,21 +1076,34 @@ final class AppModel: ObservableObject {
     /// selected data source's (with its settings), or become a new view-only data
     /// source. The discovered area is then rebuilt from the positions.
     func importData(_ reader: DataArchive.Reader, into target: ImportTarget, captures: CaptureModel) async throws {
-        guard !isBusy else { return }
+        guard !isBusy, target == .newDataSource || canReplaceSelectedData else { return }
         isBusy = true
         isRebuilding = true  // live positions wait meanwhile
+        var staged: URL?
         defer {
             isRebuilding = false
             isBusy = false
             progress = nil
+            if let staged { try? FileManager.default.removeItem(at: staged) }
         }
         let name = reader.manifest.source.name
         lastOutcome = tr("Importing “{0}”…", name)
+        // Everything is read and checked before anything is replaced: a damaged export
+        // changes nothing (the photos are written into a folder of their own first).
+        try await Task.detached(priority: .userInitiated) {
+            try reader.check { fraction in
+                Task { @MainActor [weak self] in self?.progress = fraction * 0.3 }
+            }
+        }.value
+        let log = try reader.captureLog()
+        staged = try await Task.detached(priority: .userInitiated) {
+            try CaptureModel.stagePhotos(from: reader)
+        }.value
+        progress = 0.35
         let profile: DataProfile
         let store: any MapQuestDataStore
         switch target {
         case .replaceSelected:
-            guard canReplaceSelectedData else { return }
             await flushTrack()
             profile = self.profile
             store = self.store
@@ -1098,20 +1111,23 @@ final class AppModel: ObservableObject {
             profile = catalog.addLocalProfile(named: tr("{0} (imported)", name))
             store = try catalog.openStore(for: profile)
         }
+        // A recording under way is of the data replaced: it ends without being kept, and
+        // starts again afterwards if recording goes on.
+        let wasRecording = target == .replaceSelected && recordingSession?.sourceID == profile.id
+        if wasRecording { discardRecordingSession() }
         try await DataArchive.restorePositions(from: reader, into: store) { fraction in
-            Task { @MainActor [weak self] in self?.progress = fraction * 0.8 }
+            Task { @MainActor [weak self] in self?.progress = 0.35 + fraction * 0.5 }
         }
-        let log = try reader.captureLog()
         let sourceID = profile.id
         // Its recordings; an export from before they were kept: recovered from its track.
         if reader.manifest.recordings == nil { lastOutcome = tr("Looking for recordings in the track…") }
         let recordingLog = try await DataArchive.restoreRecordings(from: reader, store: store, captureLog: log)
         recordings.replace(with: recordingLog, sourceID: sourceID)
-        progress = 0.85
-        try await Task.detached(priority: .userInitiated) {
-            try CaptureModel.restorePhotos(from: reader, sourceID: sourceID)
-        }.value
         progress = 0.9
+        if let folder = staged {
+            try CaptureModel.installPhotos(folder, sourceID: sourceID)
+            staged = nil
+        }
         // The sight packages the captures are of (a newer installed version is kept).
         if let packages = try reader.sightPackages() {
             _ = try? captures.installPackages(from: packages)
@@ -1133,11 +1149,22 @@ final class AppModel: ObservableObject {
             periodDiscovery = PeriodDiscovery(store: store)
             periodStates = [:]
             await reload()
+            if wasRecording, tracker.isTrackingEnabled {
+                await recordingChanged(isOn: true, captures: captures)
+            }
         case .newDataSource:
             refreshProfiles()
             await select(profile)
         }
         lastOutcome = tr("“{0}” imported", name)
+    }
+
+    /// Ends the recording under way without keeping it (its data is being replaced).
+    private func discardRecordingSession() {
+        recordingActivity.end()
+        sessionWalk = nil
+        recordingSession = nil
+        RecordingSession.save(nil)
     }
 
     /// "1.0 (42)", for exports.

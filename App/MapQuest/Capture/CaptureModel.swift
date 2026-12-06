@@ -795,20 +795,44 @@ final class CaptureModel: ObservableObject {
         return image
     }
 
-    /// A data source's capture log: the selected one's from memory, others' from their file.
-    func log(for sourceID: String) -> CaptureLog? {
+    /// A data source's capture log for an export: the one in use, else its file. One that
+    /// cannot be read fails the export – an export without the captures would replace
+    /// them with nothing when imported again.
+    func logForExport(_ sourceID: String) throws -> CaptureLog {
         if sourceID == self.sourceID, isLogLoaded { return log }
-        return try? FileCaptureStore(directory: Self.directory, sourceID: sourceID).load()
+        return try FileCaptureStore(directory: Self.directory, sourceID: sourceID).load()
     }
 
-    /// Replaces a data source's photos with an export's (`DataArchive`).
-    nonisolated static func restorePhotos(from reader: DataArchive.Reader, sourceID: String) throws {
+    /// Writes an export's photos – each checked against its hash – into a folder of their
+    /// own next to the data sources' (`installPhotos` puts it in place): a damaged one
+    /// fails the import before anything is replaced. Leftovers of earlier imports go.
+    nonisolated static func stagePhotos(from reader: DataArchive.Reader) throws -> URL {
+        let photos = directory.appendingPathComponent("Photos") // not localized: a folder
+        let prefix = ".import-" // not localized: a folder
+        for name in (try? FileManager.default.contentsOfDirectory(atPath: photos.path)) ?? [] where name.hasPrefix(prefix) {
+            try? FileManager.default.removeItem(at: photos.appendingPathComponent(name))
+        }
+        let folder = photos.appendingPathComponent(prefix + UUID().uuidString)
+        do {
+            try reader.restorePhotos(to: folder)
+        } catch {
+            try? FileManager.default.removeItem(at: folder)
+            throw error
+        }
+        return folder
+    }
+
+    /// Puts the photos `stagePhotos` wrote in place of a data source's.
+    nonisolated static func installPhotos(_ staged: URL, sourceID: String) throws {
         let folder = photoDirectory(for: sourceID)
-        try? FileManager.default.removeItem(at: folder)
-        try reader.restorePhotos(to: folder)
+        let files = FileManager.default
+        if files.fileExists(atPath: folder.path), (try? files.replaceItemAt(folder, withItemAt: staged)) != nil { return }
+        try? files.removeItem(at: folder)
+        try files.createDirectory(at: folder.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try files.moveItem(at: staged, to: folder)
     }
 
-    /// Takes over an imported capture log for a data source (after `restorePhotos`, before
+    /// Takes over an imported capture log for a data source (after `installPhotos`, before
     /// the area is rebuilt from the imported positions).
     func adopt(_ imported: CaptureLog?, sourceID: String) {
         let restored = imported ?? CaptureLog()

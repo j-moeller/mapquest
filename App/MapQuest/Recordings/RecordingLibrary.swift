@@ -56,10 +56,12 @@ final class RecordingLibrary: ObservableObject {
         }
     }
 
-    /// The recordings of any data source (for exports).
-    func log(for sourceID: String) -> RecordingLog {
-        if sourceID == self.sourceID { return log }
-        return (try? FileRecordingStore(directory: Self.directory, sourceID: sourceID).load()) ?? RecordingLog()
+    /// The recordings of any data source for an export: those in use, else its file. One
+    /// that cannot be read fails the export – an export without the recordings would
+    /// replace them with none when imported again.
+    func logForExport(_ sourceID: String) throws -> RecordingLog {
+        if sourceID == self.sourceID, file != nil { return log }
+        return try FileRecordingStore(directory: Self.directory, sourceID: sourceID).load()
     }
 
     private func save() {

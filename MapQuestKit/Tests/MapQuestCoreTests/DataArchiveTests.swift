@@ -84,7 +84,9 @@ final class DataArchiveTests: XCTestCase {
         var log = CaptureLog()
         let date = Date(timeIntervalSince1970: 1_763_000_000)
         log.nearby["museum"] = date
-        log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: date, recordedAt: date, celebrated: true)
+        log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: date, recordedAt: date, celebrated: true, exact: true)
+        log.nearbyNoticed["museum"] = date.addingTimeInterval(30)
+        log.nearbyExact["museum"] = false
         log.records["tor"] = CaptureRecord(sightID: "tor", capturedAt: date, recordedAt: date, celebrated: false)
         log.addPhoto(TakenPhoto(sightID: "dom", takenAt: date, latitude: 52.519, longitude: 13.401, fileName: "dom-1.jpg"))
         log.addPhoto(TakenPhoto(sightID: "dom", takenAt: date.addingTimeInterval(60), fileName: "dom-2.jpg"))
@@ -142,7 +144,8 @@ final class DataArchiveTests: XCTestCase {
         }
         let restoredTrack = try await restored.trackPoints()
         XCTAssertEqual(restoredTrack, points, "every track position exactly")
-        XCTAssertEqual(try reader.captureLog(), log)
+        XCTAssertNoThrow(try reader.check())
+        XCTAssertEqual(try reader.captureLog(), log, "with when visits were noticed and which dates are exact")
         XCTAssertEqual(try reader.settings(), settings)
         let packages = try SightPackageFile.decode(XCTUnwrap(reader.sightPackages()))
         XCTAssertEqual(packages.map(\.id), ["test.sights"], "the sights the captures are of")
@@ -150,6 +153,30 @@ final class DataArchiveTests: XCTestCase {
         XCTAssertEqual(try reader.restorePhotos(to: photosOut), 3)
         XCTAssertEqual(try Data(contentsOf: photosOut.appendingPathComponent("dom-2.jpg")), jpeg)
         XCTAssertEqual(try Data(contentsOf: photosOut.appendingPathComponent("tor-1.jpg")), Data([1, 2, 3]))
+    }
+
+    /// An import checks everything first: a damaged part fails it before anything is replaced.
+    func testADamagedExportFailsTheCheck() throws {
+        let url = directory.appendingPathComponent("good.zip")
+        var log = CaptureLog()
+        log.records["dom"] = CaptureRecord(sightID: "dom", capturedAt: Date(timeIntervalSince1970: 1_763_000_000),
+                                           recordedAt: Date(timeIntervalSince1970: 1_763_000_000), celebrated: true)
+        let point = TrackPoint(timestamp: Date(timeIntervalSince1970: 1_763_000_000), latitude: 52.52, longitude: 13.4,
+                               altitude: 40, horizontalAccuracy: 5, verticalAccuracy: 3)
+        try DataArchive.write(DataArchive.Export(source: .init(id: "me", name: "Me"), samples: [], track: [point], captureLog: log), to: url)
+        XCTAssertNoThrow(try DataArchive.Reader(url: url).check())
+        let good = try ZipReader(url: url)
+        for damaged in ["captures/log.json", "positions/track/2025-11-13.json", "recordings/recordings.json", "positions/samples.json"] {
+            let copy = directory.appendingPathComponent("damaged.zip")
+            try? FileManager.default.removeItem(at: copy)
+            let writer = try ZipWriter(url: copy)
+            for entry in good.entries {
+                try writer.add(entry.path, data: entry.path == damaged ? Data("{\"cut".utf8) : try good.data(entry))
+            }
+            try writer.finish()
+            let reader = try DataArchive.Reader(url: copy)
+            XCTAssertThrowsError(try reader.check(), damaged)
+        }
     }
 
     func testOnlyMapQuestExportsAreImported() throws {

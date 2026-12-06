@@ -58,16 +58,25 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
     }
 
     // MARK: Codable (lenient: later versions may add kinds of events)
+    //
+    // `start` and `end` are whole seconds – start cut, end rounded up, so that they hold
+    // the recording – as the first version with recordings reads them (it drops a
+    // recording whose times have fractions); `preciseStart` and `preciseEnd` keep them to
+    // the millisecond (`RecordingLog.preciseDates`). Files in between have milliseconds in
+    // `start` and `end`.
 
     private enum CodingKeys: String, CodingKey {
-        case id, start, end, isRecovered, fixes, walkedMeters, bounds, uncovered, measured, events
+        case id, start, end, preciseStart, preciseEnd, isRecovered, fixes, walkedMeters, bounds, uncovered, measured, events
     }
 
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         id = try c.decode(UUID.self, forKey: .id)
-        start = try c.decode(Date.self, forKey: .start)
-        end = try c.decode(Date.self, forKey: .end)
+        func precise(_ key: CodingKeys) throws -> Date? {
+            try c.decodeIfPresent(String.self, forKey: key).flatMap { try? RecordingLog.preciseDates.parse($0) }
+        }
+        start = try precise(.preciseStart) ?? c.decode(Date.self, forKey: .start)
+        end = try precise(.preciseEnd) ?? c.decode(Date.self, forKey: .end)
         isRecovered = try c.decodeIfPresent(Bool.self, forKey: .isRecovered) ?? false
         fixes = try c.decodeIfPresent(Int.self, forKey: .fixes) ?? 0
         walkedMeters = try c.decodeIfPresent(Double.self, forKey: .walkedMeters) ?? 0
@@ -80,8 +89,11 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
     public func encode(to encoder: Encoder) throws {
         var c = encoder.container(keyedBy: CodingKeys.self)
         try c.encode(id, forKey: .id)
-        try c.encode(start, forKey: .start)
-        try c.encode(end, forKey: .end)
+        let seconds = { (date: Date, rule: FloatingPointRoundingRule) in Date(timeIntervalSince1970: date.timeIntervalSince1970.rounded(rule)) }
+        try c.encode(seconds(start, .down), forKey: .start)
+        try c.encode(seconds(end, .up), forKey: .end)
+        try c.encode(start.formatted(RecordingLog.preciseDates), forKey: .preciseStart)
+        try c.encode(end.formatted(RecordingLog.preciseDates), forKey: .preciseEnd)
         try c.encode(isRecovered, forKey: .isRecovered)
         try c.encode(fixes, forKey: .fixes)
         try c.encode(walkedMeters, forKey: .walkedMeters)
@@ -212,10 +224,11 @@ public extension Recording {
         return true
     }
 
-    /// The same events, their times to the millisecond (as files keep them).
+    /// The same events, their times to the second (as files keep them).
     private static func sameEvents(_ a: [RecordingEvent], _ b: [RecordingEvent]) -> Bool {
-        a.count == b.count && zip(a, b).allSatisfy { x, y in
-            x.kind == y.kind && x.id == y.id && x.fileName == y.fileName && abs(x.date.timeIntervalSince(y.date)) < 0.002
+        let second = { (date: Date) in date.timeIntervalSince1970.rounded(.down) }
+        return a.count == b.count && zip(a, b).allSatisfy { x, y in
+            x.kind == y.kind && x.id == y.id && x.fileName == y.fileName && second(x.date) == second(y.date)
         }
     }
 
@@ -321,18 +334,18 @@ public struct RecordingLog: Codable, Equatable, Sendable {
         try c.encode(hasRecovered, forKey: .hasRecovered)
     }
 
-    /// The JSON of the log (ISO 8601 dates to the millisecond), as stored and exported.
+    /// The JSON of the log, as stored and exported: ISO 8601 dates in whole seconds (cut),
+    /// which every version reads, the recordings' own times also to the millisecond
+    /// (`Recording.preciseStart`, `preciseEnd`). Events keep the second the capture log has.
     public func encoded(pretty: Bool = false) throws -> Data {
         let encoder = JSONEncoder()
-        encoder.dateEncodingStrategy = .custom { date, encoder in
-            var container = encoder.singleValueContainer()
-            try container.encode(date.formatted(Self.preciseDates))
-        }
+        encoder.dateEncodingStrategy = .iso8601
         encoder.outputFormatting = pretty ? [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes] : [.sortedKeys]
         return try encoder.encode(self)
     }
 
-    /// Reads the JSON of a log (dates with or without fractions of a second).
+    /// Reads the JSON of a log (dates with or without fractions of a second, as files
+    /// in between have them).
     public static func decode(_ data: Data) throws -> RecordingLog {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .custom { decoder in
