@@ -577,7 +577,6 @@ final class AppModel: ObservableObject {
             refreshView()
             hasLoaded = true
             completeSessionBaseline()
-            joinStoppedRecording()
             // Recordings from before they were kept: found in the track, once.
             recoverRecordings()
             // Building data may have changed since the layers were computed (downloads,
@@ -1288,51 +1287,6 @@ final class AppModel: ObservableObject {
         session.areaAtStart = currentAreas()
         recordingSession = session
         RecordingSession.save(session)
-    }
-
-    /// Done once: the recordings of 6 December 2026 are joined.
-    private static let joinedRecordingsKey = "AppModel.joinedRecordings-2026-12-06" // not localized
-
-    /// One-off: on 6 December 2026, a recording of about two hours had to be stopped and
-    /// was started again (before 18:00 UTC). The two become one – the next recording after
-    /// the longer one, whether kept already or still under way. One under way takes the
-    /// earlier one in: it starts when that started, and the area that one uncovered counts
-    /// as uncovered in it. Tried with every reload until it worked.
-    private func joinStoppedRecording() {
-        guard !UserDefaults.standard.bool(forKey: Self.joinedRecordingsKey), recordings.sourceID == profile.id,
-              let day = Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 6)),
-              let restarted = try? Date("2026-12-06T18:00:00Z", strategy: .iso8601) else { return } // not localized
-        let fits = { (start: Date) in Calendar.current.isDate(start, inSameDayAs: day) && start < restarted }
-        let kept = recordings.recordings.filter { !$0.isRecovered && fits($0.start) }
-        // The latest one of about two hours, stopped by then, with another one after it.
-        guard let index = kept.indices.last(where: { i in
-            kept[i].duration >= 90 * 60 && kept[i].end < restarted && (i + 1 < kept.count || recordingSession.map {
-                $0.sourceID == profile.id && fits($0.start) && $0.start > kept[i].start
-            } ?? false)
-        }) else { return }
-        let first = kept[index]
-        if index + 1 < kept.count {
-            guard recordings.join(first.id, kept[index + 1].id) != nil else { return }
-        } else if var session = recordingSession {
-            // Out of the list first: were it still in the file, it would be counted twice.
-            guard recordings.remove(first.id) else { return }
-            session.start = first.start
-            if var area = session.areaAtStart {
-                for layer in MapLayer.allCases {
-                    guard let key = engines[layer]?.layer.rawValue, let before = area[layer.rawValue],
-                          let uncovered = first.uncovered[key] else { continue }
-                    area[layer.rawValue] = before - uncovered
-                }
-                session.areaAtStart = area
-            }
-            recordingSession = session
-            RecordingSession.save(session)
-            // The distance walked from the new start; the lock screen with it.
-            sessionWalk = nil
-            Task { [weak self] in await self?.refreshRecordingActivity(force: true) }
-        }
-        UserDefaults.standard.set(true, forKey: Self.joinedRecordingsKey)
-        if let captures = recordingCaptures { attributeRecordings(captures) }
     }
 
     /// A recording ends: it is kept (menu › Recordings) with its figures and what
