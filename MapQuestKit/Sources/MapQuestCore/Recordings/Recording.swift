@@ -57,6 +57,25 @@ public struct Recording: Codable, Hashable, Identifiable, Sendable {
         bounds = GeoBoundingBox(containing: points.lazy.filter(\.hasValidPosition).map(\.coordinate))
     }
 
+    /// Two recordings as one (e.g. one stopped by mistake and the one started again
+    /// after it), under a new ID – the diff area cached for each is not the whole one's.
+    /// It runs from the first start to the last end, with the fixes and the distance
+    /// walked of both: the pause between them adds none (no positions, and the walked
+    /// line breaks after `TrackStatistics.walkingGap`). The area uncovered is the sum
+    /// until it is worked out anew (`measured` is empty; in the diff area, what one
+    /// uncovered again of the other counts once), the events both have until the capture
+    /// log is attributed again.
+    public func joined(with other: Recording) -> Recording {
+        var joined = Recording(
+            start: min(start, other.start), end: max(end, other.end), isRecovered: isRecovered && other.isRecovered,
+            fixes: fixes + other.fixes, walkedMeters: walkedMeters + other.walkedMeters,
+            bounds: bounds.map { box in other.bounds.map(box.union) ?? box } ?? other.bounds,
+            uncovered: uncovered.merging(other.uncovered, uniquingKeysWith: +)
+        )
+        _ = joined.take(events + other.events)
+        return joined
+    }
+
     // MARK: Codable (lenient: later versions may add kinds of events)
     //
     // `start` and `end` are whole seconds – start cut, end rounded up, so that they hold
@@ -277,6 +296,18 @@ public struct RecordingLog: Codable, Equatable, Sendable {
 
     public mutating func remove(_ id: UUID) {
         recordings.removeAll { $0.id == id }
+    }
+
+    /// Makes two recordings one (`Recording.joined(with:)`) and returns it; `nil`, and
+    /// nothing changed, unless both are there.
+    @discardableResult
+    public mutating func join(_ first: UUID, _ second: UUID) -> Recording? {
+        guard first != second, let a = self[first], let b = self[second] else { return nil }
+        let joined = a.joined(with: b)
+        remove(first)
+        remove(second)
+        insert(joined)
+        return joined
     }
 
     /// Changes one recording in place; returns whether it was there.

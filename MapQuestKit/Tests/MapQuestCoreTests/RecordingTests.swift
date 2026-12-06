@@ -233,6 +233,44 @@ final class RecordingTests: XCTestCase {
         XCTAssertEqual(log.recordings.map(\.id), [a.id])
     }
 
+    func testTwoRecordingsJoinAsIfRecordedInOne() {
+        // Stopped after 20 minutes, started again 10 minutes later, 15 more minutes.
+        let firstWalk = walk(from: 0, seconds: 1_200)
+        let secondWalk = walk(from: 1_800, seconds: 900, latitude: 52.53)
+        var first = Recording(start: base, end: base.addingTimeInterval(1_200),
+                              uncovered: ["circle-50m": 100, "view-1": 40], measured: ["circle-50m"],
+                              events: [RecordingEvent(kind: .discovered, id: "a", date: base.addingTimeInterval(600))])
+        first.measure(firstWalk)
+        var second = Recording(start: base.addingTimeInterval(1_800), end: base.addingTimeInterval(2_700),
+                               uncovered: ["circle-50m": 30],
+                               events: [RecordingEvent(kind: .nearby, id: "b", date: base.addingTimeInterval(1_900))])
+        second.measure(secondWalk)
+        let later = Recording(start: base.addingTimeInterval(9_000), end: base.addingTimeInterval(9_600))
+        var log = RecordingLog(recordings: [later, second, first])
+
+        XCTAssertNil(log.join(first.id, UUID()))
+        XCTAssertNil(log.join(first.id, first.id))
+        XCTAssertEqual(log.recordings.count, 3)
+        let joined = try! XCTUnwrap(log.join(second.id, first.id))
+        XCTAssertEqual(log.recordings.map(\.id), [joined.id, later.id])
+        XCTAssertFalse([first.id, second.id].contains(joined.id))
+        XCTAssertEqual(joined.interval, DateInterval(start: base, end: base.addingTimeInterval(2_700)))
+        XCTAssertFalse(joined.isRecovered)
+
+        // The figures of the whole track: the pause walks nothing.
+        var whole = Recording(start: base, end: base.addingTimeInterval(2_700))
+        whole.measure(firstWalk + secondWalk)
+        XCTAssertEqual(joined.fixes, whole.fixes)
+        XCTAssertEqual(joined.walkedMeters, whole.walkedMeters, accuracy: 0.001)
+        XCTAssertGreaterThan(joined.walkedMeters, 2_000)
+        XCTAssertEqual(joined.bounds, whole.bounds)
+
+        // The areas add up until worked out anew; the events of both, in order.
+        XCTAssertEqual(joined.uncovered, ["circle-50m": 130, "view-1": 40])
+        XCTAssertTrue(joined.measured.isEmpty)
+        XCTAssertEqual(joined.events.map(\.id), ["a", "b"])
+    }
+
     // MARK: New area
 
     private func sample(_ latitude: Double, _ longitude: Double, at seconds: TimeInterval) -> LocationSample {

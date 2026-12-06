@@ -64,8 +64,10 @@ final class RecordingLibrary: ObservableObject {
         return try FileRecordingStore(directory: Self.directory, sourceID: sourceID).load()
     }
 
-    private func save() {
-        try? file?.save(log)
+    /// Writes the recordings; returns whether that worked.
+    @discardableResult
+    private func save() -> Bool {
+        (try? file?.save(log)) != nil
     }
 
     /// Whether `store` is the selected data source's (it may change while work runs).
@@ -86,10 +88,29 @@ final class RecordingLibrary: ObservableObject {
         save()
     }
 
-    /// Forgets a recording (its positions and discoveries stay).
-    func remove(_ id: UUID) {
+    /// Forgets a recording (its positions and discoveries stay); returns whether that
+    /// was written.
+    @discardableResult
+    func remove(_ id: UUID) -> Bool {
         log.remove(id)
-        save()
+        let saved = save()
+        deleteUnusedCaches()
+        return saved
+    }
+
+    /// Makes two recordings one (`RecordingLog.join`) and returns it; `nil`, and nothing
+    /// changed, unless both are there and that could be written.
+    func join(_ first: UUID, _ second: UUID) -> Recording? {
+        guard let file else { return nil }
+        var joined = log
+        guard let recording = joined.join(first, second), (try? file.save(joined)) != nil else { return nil }
+        log = joined
+        deleteUnusedCaches()
+        return recording
+    }
+
+    /// The areas cached for recordings no longer there go.
+    private func deleteUnusedCaches() {
         let discovery = self.discovery
         Task { try? await discovery?.deleteCaches(keeping: Set(self.log.recordings.map(\.id))) }
     }
