@@ -1,7 +1,8 @@
 import MapQuestCore
 import SwiftUI
 
-/// Menu › Map icons: which stations and sights the 2D and 3D maps show.
+/// Menu › Map icons: which stations and sights the 2D and 3D maps show – sights by their
+/// state and by their kind.
 struct MapIconsView: View {
     @EnvironmentObject private var captures: CaptureModel
 
@@ -21,11 +22,21 @@ struct MapIconsView: View {
             }
 
             Section {
-                Toggle(isOn: showsQuestionMarks) {
-                    row(tr("Question marks"), count: captures.nearbyCount) {
-                        SightBadge(category: .landmark, captured: false, nearby: true, size: 28)
+                ForEach(MapIconFilter.SightState.allCases, id: \.self) { state in
+                    Toggle(isOn: shows(state)) {
+                        row(title(of: state), count: captures.sightCount(in: state)) {
+                            SightBadge(category: .landmark, captured: state == .captured, discovered: state == .discovered,
+                                       nearby: state == .nearby, size: 28)
+                        }
                     }
                 }
+            } header: {
+                Text(tr("Sights"))
+            } footer: {
+                Text(tr("Question marks are sights you came near; they keep their kind to themselves, so only this switch hides them. Sights not discovered yet are on the 3D map."))
+            }
+
+            Section {
                 ForEach(categories(remembrance: false), id: \.self) { category in
                     Toggle(isOn: shows(category)) {
                         row(category.title, count: count(of: category)) {
@@ -34,9 +45,9 @@ struct MapIconsView: View {
                     }
                 }
             } header: {
-                Text(tr("Sights"))
+                Text(tr("Kinds of sights"))
             } footer: {
-                Text(tr("Question marks are sights you came near; they keep their kind to themselves, so they have a switch of their own."))
+                Text(tr("A sight is shown if both its state and its kind are switched on."))
             }
 
             Section {
@@ -58,7 +69,7 @@ struct MapIconsView: View {
                 .disabled(captures.iconFilter.hiddenCount == 0)
                 Button(tr("Hide all sights")) {
                     captures.iconFilter.hiddenCategories = Set(SightCategory.allCases)
-                    captures.iconFilter.hidesQuestionMarks = true
+                    captures.iconFilter.hiddenStates = Set(MapIconFilter.SightState.allCases)
                 }
             } footer: {
                 Text(tr("Hidden icons are left off the 2D and 3D maps. The list of sights still shows everything, and a sight or station you show on the map from there appears anyway."))
@@ -107,7 +118,21 @@ struct MapIconsView: View {
         )
     }
 
-    private var showsQuestionMarks: Binding<Bool> {
-        Binding(get: { !captures.iconFilter.hidesQuestionMarks }, set: { captures.iconFilter.hidesQuestionMarks = !$0 })
+    private func shows(_ state: MapIconFilter.SightState) -> Binding<Bool> {
+        Binding(
+            get: { !captures.iconFilter.hiddenStates.contains(state) },
+            set: { shown in
+                if shown { captures.iconFilter.hiddenStates.remove(state) } else { captures.iconFilter.hiddenStates.insert(state) }
+            }
+        )
+    }
+
+    private func title(of state: MapIconFilter.SightState) -> String {
+        switch state {
+        case .captured: return tr("Captured")
+        case .discovered: return tr("Discovered, not captured yet")
+        case .nearby: return tr("Question marks")
+        case .undiscovered: return tr("Not discovered yet")
+        }
     }
 }

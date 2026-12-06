@@ -510,10 +510,15 @@ it.
   (`CategoryDefinition`, `CategoryHierarchy`): the icon, the map filter and
   achievement rules then treat them as the parent.
 * **Map icons** (`MapIconFilter`, *Menu › Map icons*, kept in the user
-  defaults): stations by system and sights by category can be hidden on the 2D
-  and 3D maps (`CaptureModel.pins`, `stationPins`); question marks have their
-  own switch, as they do not show their kind. The list shows everything, and a
-  sight or station shown on the map on request (`focus`) appears anyway.
+  defaults): stations by system, and sights by state (captured, discovered,
+  question mark, not discovered yet – the last only on the 3D map or with all
+  sights shown) and by category, can be hidden on the 2D and 3D maps
+  (`CaptureModel.pins`, `stationPins`). A sight is shown if both its state and
+  its category are; a question mark does not show its kind, so only its state
+  counts, and places of remembrance, outside the game, only their category. The
+  list shows everything, and a sight or station shown on the map on request
+  (`focus`) appears anyway. Settings saved before the states (`hidesQuestionMarks`)
+  are read as the question marks' state, and still written for older versions.
 * **Three states of a sight**: **nearby** – you came within about 300 m
   (`SightCapture.nearbyDistance`: the radius layer ends within 300 m minus the
   circle radius of it, `updateNearby`, kept in `CaptureLog.nearby` with when):

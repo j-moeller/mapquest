@@ -297,7 +297,11 @@
 "{0} hidden" = "{0} ausgeblendet";
 "Stations" = "Bahnhöfe";
 "Question marks" = "Fragezeichen";
-"Question marks are sights you came near; they keep their kind to themselves, so they have a switch of their own." = "Fragezeichen sind Sehenswürdigkeiten, denen du nahe gekommen bist. Sie verraten nicht, welcher Art sie sind, deshalb haben sie einen eigenen Schalter.";
+"Captured" = "Eingefangen";
+"Discovered, not captured yet" = "Entdeckt, noch nicht eingefangen";
+"Question marks are sights you came near; they keep their kind to themselves, so only this switch hides them. Sights not discovered yet are on the 3D map." = "Fragezeichen sind Sehenswürdigkeiten, denen du nahe gekommen bist. Sie verraten nicht, welcher Art sie sind, deshalb blendet nur dieser Schalter sie aus. Noch nicht entdeckte Sehenswürdigkeiten zeigt die 3D-Karte.";
+"Kinds of sights" = "Arten von Sehenswürdigkeiten";
+"A sight is shown if both its state and its kind are switched on." = "Eine Sehenswürdigkeit erscheint, wenn sowohl ihr Zustand als auch ihre Art eingeschaltet ist.";
 "Places of remembrance" = "Gedenkorte";
 "Show all icons" = "Alle Symbole zeigen";
 "Hide all sights" = "Alle Sehenswürdigkeiten ausblenden";

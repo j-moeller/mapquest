@@ -717,6 +717,16 @@ final class CaptureModel: ObservableObject {
     /// Sights you came near but have not discovered yet (question marks on the map).
     var nearbyCount: Int { catalog.sights.filter { log.isNearby($0.id) }.count }
 
+    /// The sights of the game in a state, as their icons show it (menu › Map icons).
+    func sightCount(in state: MapIconFilter.SightState) -> Int {
+        catalog.sights.filter { sight in
+            guard !sight.isPlaceOfRemembrance else { return false }
+            let pin = SightPin(sight: sight, nearbySince: log.nearby[sight.id], discoveredAt: log.records[sight.id]?.capturedAt,
+                               capturedAt: log.photos[sight.id]?.capturedAt)
+            return pin.state == state
+        }.count
+    }
+
     /// Station pins: collected stations, and the others too when `showingAll`.
     func stationPins(showingAll: Bool) -> [StationPin] {
         stations.stations.compactMap { station in
