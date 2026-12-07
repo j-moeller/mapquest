@@ -330,7 +330,7 @@
    "title": "Humboldt-Universität zu Berlin",
    "language": "de",
    "url": "https://de.wikipedia.org/wiki/Humboldt-Universit%C3%A4t_zu_Berlin",
-   "text": "Die Humboldt-Universität zu Berlin, kurz HU Berlin, wurde 1809 vom preußischen König Friedrich Wilhelm III. als Universität zu Berlin gegründet und nahm im Jahr 1810 den Lehrbetrieb auf. Von 1828 bis 1945 trug sie zu Ehren ihres Gründers den Namen Friedrich-Wilhelms-Universität zu Berlin. 1949 wurde die größte und älteste Hochschule in Berlin nach den Universalgelehrten Wilhelm und Alexander von Humboldt benannt. Sie hat ihren Hauptsitz im Palais des Prinzen Heinrich an der Straße Unter den Linden Nr. 6 im Ortsteil Berlin-Mitte.\n\nDie HU Berlin gehört zu den 20 größten Hochschulen in Deutschland und den renommiertesten Universitäten weltweit. 2019 wurde sie im Rahmen der Exzellenzstrategie als Einrichtung der Berlin University Alliance (mit der Freien Universität Berlin, der Technischen Universität Berlin und der Charité) von Bund und Ländern in die zweite Förderlinie aufgenommen, nachdem sie bereits 2012 zur Exzellenzuniversität ernannt worden war.\n\nBis zum Jahr 2020 wurden insgesamt 56 Nobelpreisträger mit der Humboldt-Universität zu Berlin assoziiert. Darunter sind Absolventen der Universität sowie langjährige akademische Mitglieder der Fakultäten oder von mit der HU Berlin verbundenen Forschungsorganisationen.",
+   "text": "Die Humboldt-Universität zu Berlin, kurz HU Berlin, wurde 1809 von König Friedrich Wilhelm III. von Preußen als Königliche Universität zu Berlin gegründet und nahm im Jahr 1810 den Lehrbetrieb auf. Ab 1828 trug sie zu Ehren ihres Gründers den Namen Königliche Friedrich-Wilhelms-Universität zu Berlin und ab 1918 Friedrich-Wilhelms-Universität zu Berlin. 1949 wurde die größte und älteste Hochschule in Berlin nach den Universalgelehrten Wilhelm und Alexander von Humboldt benannt. Sie hat ihren Hauptsitz im Palais des Prinzen Heinrich an der Straße Unter den Linden Nr. 6 im Ortsteil Berlin-Mitte.\n\nDie HU Berlin gehört zu den 20 größten Hochschulen in Deutschland und den renommiertesten Universitäten weltweit. 2019 wurde sie im Rahmen der Exzellenzstrategie als Einrichtung der Berlin University Alliance (mit der Freien Universität Berlin, der Technischen Universität Berlin und der Charité) von Bund und Ländern in die zweite Förderlinie aufgenommen, nachdem sie bereits 2012 zur Exzellenzuniversität ernannt worden war.\n\nBis zum Jahr 2020 wurden insgesamt 56 Nobelpreisträger mit der Humboldt-Universität zu Berlin assoziiert. Darunter sind Absolventen der Universität sowie langjährige akademische Mitglieder der Fakultäten oder von mit der HU Berlin verbundenen Forschungsorganisationen.",
    "image": null
   },
   "holocaust-mahnmal": {
@@ -1365,7 +1365,7 @@
    "title": "Müggelturm",
    "language": "de",
    "url": "https://de.wikipedia.org/wiki/M%C3%BCggelturm",
-   "text": "Der Müggelturm ist ein bekanntes Ausflugsziel im Südosten Berlins im Ortsteil Köpenick. Der Aussichtsturm steht südlich des Müggelsees in den Müggelbergen auf dem Kleinen Müggelberg in einer Höhe von 88,3 m ü. NHN. Wenn vom Müggelturm gesprochen wird, ist meistens der 1961 als Ersatz für den 1958 abgebrannten hölzernen Vorgängerbau errichtete Turm gemeint. Allerdings sprach man schon mindestens seit 1904 von dem „als Aussichtsturm bekannte[n] Müggelturm“.",
+   "text": "Der Müggelturm ist ein bekanntes Ausflugsziel im Südosten Berlins im Ortsteil Köpenick. Der Aussichtsturm steht südlich des Müggelsees in den Müggelbergen auf dem Kleinen Müggelberg in einer Höhe von 88,3 m ü. NHN. Wenn vom Müggelturm gesprochen wird, ist meistens der 1961 als Ersatz für den 1958 abgebrannten hölzernen Vorgängerbau errichtete Turm gemeint. Allerdings hieß es bereits 1904 „als Aussichtsturm bekannte[r] Müggelturm“.",
    "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Berlin_M%C3%BCggelturm_5.jpg/960px-Berlin_M%C3%BCggelturm_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:Berlin_M%C3%BCggelturm_5.jpg",
@@ -2355,6 +2355,845 @@
     "artist": "Clärchens Ballhaus",
     "license": "CC BY-SA 4.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "stralauer-spitze": {
+   "title": "Berlin-Stralau",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Berlin-Stralau",
+   "text": "Stralau ist eine Ortslage des Berliner Ortsteils Friedrichshain im Bezirk Friedrichshain-Kreuzberg, die auf einer Landzunge zwischen der Spree und dem Rummelsburger See liegt. Der Name geht auf ein Dorf zurück, das unter dem Namen Stralow hier entstand und 1920 Teil Groß-Berlins wurde. Das Wort ist slawischen Ursprungs und bedeutet so viel wie Pfeilort, was auf die Form der Halbinsel zurückzuführen ist.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Berlin_Stralau_UAV_04-2017.jpg/960px-Berlin_Stralau_UAV_04-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Stralau_UAV_04-2017.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "dorfkirche-stralau": {
+   "title": "Dorfkirche Stralau",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Stralau",
+   "text": "Die evangelische Dorfkirche Stralau in der Berliner Ortslage Stralau ist die älteste Kirche des Ortsteils Friedrichshain im Bezirk Friedrichshain-Kreuzberg. Sie gehört zur Evangelischen Kirchengemeinde Friedrichshain-Süd im Kirchenkreis Berlin Stadtmitte der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Stralauer_Dorfkirche.jpg/960px-Stralauer_Dorfkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Stralauer_Dorfkirche.jpg",
+    "artist": "Axel Mauruszat",
+    "license": "CC BY 2.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/de/deed.en"
+   }
+  },
+  "rummelsburger-bucht": {
+   "title": "Rummelsburger See",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Rummelsburger_See",
+   "text": "Der Rummelsburger See (auch Rummelsburger Bucht genannt) ist eine Spree­bucht in Berlin mit den angrenzenden Bezirken Friedrichshain-Kreuzberg (Halbinsel Stralau) und Lichtenberg (Rummelsburg).\n\nDer Rummelsburger See (RmS) mit einer Länge von 1,6 Kilometern gehört als Wasserstraßenklasse IV zur Bundeswasserstraße Spree-Oder-Wasserstraße, für die das Wasserstraßen- und Schifffahrtsamt Spree-Havel zuständig ist.\n\nAn der südlichen Verbindung der Bucht mit der Spree bei Kilometer 23,97, zwischen Stralau und Rummelsburg, befinden sich zwei kleine Inseln, der Kratzbruch und die Liebesinsel. Beide stehen unter Naturschutz.\n\nDer Rummelsburger See und seine Uferregionen werden besonders an den Wochenenden von zahlreichen Berlinern als Naherholungsgebiet genutzt. Die einzelnen Uferbereiche der Bucht haben auch individuelle Namen erhalten.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg/960px-Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Rummelsburger_See,_Wohnanlage_Hauptstrasse.jpg",
+    "artist": "Jörg Zägel",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "erloeserkirche-rummelsburg": {
+   "title": "Erlöserkirche (Berlin-Rummelsburg)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Erl%C3%B6serkirche_(Berlin-Rummelsburg)",
+   "text": "Die Erlöserkirche ist ein evangelisches Gotteshaus im Berliner Ortsteil Rummelsburg, das von 1890 bis 1892 errichtet wurde. Es steht zusammen mit dem Pfarrhaus unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Erloeserkirche_Berlin.jpg/960px-Erloeserkirche_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Erloeserkirche_Berlin.jpg",
+    "artist": "Regani",
+    "license": "Public domain",
+    "licenseURL": null
+   }
+  },
+  "st-mauritius-lichtenberg": {
+   "title": "St. Mauritius (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St._Mauritius_(Berlin)",
+   "text": "Die römisch-katholische Pfarrkirche St. Mauritius steht im 1969–1976 gebauten Neubaugebiet Frankfurter Allee Süd im Berliner Bezirk Lichtenberg und wurde im Jahr 1892 eingeweiht. Sie ist die Pfarrkirche der Pfarrei St. Mauritius Berlin – Lichtenberg-Friedrichshain im Erzbistum Berlin. Das Bauwerk steht seit den 1970er Jahren unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mauritiuskirch_ensemble_berlin4.jpg/960px-Mauritiuskirch_ensemble_berlin4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauritiuskirch_ensemble_berlin4.jpg",
+    "artist": "Angela Monika Arnold, Berlin",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "theater-an-der-parkaue": {
+   "title": "Theater an der Parkaue",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Theater_an_der_Parkaue",
+   "text": "Das Theater an der Parkaue – Junges Staatstheater Berlin in Berlin-Lichtenberg ist eines der größten Staatstheater für junges Publikum in Deutschland. Das Repertoire richtet sich an Kinder ab vier Jahren, Schulklassen aller Altersstufen, Jugendliche und junge Erwachsene, Familien sowie Individualbesucher jeden Alters.\n\nDas Theater belegt eine Hälfte eines im beginnenden 20. Jahrhundert erbauten Schulgebäudes und wurde 1948 auf Anordnung der sowjetischen Militäradministration gegründet. Die andere Hälfte des Schulgebäudes war das Haus der Kinder bzw. das Zentralhaus der Jungen Pioniere (auch „Pionierhaus“). Das Gebäudeensemble steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg/960px-Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg",
+    "artist": "Christian Brachwitz",
+    "license": "Public domain",
+    "licenseURL": null
+   }
+  },
+  "stadtpark-lichtenberg": {
+   "title": "Stadtpark Lichtenberg",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Stadtpark_Lichtenberg",
+   "text": "Der Stadtpark Lichtenberg ist eine 5,3 Hektar große Grünanlage im Berliner Ortsteil Lichtenberg, die ab 1907 angelegt und mehrfach umgestaltet wurde. Sie ist ein Freizeitpark mit kleiner Freilichtbühne, vielen Sportanlagen und Kunstobjekten, einem ruhigen großen Teich und seltenen alten Bäumen. Die Fläche des Sees beträgt rund 1786 m².",
+   "image": null
+  },
+  "koptische-kirche-lichtenberg": {
+   "title": "Glaubenskirche (Berlin-Lichtenberg)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Glaubenskirche_(Berlin-Lichtenberg)",
+   "text": "Die Glaubenskirche im Berliner Ortsteil Lichtenberg am heutigen Roedeliusplatz ist eine ehemalige evangelische Kirche, die von 1903 bis 1905 errichtet wurde. Bereits in den 1980er Jahren stellte sie der Ost-Berliner Magistrat unter Denkmalschutz. Seit 1998 befindet sich das Bauwerk im Besitz der Koptischen Kirche, die eine schrittweise Sanierung vornimmt, die Kirche zum koptischen Bischofssitz ausbaut und zu einem ökumenischen Zentrum umgestaltet. Das Gotteshaus erhielt den neuen Namen St.-Antonius- und St.-Shenouda-Kirche.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaubenskirche-gesamt.jpg/960px-Glaubenskirche-gesamt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Glaubenskirche-gesamt.jpg",
+    "artist": "Angela Monika Arnold",
+    "license": "CC BY-SA 2.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+   }
+  },
+  "dong-xuan-center": {
+   "title": "Dong Xuan Center",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dong_Xuan_Center",
+   "text": "Das Dong-Xuan-Center (Eigenschreibweise Dong Xuan Center) ist ein asiatischer Großmarkt in der Herzbergstraße im Berliner Ortsteil Lichtenberg im Bezirk Lichtenberg. Er wurde ab den späten 1990er Jahren auf der früheren Fläche der Siemens Plania AG (in der DDR: VEB Elektrokohle) entwickelt, teils unter Nachnutzung vorhandener Industrie- und Verwaltungsbauten. Vergrößerungen und Neunutzungen finden stetig statt. Schwerpunkte sind Verkäufe, Dienstleistungen und auch Kulturveranstaltungen.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg/960px-Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg",
+    "artist": "Fridolin freudenfett (Peter Kuley)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "fennpfuhlpark": {
+   "title": "Fennpfuhlpark",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Fennpfuhlpark",
+   "text": "Der Fennpfuhlpark ist ein Naherholungsgebiet im Berliner Ortsteil Fennpfuhl des Bezirks Lichtenberg. Seinen Ursprung hat er in Stillgewässern, die seit der Eiszeit in dem flachen Gelände zurückgeblieben sind.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fennpfuhlpark_gesamt.jpg/960px-Fennpfuhlpark_gesamt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fennpfuhlpark_gesamt.jpg",
+    "artist": "Angela Monika Arnold",
+    "license": "CC BY-SA 2.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+   }
+  },
+  "alte-pfarrkirche-lichtenberg": {
+   "title": "Alte Pfarrkirche Lichtenberg",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Alte_Pfarrkirche_Lichtenberg",
+   "text": "Die Alte Pfarrkirche Lichtenberg, die alte Lichtenberger Dorfkirche, ist ein frühgotischer rechteckiger Feldsteinbau im Berliner Ortsteil Lichtenberg. Sie stammt aus dem 13. Jahrhundert und wurde mehrmals umgebaut, zerstört und wieder aufgebaut. Die Kirche ist neben dem Gemeindezentrum Am Fennpfuhl eines von zwei Kirchengebäuden der Evangelischen Kirchengemeinde Lichtenberg, die zum Kirchenkreis Lichtenberg-Oberspree im Sprengel Berlin der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz gehört. Sie steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kirche-Berlin-Lichtenberg.jpg/960px-Kirche-Berlin-Lichtenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche-Berlin-Lichtenberg.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "landschaftspark-herzberge": {
+   "title": "Landschaftspark Herzberge",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Landschaftspark_Herzberge",
+   "text": "Das gesamte ehemalige Areal rund um das Evangelische Krankenhaus Königin Elisabeth Herzberge (KEH) ist seit 2010 als Landschaftspark Herzberge bekannt. Er liegt im Berliner Bezirk Lichtenberg. Bis zum Jahr 2007 bestand das Gebiet noch aus einer Mischung von Brach-, Wirtschafts-, Wohn- und Grünflächen ohne gemeinsame Entwicklung mit vielfältigen Problemlagen. Die Agrarbörse Deutschland Ost e. V. initiierte ab 2004 zusammen mit dem Bezirksamt Lichtenberg eine Reihe geförderter Projekte zur behutsamen, naturnahen Entwicklung des Gebiets zu einem Modellvorhaben urbaner Landwirtschaft in Berlin. In verschiedenen Etappen wurden im Laufe der Jahre die unterschiedlichen Areale zusammengeführt und zu landwirtschaftlich genutzten Flächen, vernetzten Biotopen, Wegesystemen und Erholungsflächen umgestaltet. Die hauptsächlichen baulichen Umgestaltungsarbeiten waren im Jahr 2013 im Wesentlichen abgeschlossen. Die landwirtschaftliche Nutzung durch die extensive Beweidung der Flächen mit Rauhwolligen Pommerschen Landschafen geht dabei einher mit der Erhaltung und Entwicklung eines artenreichen und wertvollen Landschaftsschutzgebietes im Bezirk. Die Ausweisung des Landschaftsparks Herzberge als Landschaftsschutzgebiet wurde vom Senat von Berlin im Frühjahr 2019 beschlossen.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG/960px-2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG",
+    "artist": "Angela M. Arnold, Berlin (=44penguins)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "volkspark-friedrichshain": {
+   "title": "Volkspark Friedrichshain",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Friedrichshain",
+   "text": "Der Volkspark Friedrichshain ist ein Erholungspark im Berliner Ortsteil Friedrichshain. Er entstand 1846 als erste kommunale Grünanlage Berlins. Er grenzt im Norden an das Bötzowviertel im Ortsteil Prenzlauer Berg, im Süden bildet die Landsberger Allee die Parkgrenze.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg/960px-Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "volkspark-prenzlauer-berg": {
+   "title": "Volkspark Prenzlauer Berg",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Prenzlauer_Berg",
+   "text": "Der Volkspark Prenzlauer Berg – entstanden aus der früheren Oderbruchkippe – ist eine rund 29 Hektar große Parkanlage am östlichen Rand des Bezirks Pankow, Ortsteil Prenzlauer Berg. Den wesentlichen Bestandteil des Parks bildet ein Trümmerberg-Doppelgipfel, der an seiner höchsten Stelle (genannt: „Pappelplateau“) 90,9 m ü. NHN hoch ist. Der andere Gipfel, mehr zur Hohenschönhauser Straße hin gelegen, heißt zwar Hohes Plateau und auf einer steinernen Markierung steht, er sei „die höchste Erhebung in Prenzlauer Berg“, was aber ungenau ist. Denn nach Vermessungen in den 1990er Jahren ist er nur 89 m hoch. Die Gipfelzwillinge gehören zu den höheren Erhebungen Berlins.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ParkPrenzlBg26.JPG/960px-ParkPrenzlBg26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:ParkPrenzlBg26.JPG",
+    "artist": "Angela Monika Arnold",
+    "license": "CC BY-SA 2.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+   }
+  },
+  "volkspark-anton-saefkow": {
+   "title": "Volkspark Anton Saefkow",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Anton_Saefkow",
+   "text": "Der Volkspark Anton Saefkow liegt im Berliner Ortsteil Prenzlauer Berg des Bezirks Pankow. Er ist nach dem deutschen Kommunisten und Widerstandskämpfer gegen den Nationalsozialismus Anton Saefkow benannt.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2011-2-8_PrBg_AMA_fec_%28114%29.JPG/960px-2011-2-8_PrBg_AMA_fec_%28114%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2011-2-8_PrBg_AMA_fec_(114).JPG",
+    "artist": "Angela M. Arnold (=44penguins)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "volkspark-am-weinbergsweg": {
+   "title": "Volkspark am Weinbergsweg",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_am_Weinbergsweg",
+   "text": "Der Volkspark am Weinbergsweg in Berlin-Mitte ist ein als Gartendenkmal geschützter Stadtpark vor dem Rosenthaler Tor. 1956 angelegt auf einem im Zweiten Weltkrieg zerstörten Geschäfts- und Vergnügungsviertel, erstreckt sich der Park in Hanglage auf einem südwestlichen Ausläufer des Barnim. Der meist Weinbergspark genannte, vier Hektar große Park ist der kleinste Volkspark Berlins. Östlich angrenzend lag ein bis ins 18. Jahrhundert bewirtschafteter Weinberg.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Weinbergspark_juni_2024.jpg/960px-Weinbergspark_juni_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Weinbergspark_juni_2024.jpg",
+    "artist": "Traktorminze",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "volkspark-wuhlheide": {
+   "title": "Volkspark Wuhlheide",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Wuhlheide",
+   "text": "Der Volkspark Wuhlheide ist eine Parkanlage in der Berliner Wuhlheide, einem Waldgebiet im Ortsteil Oberschöneweide. Seit seiner Anlage in den 1920er Jahren bis heute wurde er häufig umgebaut oder umgenutzt, manchmal auch nur Teile des großen Areals.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Wuhlheide_hauptweg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Wuhlheide_hauptweg.jpg",
+    "artist": "Queryzo",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "volkspark-hasenheide": {
+   "title": "Volkspark Hasenheide",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Hasenheide",
+   "text": "Die Hasenheide ist ein rund 50 Hektar großer Park im Berliner Ortsteil Neukölln an der Grenze zu Kreuzberg.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg/960px-Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "volkspark-jungfernheide": {
+   "title": "Jungfernheide",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Jungfernheide",
+   "text": "Die Jungfernheide ist ein Wald östlich von Spandau. Das ehemals sehr ausgedehnte Forstgebiet wurde zwischen etwa 1895 und 1960 stark verkleinert. Im Süden entstanden die neuen Ortsteile Siemensstadt und Charlottenburg-Nord. Ein großes zentrales Gebiet wurde zum Flughafen Berlin-Tegel. Nur ein kleiner Teil im Norden westlich vom Flughafensee ist heute noch als Forst erhalten.\n\nDie Schule an der Jungfernheide, eine integrierte Sekundarschule im Ortsteil Siemensstadt\n\nSeit 2001 ist Jungfernheide der Name einer Ortslage in Berlin-Charlottenburg-Nord. Von 1904 bis 1920 war Jungfernheide der Name eines Gutsbezirks im Kreis Niederbarnim.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jungfernheide_um_1820.jpg/960px-Jungfernheide_um_1820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Jungfernheide_um_1820.jpg",
+    "artist": "Mehlitz",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "volkspark-wilmersdorf": {
+   "title": "Volkspark Wilmersdorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Wilmersdorf",
+   "text": "Die öffentliche Grün- und Erholungsanlage Volkspark Wilmersdorf liegt im Ortsteil Wilmersdorf des Berliner Bezirks Charlottenburg-Wilmersdorf nahe der Straße Wilhelmsaue, dem ehemaligen Ortskern von Alt-Wilmersdorf. Gemeinsam mit dem benachbarten Schöneberger Rudolph-Wilde-Park bildet der Volkspark einen insgesamt rund 2,5 Kilometer langen und nur rund 150 Meter breiten innerstädtischen Grünzug. Davon beträgt der Wilmersdorfer Anteil rund 1850 Meter, der sich vom Rudolph-Wilde-Park an der Kufsteiner Straße im Osten bis zum Stadtring im Westen erstreckt. Zum Park, mit 12,3 Hektar Wilmersdorfs größter Grünanlage, gehören der Fennsee am westlichen Ausgang sowie zwei Sportplätze zwischen der Uhlandstraße und der Bundesallee, an deren Stelle sich der Wilmersdorfer See befand.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/VolksparkWilmersdorf1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:VolksparkWilmersdorf1.JPG",
+    "artist": "Lienhard Schulz",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "volkspark-mariendorf": {
+   "title": "Volkspark Mariendorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Volkspark_Mariendorf",
+   "text": "Der Volkspark Mariendorf ist ein Gartendenkmal im Berliner Bezirk Tempelhof-Schöneberg, Ortsteil Mariendorf, und wurde mit Unterbrechungen zwischen 1923 und 1931 erbaut. Zu der Parkanlage gehören ein kleiner Hang (der auch als Rodelberg dient), der an drei Seiten eingefasste Blümelteich (ca. 12.500 m², siehe Bild), drei weitgehend naturbelassene und umpflanzte Teiche (Dillgesteich, Kleiner Teich und Eckernpfuhl) sowie ein Rosengarten.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg/960px-Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg",
+    "artist": "Noop1958",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "tiergarten": {
+   "title": "Großer Tiergarten",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Tiergarten",
+   "text": "Der Große Tiergarten in Berlin ist eine zentral im Ortsteil Tiergarten des Bezirks Mitte gelegene Parkanlage, die sich auf 210 Hektar (2,1 km²) erstreckt. Einige breite Straßen durchschneiden den Park, darunter die Straße des 17. Juni; sie kreuzen sich am Großen Stern, in dessen Mitte die Siegessäule steht.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg",
+    "artist": "beedubz",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "treptower-park": {
+   "title": "Treptower Park",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Treptower_Park",
+   "text": "Der Treptower Park, angelegt in der zweiten Hälfte des 19. Jahrhunderts, liegt direkt an der Spree im Ortsteil Alt-Treptow des Bezirks Treptow-Köpenick in Berlin. Im Park befinden sich die Archenhold-Sternwarte und das Sowjetische Ehrenmal mit Soldatenfriedhof.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Treptower_Park_-_Wiese.jpg/960px-Berlin_Treptower_Park_-_Wiese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Treptower_Park_-_Wiese.jpg",
+    "artist": "Andreas Steinhoff",
+    "license": "Attribution",
+    "licenseURL": null
+   }
+  },
+  "viktoriapark": {
+   "title": "Viktoriapark",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Viktoriapark",
+   "text": "Der Viktoriapark ist eine Grünanlage von 12,8 Hektar Fläche auf dem Kreuzberg, der höchsten natürlichen Erhebung der Berliner Innenstadt. Er liegt im Ortsteil Kreuzberg des Bezirks Friedrichshain-Kreuzberg. Der Park wurde zu Ehren Kaiserin Victorias benannt.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Viktoriapark_B-Kreuzberg_06-2017_img1.jpg/960px-Viktoriapark_B-Kreuzberg_06-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Viktoriapark_B-Kreuzberg_06-2017_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "goerlitzer-park": {
+   "title": "Görlitzer Park",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6rlitzer_Park",
+   "text": "Der Görlitzer Park, umgangssprachlich auch „Görli“ genannt, zählt zu den großen Parks und Naherholungsgebieten im Berliner Ortsteil Kreuzberg. Er wurde in den späten 1980er und frühen 1990er Jahren nach dem Abriss der Bahnanlagen des alten Görlitzer Bahnhofs angelegt. Den Namen Görlitzer Bahnhof trägt seitdem nur noch der in der Nähe gelegene U-Bahnhof Görlitzer Bahnhof. Im 14 Hektar großen Görlitzer Park gibt es unter anderem einen Kinderbauernhof, mehrere Sport-, Spiel- und Bolzplätze, zwei Aussichtsberge und einen kleinen See. Der Park wird von der Berliner Polizei als kriminalitätsbelasteter Ort geführt; Auswertungen der Jahre 2023 bis 2025 zeigen, dass der Großteil der registrierten Straftaten tagsüber begangen wird, was eine geplante nächtliche Schließung politisch umstritten macht.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg/960px-Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg",
+    "artist": "Boris Niehaus",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "park-am-gleisdreieck": {
+   "title": "Park am Gleisdreieck",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Park_am_Gleisdreieck",
+   "text": "Der Park am Gleisdreieck ist eine öffentliche Grün- und Erholungsanlage in Berlin. Der rund 31,5 Hektar umfassende Park liegt auf den Brachen des ehemaligen Anhalter und Potsdamer Güterbahnhofs am Gleisdreieck und erstreckt sich vom Landwehrkanal über die Yorckstraße bis zur Monumentenbrücke. Die Anlage besteht aus drei Parkteilen, die zwischen 2011 und 2014 eröffnet wurden:\n\nOstpark in Kreuzberg, 17 Hektar, eröffnet am 2. September 2011,\n\nWestpark in Kreuzberg, 9 Hektar, eröffnet am 31. Mai 2013,\n\nDora-Duncker-Park (vormals: Flaschenhalspark) in Schöneberg, 5,5 Hektar, eröffnet am 21. März 2014.\n\nDie Trasse der Nord-Süd-Fernbahn trennt den Ostpark vom Westpark. Den zum Teil unter engagierter Bürgerbeteiligung realisierten Park charakterisieren weite Rasenflächen mit Liegewiesen und historische Relikte aus der Bahnzeit des Geländes: Die „Gleiswildnis“ genannten, als „ungesichert“ bezeichneten dichten Wildwuchsflächen, die sich aus den alten Gleisanlagen, Signalresten, Gleisgruben und Wassertümpeln heraus entwickelt haben, bilden ein eigenes Biotop. Im Norden liegen zwischen den Parkteilen die Gebäude und Anlagen des Deutschen Technikmuseums. Der zentrumsnahe City-Park hat über 30.000 unmittelbare Anwohner.\n\nIn der Berliner Freiraumkonzeption bildet der Park ein wichtiges Bindeglied in der 40 Kilometer langen Nord-Süd-Tangente und zum Ost-West-Grünzug.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Karte_Park_am_Gleisdreieck_2014.jpg/960px-Karte_Park_am_Gleisdreieck_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Karte_Park_am_Gleisdreieck_2014.jpg",
+    "artist": "Lienhard Schulz (picture). Grün Berlin GmbH, Bezirksamt Tempelhof-Schöneberg, Senatsverwaltung für Stadtentwicklung und ",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "lietzenseepark": {
+   "title": "Lietzensee",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Lietzensee",
+   "text": "Der Lietzensee ist ein innerstädtischer See im Berliner Ortsteil Charlottenburg des Bezirks Charlottenburg-Wilmersdorf. Der sichelförmige See hat eine Fläche von 6,6 Hektar und ist drei bis vier Meter tief. Die umliegenden Parkanlagen des Lietzenseeparks sind weitere 10,1 Hektar groß. Der Park wurde 1918–1920 von Gartendirektor Erwin Barth angelegt.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Funkturm_Berlin_View_03.jpg/960px-Funkturm_Berlin_View_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Funkturm_Berlin_View_03.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "suedgelaende": {
+   "title": "Natur-Park Südgelände",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Natur-Park_S%C3%BCdgel%C3%A4nde",
+   "text": "Der Natur-Park Schöneberger Südgelände ist ein 18 Hektar großer Park im Berliner Ortsteil Schöneberg, der sich über die frühere Trasse der Anhalter und Dresdener Bahn, den westlichen Teil des ehemaligen Rangierbahnhofs Tempelhof sowie das ehemalige Bahnbetriebswerk Tempelhof Rangierbahnhof erstreckt. Der Park liegt im Ostteil des Schöneberger Südgeländes und zeichnet sich durch die Kombination von verfallenden Eisenbahnanlagen, Naturschutz und neuen Kunstobjekten aus.\n\nAußerhalb Berlins wurde der Park im Rahmen der Expo 2000 bekannt.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg/960px-Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg",
+    "artist": "Hanson59",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "kleistpark": {
+   "title": "Heinrich-von-Kleist-Park",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Heinrich-von-Kleist-Park",
+   "text": "Der Heinrich-von-Kleist-Park, meist kurz nur Kleistpark genannt, ist eine Grünanlage im Norden des Berliner Ortsteils Schöneberg (Bezirk Tempelhof-Schöneberg) zwischen Potsdamer Straße und Elßholzstraße.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/960px-141019_Kammergericht_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg",
+    "artist": "Ansgar Koreng",
+    "license": "CC BY-SA 3.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+   }
+  },
+  "parochialkirche": {
+   "title": "Parochialkirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Parochialkirche_(Berlin)",
+   "text": "Die Parochialkirche im Kirchenkreis Berlin Stadtmitte ist eine Kirche der Evangelischen Kirchengemeinde St. Petri-St. Marien im Berliner Ortsteil Mitte. Das ab 1695 erbaute Gebäude ist die älteste Kirche der reformierten Gemeinde Berlins.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mitte_Parochialkirche_mit_Turm.jpg/960px-Mitte_Parochialkirche_mit_Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitte_Parochialkirche_mit_Turm.jpg",
+    "artist": "Fridolin freudenfett",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "sophienkirche": {
+   "title": "Sophienkirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Sophienkirche_(Berlin)",
+   "text": "Die Sophienkirche ist eine evangelische Kirche in der Spandauer Vorstadt des Berliner Ortsteils Mitte im gleichnamigen Bezirk. Die Kirche gehört zur Evangelischen Kirchengemeinde am Weinberg (bis 31. Dezember 2013: Evangelische Kirchengemeinde Sophien) im Kirchenkreis Berlin Stadtmitte der Evangelische Kirche Berlin-Brandenburg-schlesische Oberlausitz. Das Gotteshaus wurde in seiner grundsätzlich erhaltenen Form zu Beginn des 18. Jahrhunderts errichtet, im Laufe der Jahrhunderte mehrfach um- und angebaut und steht seit dem 20. Jahrhundert unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Berlin_view_from_Park_Inn_05.jpg/960px-Berlin_view_from_Park_Inn_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_view_from_Park_Inn_05.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "friedrichswerdersche-kirche": {
+   "title": "Friedrichswerdersche Kirche",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Friedrichswerdersche_Kirche",
+   "text": "Die Friedrichswerdersche Kirche ist ein Baudenkmal am Werderschen Markt im Berliner Ortsteil Mitte. Erbaut im Auftrag des preußischen Kronprinzen Friedrich Wilhelm in den Jahren 1824–1831 von Karl Friedrich Schinkel im Stil der Neogotik, zählt sie zu den frühesten repräsentativen Ziegelbauten seit dem Mittelalter. Nach schwerer Beschädigung im Zweiten Weltkrieg wurde der einschiffige, doppeltürmige Sakralbau 1982–1987 rekonstruiert. An die ursprüngliche Nutzung als evangelische Kirche erinnern heute noch der Altar, die Kanzel und die farbigen Glasfenster im Innern. Aktuell beheimatet sie Skulpturen des 19. Jahrhunderts aus der Sammlung der Nationalgalerie.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Berlin-Mitte_Friedrichswerdersche_Kirche_asv2023-09_img1.jpg/960px-Berlin-Mitte_Friedrichswerdersche_Kirche_asv2023-09_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin-Mitte_Friedrichswerdersche_Kirche_asv2023-09_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "matthaeuskirche": {
+   "title": "St.-Matthäus-Kirche (Berlin-Tiergarten)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St.-Matth%C3%A4us-Kirche_(Berlin-Tiergarten)",
+   "text": "Die St.-Matthäus-Kirche (auch: St.-Matthäi-Kirche) ist ein Kirchengebäude der evangelisch-lutherischen Gemeinde im Berliner Bezirk Mitte (Ortsteil Tiergarten). Sie wurde in den 1840er Jahren im neoromanischen Stil erbaut und dem Evangelisten St. Matthäus als Kirchenpatron geweiht. Das denkmalgeschützte Bauwerk dient kirchlichen Zwecken, wird aber auch kulturell genutzt und trägt deshalb auch den Zusatz Kulturkirche.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Berlin_StMatthew_Tiergarten_asv2021-11_img2.jpg/960px-Berlin_StMatthew_Tiergarten_asv2021-11_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_StMatthew_Tiergarten_asv2021-11_img2.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "elisabethkirche": {
+   "title": "St. Elisabeth (Berlin-Mitte)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St._Elisabeth_(Berlin-Mitte)",
+   "text": "Die Elisabethkirche ist die größte der vier Berliner Vorstadtkirchen, die Karl Friedrich Schinkel in den 1830er Jahren konzipierte. Sie ist nach der biblischen Elisabeth benannt, befindet sich im Berliner Bezirk Mitte in der Invalidenstraße 3/4a und gehört zur Evangelischen Kirchengemeinde am Weinberg im Kirchenkreis Berlin Stadtmitte. Nach der im Zweiten Weltkrieg erlittenen schweren Beschädigung wurde sie von 1990 bis 2001 wiederhergestellt. Seitdem dient sie vor allem kulturellen Zwecken.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Berlin_Elisabethkirche_Schinkel_2005.jpg/960px-Berlin_Elisabethkirche_Schinkel_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Elisabethkirche_Schinkel_2005.jpg",
+    "artist": "Photo: Andreas Praefcke",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "johanniskirche-moabit": {
+   "title": "Johanniskirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Johanniskirche_(Berlin)",
+   "text": "Die Johanniskirche ist eine von Karl Friedrich Schinkel entworfene und im Jahr 1835 eingeweihte Kirche, mehrfach erweitert und nach Kriegsschäden erneuert. Sie steht im Berliner Ortsteil Moabit des Bezirks Mitte und gehört zu den vier Schinkelschen Vorstadtkirchen, die ursprünglich alle einen ähnlichen Bauplan hatten. Sie trägt ihren Namen nach Johannes dem Täufer. Die Evangelische Johanniskirche gehört zur Evangelischen Kirchengemeinde Berlin-Tiergarten und somit zum Kirchenkreis Berlin Stadtmitte (KKBS) der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz (EKBO).\n\nDas Gotteshaus, nach seiner Einweihung mehrfach umgebaut und erweitert, steht samt der zugehörigen kirchlichen Bauten unter Denkmalschutz.\n\nIn einem Nebengebäude der Kirche befand sich zwischen 2017 und 2020 die Ibn-Rushd-Goethe-Moschee.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Johanniskirche_B-Moabit_06-2017.jpg/960px-Johanniskirche_B-Moabit_06-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Johanniskirche_B-Moabit_06-2017.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "paulskirche-gesundbrunnen": {
+   "title": "St.-Pauls-Kirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St.-Pauls-Kirche_(Berlin)",
+   "text": "Die St.-Pauls-Kirche (mit der Kirchengemeinde an der Panke) ist ein evangelisches Kirchengebäude im Berliner Ortsteil Gesundbrunnen des Bezirks Mitte. Sie gehört zu den vier Schinkelschen Vorstadtkirchen, die alle einen ähnlichen Bauplan haben, und trägt ihren Namen nach dem Apostel Paulus.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Germany_Berlin-Mitte_St-Paulskirche.JPG/960px-Germany_Berlin-Mitte_St-Paulskirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Germany_Berlin-Mitte_St-Paulskirche.JPG",
+    "artist": "Silberwolf",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "st-michael": {
+   "title": "St. Michael (Berlin-Mitte)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St._Michael_(Berlin-Mitte)",
+   "text": "Die 1851–1856 erbaute Sankt-Michael-Kirche ist die drittälteste römisch-katholische Kirche in Berlin, die nach der Reformation errichtet wurde. Die Michaelskirche wurde während des Zweiten Weltkriegs teilweise zerstört und anschließend nicht vollständig wiederaufgebaut. Das Gotteshaus steht im Bezirk Mitte in der historischen Luisenstadt an der Grenze zwischen den Ortsteilen Mitte und Kreuzberg. Es gilt als eine brillante Umsetzung des für Karl Friedrich Schinkel typischen Rundbogenstils durch seinen Schüler August Soller. Das Gebäude steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Michaelkirche.jpg/960px-Michaelkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Michaelkirche.jpg",
+    "artist": "Axel Mauruszat",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "thomaskirche": {
+   "title": "St.-Thomas-Kirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St.-Thomas-Kirche_(Berlin)",
+   "text": "Die St.-Thomas-Kirche (Eigenschreibweise: St. Thomas-Kirche; auch Thomaskirche) der Evangelischen Kirchengemeinde St. Thomas am Mariannenplatz ist ein neuromanischer Kirchenbau in Berlin-Kreuzberg. Sie gehört zum Kirchenkreis Berlin Stadtmitte.\n\nSt. Thomas war zum Zeitpunkt der Erbauung 1869 der geografische Mittelpunkt der dicht besiedelten Luisenstadt Berlins. Mit rund 3000 Plätzen wurde sie für mehrere Jahrzehnte der größte Sakralbau Berlins und die St. Thomas-Gemeinde mit etwa 150.000 Mitgliedern eine der größten evangelischen Gemeinden der Welt.\n\nDer Name St. Thomas bezieht sich auf den Apostel Thomas.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/St.-Thomas-Kirche_-_Berlin_-_Portalansicht.jpg/960px-St.-Thomas-Kirche_-_Berlin_-_Portalansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:St.-Thomas-Kirche_-_Berlin_-_Portalansicht.jpg",
+    "artist": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "emmauskirche": {
+   "title": "Emmauskirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Emmauskirche_(Berlin)",
+   "text": "Die Emmauskirche (auch: Emmaus-Kirche) der Evangelischen Emmaus-Ölberg-Kirchengemeinde im Kirchenkreis Berlin Stadtmitte der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz wurde nach Plänen und unter Leitung von August Orth von 1890 bis 1893 am Lausitzer Platz im Berliner Ortsteil Kreuzberg erbaut. Sie bildete mit dem gegenüberliegenden, ebenfalls von August Orth geplanten Görlitzer Bahnhof ein Bauensemble.\n\nDas im Zweiten Weltkrieg zerstörte Kirchenschiff wurde abgetragen, ebenso die Annexe des Kirchturms. Ende der 1950er Jahre wurde ein neues Kirchenschiff gebaut.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Berlin-kreuzberg_emmauskirche_20050309_380.jpg/960px-Berlin-kreuzberg_emmauskirche_20050309_380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin-kreuzberg_emmauskirche_20050309_380.jpg",
+    "artist": "Georg Slickers",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "samariterkirche": {
+   "title": "Samariterkirche (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Samariterkirche_(Berlin)",
+   "text": "Die Samariterkirche im Berliner Ortsteil Friedrichshain wurde in der Zeit vom 7. Mai 1892 bis 20. Oktober 1894 vom Evangelischen Kirchenbauverein nach einem Entwurf des Architekten Gotthilf Ludwig Möckel gebaut. Sie steht auf dem Samariterplatz an der 1895 nach ihr benannten Samariterstraße an der Kreuzung zur Bänschstraße und ist neben der am 20. Juni 1910 geweihten Galiläakirche in der Rigaer Straße eine der beiden Kirchen der Evangelischen Kirchengemeinde Galiläa-Samariter. Zwischen 1991 und 1994 wurde das Gotteshaus zuletzt umfangreich restauriert, es steht zusammen mit der umgebenden Wohnbebauung unter Denkmalschutz. Die Evangelische Kirchengemeinde Galiläa-Samariter, der die Kirche gehört, ist Teil des Kirchenkreises Berlin Stadtmitte.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2011-2-20_F%27hain_%2830%29_-_AMA_fec.jpg/960px-2011-2-20_F%27hain_%2830%29_-_AMA_fec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2011-2-20_F%27hain_(30)_-_AMA_fec.jpg",
+    "artist": "Angela M. Arnold (=44penguins)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "luisenkirche": {
+   "title": "Luisenkirche (Berlin-Charlottenburg)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Luisenkirche_(Berlin-Charlottenburg)",
+   "text": "Die Luisenkirche ist eine evangelische Kirche am Gierkeplatz im Berliner Ortsteil Charlottenburg. Sie steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Charlottenburg_-_Luisenkirche_-_geo.hlipp.de_-_42307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_-_Luisenkirche_-_geo.hlipp.de_-_42307.jpg",
+    "artist": "Colin Smith on geo.hlipp.de",
+    "license": "CC BY-SA 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  },
+  "kirche-am-hohenzollernplatz": {
+   "title": "Kirche am Hohenzollernplatz",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Kirche_am_Hohenzollernplatz",
+   "text": "Die Kirche am Hohenzollernplatz ist eine evangelische Kirche im Berliner Ortsteil Wilmersdorf. Sie wurde von 1930 bis 1934 nach Entwürfen Ossip Klarweins aus dem Architekturbüro Fritz Högers erbaut und gilt als Hauptwerk deutscher expressionistischer Architektur.\n\nWesentliche Instandsetzungen oder Sanierungen des Baus fanden 1961 und 1991 statt. Die Kirche steht unter Denkmalschutz.\n\nDas Kirchengebäude gehört zur Evangelischen Kirchengemeinde am Hohenzollernplatz im Kirchenkreis Charlottenburg-Wilmersdorf. Die Gemeinde ist dem Sprengel Berlin der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz zugeordnet.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kirche_am_Hohenzollernplatz_01A.jpg/960px-Kirche_am_Hohenzollernplatz_01A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_am_Hohenzollernplatz_01A.jpg",
+    "artist": "Jorge Pérez de Lara",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "auferstehungskathedrale": {
+   "title": "Christi-Auferstehungs-Kathedrale",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Christi-Auferstehungs-Kathedrale",
+   "text": "Die Christi-Auferstehungs-Kathedrale ist ein Kirchenbau der Berliner Diözese der Russischen Orthodoxen Kirche im Berliner Ortsteil Wilmersdorf des Bezirks Charlottenburg-Wilmersdorf.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/B-Wilmersdorf_Okt12_RussKirche.jpg/960px-B-Wilmersdorf_Okt12_RussKirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:B-Wilmersdorf_Okt12_RussKirche.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "st-laurentius-koepenick": {
+   "title": "St. Laurentius (Berlin-Köpenick)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/St._Laurentius_(Berlin-K%C3%B6penick)",
+   "text": "Die evangelische St.-Laurentius-Stadtkirche ist die Pfarrkirche des Berliner Ortsteils Köpenick der ehemaligen Stadt Köpenick. Das heutige Kirchengebäude ist das zweite Gotteshaus an dieser Stelle, das erste wurde im 13. Jahrhundert errichtet und 1837 abgerissen. Die Kirche steht seit 1977 unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Laurenzstr_K%C3%B6p_2013-02-07_ama_fec837.JPG/960px-Laurenzstr_K%C3%B6p_2013-02-07_ama_fec837.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Laurenzstr_K%C3%B6p_2013-02-07_ama_fec837.JPG",
+    "artist": "Angela M. Arnold (=44penguins)",
+    "license": "CC BY-SA 2.5",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  },
+  "dorfkirche-marienfelde": {
+   "title": "Dorfkirche Marienfelde",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Marienfelde",
+   "text": "Die Dorfkirche Marienfelde im Berliner Ortsteil Marienfelde ist der Mittelpunkt des zentralen Dorfangers. Traditionell wird mit Kurt Pomplun behauptet, die Feldsteinkirche sei „um 1220“ errichtet worden und damit „unzweifelhaft die älteste aller Dorfkirchen Berlins und eine der ältesten der Mittelmark“. Ein 1995 gefundener Dachbalken wurde dendrochronologisch auf 1230 datiert; da er jedoch in Zweitverwendung war, kann die Kirche kaum vor 1240 entstanden sein. Dennoch zählt sie unzweifelhaft zu den ältesten Dorfkirchen in Berlin und der Mittelmark, wo eine mit Sicherheit ältere Dorfkirche nicht bekannt ist.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Dorfkirche.Marienfelde.P1056841.jpg/960px-Dorfkirche.Marienfelde.P1056841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche.Marienfelde.P1056841.jpg",
+    "artist": "Bautsch",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  "dorfkirche-mariendorf": {
+   "title": "Dorfkirche Mariendorf (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Mariendorf_(Berlin)",
+   "text": "Die Dorfkirche Mariendorf ist das älteste Gotteshaus der evangelischen Kirchengemeinde des Ortsteils und – wegen ihres Grundrisses als vierteilige Apsiskirche und der sorgfältigen Quaderung der Feldsteine – eine der ältesten Dorfkirchen im Berliner Stadtgebiet. Sie stammt aus dem zweiten Viertel des 13. Jahrhunderts und wurde häufig um- bzw. ausgebaut.\n\nDie Kirchengemeinde gehört zum Kirchenkreis Tempelhof-Schöneberg der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dorfkirche_Mariendorf.jpg/960px-Dorfkirche_Mariendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Mariendorf.jpg",
+    "artist": "Ulrich Waack",
+    "license": "Public domain",
+    "licenseURL": null
+   }
+  },
+  "dorfkirche-tempelhof": {
+   "title": "Dorfkirche Tempelhof",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Tempelhof",
+   "text": "Die Dorfkirche Tempelhof ist die älteste von drei Kirchen der Evangelischen Kirchengemeinde Alt-Tempelhof und Michael. Sie befindet sich im Berliner Ortsteil Tempelhof des Bezirks Tempelhof-Schöneberg am Reinhardtplatz südlich der Straße Alt-Tempelhof, also in Randlage zur mittelalterlichen Dorfgründung Tempelhof. Der heutige Bau, nach Kriegszerstörungen mit veränderter Turmform renoviert, entstand im zweiten Drittel des 13. Jahrhunderts. Sein archäologisch gesicherter Vorgängerbau entstand um 1200 und zählt damit zu den ältesten fassbaren Steinbauten der Mittelmark.\n\nDie Dorfkirche Tempelhof ist mit 235 m² die größte aller Dorfkirchen in Berlin. Sie war gleichzeitig und vermutlich sogar vorrangig die Komtureikirche eines Komturhofs der Tempelritter, der Komturei Tempelhof, entstanden um 1200 im Rahmen der deutschen Ostsiedlung.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/09055113_Berlin_Tempelhof%2C_Parkstra%C3%9Fe_5_002.jpg/960px-09055113_Berlin_Tempelhof%2C_Parkstra%C3%9Fe_5_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:09055113_Berlin_Tempelhof,_Parkstra%C3%9Fe_5_002.jpg",
+    "artist": "Sekamor",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "dorfkirche-lichtenrade": {
+   "title": "Dorfkirche Lichtenrade",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Lichtenrade",
+   "text": "Die Dorfkirche Lichtenrade ist eine Kirche im Ortsteil Lichtenrade des Berliner Bezirks Tempelhof-Schöneberg. Sie steht auf dem ehemaligen Dorfanger. Gleich neben dem Gotteshaus befindet sich der Giebelpfuhl, der als größter Berliner Dorfteich gilt. Am Ostende der Kirche, die ursprünglich turmlos war, steht das ehemalige Pfarrhaus aus gelben Backsteinen.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/DK_Lichtenrade_d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:DK_Lichtenrade_d.jpg",
+    "artist": "--Ulrich Waack (Diskussion) 22:07, 30. Mär. 2014 (CEST)",
+    "license": "CC BY-SA 3.0 de",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+   }
+  },
+  "dorfkirche-schoeneberg": {
+   "title": "Dorfkirche Schöneberg",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Sch%C3%B6neberg",
+   "text": "Die Dorfkirche Schöneberg ist die älteste Kirche im Berliner Ortsteil Schöneberg des Bezirks Tempelhof-Schöneberg. Sie steht auf einer Anhöhe des ehemaligen Dorfangers in der Hauptstraße nahe der heutigen Dominicusstraße.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dorfkirche_B-Schoeneberg_10-2014.jpg/960px-Dorfkirche_B-Schoeneberg_10-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_B-Schoeneberg_10-2014.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "dorfkirche-britz": {
+   "title": "Dorfkirche Britz",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Britz",
+   "text": "Die Dorfkirche Britz ist eine Feldsteinkirche aus der Zeit um 1300. Sie steht auf einer kleinen Anhöhe über dem Dorfteich von Berlin-Britz. Die Lage der Kirche, abseits des Dorfes in geschützter Halbinsellage ist ungewöhnlich, vergleichbar nur mit der Komtureikirche Tempelhof oder in Ihlow auf dem Barnim.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Berlin_Britz_Dorfkirche_asv2021-03_img1.jpg/960px-Berlin_Britz_Dorfkirche_asv2021-03_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Britz_Dorfkirche_asv2021-03_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "dorfkirche-buckow": {
+   "title": "Dorfkirche Buckow (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Buckow_(Berlin)",
+   "text": "Die Dorfkirche Buckow ist eine in Berlin bis heute fast unverändert erhaltene mittelalterliche Feldsteinkirche, erbaut Mitte des 13. Jahrhunderts, wahrscheinlich zwischen 1245 und 1255 (Dendrodatum aus dem am Westportal erhaltenen hölzernen Sperrbalken). Sie steht nahe dem Dorfteich im historischen Kern des vormaligen Angerdorfes Alt-Buckow im Ortsteil Buckow des Bezirks Neukölln und genießt Denkmalschutz. Die Gemeinde bildet die Region 5 des Kirchenkreises Neukölln.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Alt_Buckow_36_Dorfkirche.jpg/960px-Alt_Buckow_36_Dorfkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Alt_Buckow_36_Dorfkirche.jpg",
+    "artist": "Clemensfranz",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "dorfkirche-rudow": {
+   "title": "Dorfkirche Rudow",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Rudow",
+   "text": "Die Dorfkirche Rudow im Berliner Bezirk Neukölln ist die Kirche der Evangelischen Kirchengemeinde im Ortsteil Rudow im Kirchenkreis Neukölln des Sprengels Berlin der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz. Sie ist in der zweiten Hälfte des 13. Jahrhunderts erbaut worden; nachgewiesen ist ihre Existenz ab 1375.\n\nDiese Kirche ist als Baudenkmal in der Berliner Landesdenkmalliste eingetragen.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Berlin_Rudow_EvKirche_asv2021-03_img1.jpg/960px-Berlin_Rudow_EvKirche_asv2021-03_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Rudow_EvKirche_asv2021-03_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "bethlehemskirche-rixdorf": {
+   "title": "Bethlehemskirche (Berlin-Neukölln)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Bethlehemskirche_(Berlin-Neuk%C3%B6lln)",
+   "text": "Die Bethlehemskirche in ehemaligen Böhmisch-Rixdorf im Berliner Bezirk Neukölln ist eine Berliner Dorfkirche und auch bekannt als Rixdorfer Dorfkirche beziehungsweise Dorfkirche Rixdorf. Sie wurde im 14. Jahrhundert errichtet; den Namen Bethlehemskirche trägt sie erst seit 1912.\n\nDie Evangelisch-böhmisch-lutherische Bethlehemsgemeinde, welche das Gebäude 1912 in Bethlehemskirche umbenannt hatte, fusionierte 2003 mit der Gemeinde der Magdalenenkirche zur Evangelischen Kirchengemeinde Magdalenen und Bethlehem, welche kurz darauf mit weiteren Gemeinden zur Evangelischen Kirchengemeinde Rixdorf fusionierte. Letztere Gemeinde nutzt die Bethlehemskirche bis heute.\n\nNicht zu verwechseln ist die Bethlehemskirche mit den Einrichtungen der ehemaligen Evangelisch-reformierten Bethlehemsgemeinde – die 2023 in der Evangelisch-Reformierten Kirchengemeinde Berlin aufgegangen ist – wenige Minuten entfernt in der Richardstraße.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rixdorf_Bethlehemskirche_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Rixdorf_Bethlehemskirche_02.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 2.5",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  },
+  "dorfkirche-dahlem": {
+   "title": "Dorfkirche Dahlem",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Dahlem",
+   "text": "Die St.-Annen-Kirche ist eine Kirche der Evangelischen Kirchengemeinde Berlin-Dahlem im Berliner Ortsteil Dahlem.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Berlin_Dorfkirche_Dahlem_UAV_04-2017.jpg/960px-Berlin_Dorfkirche_Dahlem_UAV_04-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Dorfkirche_Dahlem_UAV_04-2017.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "dorfkirche-zehlendorf": {
+   "title": "Dorfkirche Zehlendorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Zehlendorf",
+   "text": "Die heutige evangelische Dorfkirche Zehlendorf steht im historischen Kern des Berliner Ortsteils Zehlendorf (Zehlendorfer Eiche) und ist eine der über 50 Dorfkirchen in Berlin. Sie wurde 1768 an der Stelle einer erstmals 1264 erwähnten mittelalterlichen Feldsteinkirche erbaut. Ihr oktogonaler Zentralbau repräsentiert einen sehr seltenen Kirchentyp unter den Dorfkirchen der Mark Brandenburg. Nach der Einweihung der Paulus-Kirche 1905 wurden in der Dorfkirche bis 1953 keine Gottesdienste mehr abgehalten. Die Kirche steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dorfkirche_Zehlendorf.jpg/960px-Dorfkirche_Zehlendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Zehlendorf.jpg",
+    "artist": "Bodo Kubrak",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  "dorfkirche-schmargendorf": {
+   "title": "Dorfkirche Schmargendorf (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Schmargendorf_(Berlin)",
+   "text": "Die Dorfkirche Schmargendorf ist die Kirche der evangelischen Gemeinde Alt-Schmargendorf. Sie befindet sich im Berliner Ortsteil Schmargendorf des Bezirks Charlottenburg-Wilmersdorf an der Ecke Breite Straße und Kirchstraße. Die Kirche stammt aus dem Ende des 13. Jahrhunderts und war bis 1929 die einzige Kirche Schmargendorfs. Mit einer Grundfläche von 66 Quadratmetern und Platz für etwa 80 Personen ist sie die kleinste der erhaltenen Berliner Dorfkirchen. In direkter Nachbarschaft zur Kirche befindet sich der Friedhof Alt-Schmargendorf.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dorfkirche_Schmargendorf_Suedseite.jpg/960px-Dorfkirche_Schmargendorf_Suedseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Schmargendorf_Suedseite.jpg",
+    "artist": "Axel Mauruszat",
+    "license": "Attribution",
+    "licenseURL": null
+   }
+  },
+  "dorfkirche-gatow": {
+   "title": "Dorfkirche Gatow",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Gatow",
+   "text": "Die Dorfkirche Gatow ist eine der über 50 unter Denkmalschutz stehenden Dorfkirchen in Berlin. Seit der Reformation in der Mark Brandenburg 1539 ist sie evangelisch und wird bis heute für Gottesdienste genutzt. Die Kirche im heutigen Berliner Ortsteil Gatow wurde mehrere Male umgebaut oder ausgebessert, so 1741, 1816, 1844, 1913 und 1935, was in der äußeren Erscheinung erkennbar ist. Ihre Ursprünge stammen aus dem 14. Jahrhundert, die Jahreszahl 1350 in der Wetterfahne von 1953 ist jedoch willkürlich gewählt.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Berlin-Gatow_Dorfkirche_05-2014.jpg/960px-Berlin-Gatow_Dorfkirche_05-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin-Gatow_Dorfkirche_05-2014.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "dorfkirche-staaken": {
+   "title": "Dorfkirche Staaken",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Staaken",
+   "text": "Die Dorfkirche Alt-Staaken, Hauptstraße 12 im Berliner Ortsteil Staaken des Bezirks Spandau zählt zu den über 50 unter Denkmalschutz stehenden Dorfkirchen in Berlin. Von 1962 bis 1999 gehörte sie zum Kirchenkreis Falkensee, seitdem zum Kirchenkreis Spandau im Sprengel Berlin der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dorfkirche_Alt-Staaken_%28Berlin%29.jpg/960px-Dorfkirche_Alt-Staaken_%28Berlin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Alt-Staaken_(Berlin).jpg",
+    "artist": "Bodo Kubrak",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  "dorfkirche-reinickendorf": {
+   "title": "Dorfkirche Reinickendorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Reinickendorf",
+   "text": "Die Dorfkirche Reinickendorf aus unverputzten Feldsteinen ist eine der über 50 Dorfkirchen in Berlin. Sie stammt aus dem 15. Jahrhundert. Der Glockenturm wurde erst am Anfang des 18. Jahrhunderts erbaut. Das Innere der Kirche wurde mehrfach verändert, insbesondere bei der Restaurierung zwischen 1936 und 1938. Sie befindet sich in der Straße Alt-Reinickendorf unweit des U-Bahnhofs Paracelsus-Bad und steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Berlin_knorke_reinickendorf_dorfkirche.jpg/960px-Berlin_knorke_reinickendorf_dorfkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_knorke_reinickendorf_dorfkirche.jpg",
+    "artist": "Dirk Ingo Franke",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "dorfkirche-luebars": {
+   "title": "Dorfkirche Lübars (Berlin)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_L%C3%BCbars_(Berlin)",
+   "text": "Die Dorfkirche Lübars auf dem Dorfanger Alt-Lübars ist eine der über 50 Dorfkirchen in Berlin. Die einfache Saalkirche mit vorgelagertem Turm vertritt einen Kirchentyp, wie er in den Dorfkirchen der Mark Brandenburg der Barockzeit häufig angetroffen wird. Die im Zweiten Weltkrieg beschädigte Kirche wurde von 1950 bis 1956 restauriert. Der Ortskern des Berliner Ortsteils Lübars mit dem Dorfanger steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dorfkirche_L%C3%BCbars_2.JPG/960px-Dorfkirche_L%C3%BCbars_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_L%C3%BCbars_2.JPG",
+    "artist": "Bodo Kubrak",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  "dorfkirche-pankow": {
+   "title": "Dorfkirche Pankow",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Pankow",
+   "text": "Die Evangelische Dorfkirche Pankow, heute Alte Pfarrkirche „Zu den Vier Evangelisten“ genannt, liegt im Berliner Bezirk Pankow. Sie entstand als Dorfkirche für Pankow am Ostende des Angers in der Breiten Straße.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Berlin_-_Alte_Pfarrkirche_%E2%80%9EZu_den_Vier_Evangelisten%E2%80%9C.jpg/960px-Berlin_-_Alte_Pfarrkirche_%E2%80%9EZu_den_Vier_Evangelisten%E2%80%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_-_Alte_Pfarrkirche_%E2%80%9EZu_den_Vier_Evangelisten%E2%80%9C.jpg",
+    "artist": "Marek Śliwecki",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "taborkirche-hohenschoenhausen": {
+   "title": "Taborkirche (Hohenschönhausen)",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Taborkirche_(Hohensch%C3%B6nhausen)",
+   "text": "Die Dorfkirche Hohenschönhausen, seit 1905 Taborkirche, ist die Kirche der Evangelischen Kirchengemeinde Berlin-Hohenschönhausen in der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz und das älteste Gebäude im Berliner Ortsteil Alt-Hohenschönhausen des Bezirks Lichtenberg. Der an der Hauptstraße stehende Bau zählt zu den kleinsten Dorfkirchen in Berlin.\n\nDie Kirche befindet sich an der Haupt-, Ecke Wartenberger Straße am östlichen Rand des Hohenschönhauser Dorfkerns, inmitten des alten Friedhofs. Das Grundstück ist teilweise mit einer Feldsteinmauer eingefriedet.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Berlin-AltHs_Taborkirche_asv2022-09.jpg/960px-Berlin-AltHs_Taborkirche_asv2022-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin-AltHs_Taborkirche_asv2022-09.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseURL": "http://artlibre.org/licence/lal/en"
+   }
+  },
+  "dorfkirche-biesdorf": {
+   "title": "Dorfkirche Biesdorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Biesdorf",
+   "text": "Die evangelische Dorfkirche Biesdorf, die den Namen Gnadenkirche trägt, befindet sich im Berliner Ortsteil Biesdorf. Sie gehört zu den ersten Kirchen auf dem Barnim. Allerdings sind bis auf die Umfassungsmauern des Kirchenschiffs alle anderen Bauteile jüngeren Datums. Außergewöhnlich ist, dass sie von Anfang an als Saalkirche konzipiert war und von der im Hochmittelalter üblichen Bauform (Westturm, Schiff, Chor, Apsis) deutlich abwich.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dorfkirche_Biesdorf_suedwest.jpg/960px-Dorfkirche_Biesdorf_suedwest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Biesdorf_suedwest.jpg",
+    "artist": "Andreas Steinhoff",
+    "license": "Attribution",
+    "licenseURL": null
+   }
+  },
+  "dorfkirche-kaulsdorf": {
+   "title": "Dorfkirche Kaulsdorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Dorfkirche_Kaulsdorf",
+   "text": "Die evangelische Dorfkirche Kaulsdorf, seit 1912 mit dem Zusatz Jesuskirche, ist ein mittelalterliches Gotteshaus auf dem historischen Dorfanger des Ortsteils Berlin-Kaulsdorf im Bezirk Marzahn-Hellersdorf. Die Kirche wurde in den vergangenen Jahrhunderten mehrfach umgebaut, erweitert und in Teilen erneuert. Sie steht samt ihrer Einfriedung unter Denkmalschutz. Kirchenamtlich gehört sie seit 1945 zur Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dorfstr_Jesus-Kirche_Kaulsdorf_2001-09-17_AMA_fec_%2828%29_s.jpg/960px-Dorfstr_Jesus-Kirche_Kaulsdorf_2001-09-17_AMA_fec_%2828%29_s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfstr_Jesus-Kirche_Kaulsdorf_2001-09-17_AMA_fec_(28)_s.jpg",
+    "artist": "44penguins (Angela M. Arnold)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "dorfkirche-mahlsdorf": {
+   "title": "Alte Pfarrkirche Mahlsdorf",
+   "language": "de",
+   "url": "https://de.wikipedia.org/wiki/Alte_Pfarrkirche_Mahlsdorf",
+   "text": "Die Alte Pfarrkirche Mahlsdorf (auch Dorfkirche Mahlsdorf) ist eine aus dem 13. Jahrhundert stammende Chorquadratkirche mit Turm im Berliner Ortsteil Mahlsdorf des Bezirks Marzahn-Hellersdorf und das älteste erhaltene Gebäude des ehemaligen Dorfes. Die Kirche erlitt sowohl im Dreißigjährigen Krieg als auch im Zweiten Weltkrieg erhebliche Beschädigungen, die immer wieder beseitigt wurden. Nach umfassenden Sanierungsarbeiten Ende der 1990er Jahre ist sie in einem weitgehend originalen Zustand und steht unter Denkmalschutz.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kirche_Mdf_2012-3-22_ama_fec_%2813%29_gesamt.jpg/960px-Kirche_Mdf_2012-3-22_ama_fec_%2813%29_gesamt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_Mdf_2012-3-22_ama_fec_(13)_gesamt.jpg",
+    "artist": "Angela M. Arnold (44 penguins)",
+    "license": "CC BY-SA 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0"
    }
   }
  }
