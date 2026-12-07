@@ -120,7 +120,8 @@ in it), architects, clients, and whether the sight lay in East or West Berlin
 neither fits, e.g. Fort Hahneberg inside the GDR's border zone in Staaken).
 Every sight needs a row there; an empty cell keeps the fetched value, "-"
 clears it. It shares the cache (and the patience with rate limits) of the
-entries.
+entries; Wikidata items are taken one by one from earlier cached answers, so
+new sights fetch only their own items even though they shift the batches.
 
 ```bash
 pip install mwparserfromhell

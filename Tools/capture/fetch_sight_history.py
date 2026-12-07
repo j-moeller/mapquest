@@ -91,9 +91,28 @@ def wikitexts(host: str, titles: list[str]) -> dict:
     return result
 
 
+def cached_entities(props: str) -> dict:
+    """Items already in the cache, from earlier answers of any batch: a new sight shifts
+    the batches, and without this every item would be fetched again (Wikidata is often
+    slow to answer shared networks). The newest answer wins."""
+    found = {}
+    if not wiki.CACHE:
+        return found
+    for path in sorted(wiki.CACHE.glob("*.json"), key=lambda p: p.stat().st_mtime):
+        text = path.read_text(encoding="utf-8")
+        if '"entities"' not in text:
+            continue
+        for qid, entity in (json.loads(text).get("entities") or {}).items():
+            if isinstance(entity, dict) and props in entity:
+                found[qid] = entity
+    return found
+
+
 def entities(ids: list[str], props: str) -> dict:
-    result = {}
-    for batch in batches(sorted(set(ids))):
+    wanted = sorted(set(ids))
+    known = cached_entities(props)
+    result = {qid: known[qid] for qid in wanted if qid in known}
+    for batch in batches([qid for qid in wanted if qid not in known]):
         data = wiki.api("www.wikidata.org", action="wbgetentities", ids="|".join(batch), props=props, languages="en|de")
         result.update(data.get("entities", {}))
     return result
