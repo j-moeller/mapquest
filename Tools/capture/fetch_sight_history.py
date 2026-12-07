@@ -34,10 +34,14 @@ Usage: pip install mwparserfromhell
 """
 import argparse
 import csv
+import hashlib
 import json
 import pathlib
 import re
 import sys
+import time
+import urllib.error
+import urllib.request
 
 import mwparserfromhell
 
@@ -111,6 +115,39 @@ def cached_entities(props: str) -> dict:
 # --cached-wikidata: only items already in the cache (when Wikidata does not answer);
 # the others keep the hand-checked facts and what the articles' infoboxes say.
 CACHED_WIKIDATA_ONLY = False
+# --wikidata-pages: items not in the cache one by one from their data pages
+# (Special:EntityData), which often answer while the API refuses a shared network.
+WIKIDATA_PAGES = False
+
+
+def entity_page(qid: str) -> dict:
+    """One item from its data page, trimmed to its claims and English and German labels
+    and cached in the API's shape (so cached_entities finds it for either)."""
+    url = f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json"
+    cached = wiki.CACHE / (hashlib.sha1(url.encode()).hexdigest() + ".json") if wiki.CACHE else None
+    if cached and cached.exists():
+        return json.loads(cached.read_text(encoding="utf-8"))["entities"][qid]
+    for attempt in range(10):
+        time.sleep(1.5)
+        request = urllib.request.Request(url, headers={"User-Agent": wiki.USER_AGENT})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                data = json.loads(response.read())
+            break
+        except urllib.error.HTTPError as error:
+            if error.code in (429, 503) and attempt < 9:
+                wait = int(error.headers.get("Retry-After") or 0) or 15 * (attempt + 1)
+                print(f"  {error.code}, waiting {wait} s", file=sys.stderr, flush=True)
+                time.sleep(wait)
+                continue
+            raise
+    # A merged item answers with the one it was merged into: kept under the asked id.
+    entity = next(iter(data["entities"].values()))
+    trimmed = {"id": qid, "claims": entity.get("claims", {}),
+               "labels": {lang: label for lang, label in entity.get("labels", {}).items() if lang in ("en", "de")}}
+    if cached:
+        cached.write_text(json.dumps({"entities": {qid: trimmed}}), encoding="utf-8")
+    return trimmed
 
 
 def entities(ids: list[str], props: str) -> dict:
@@ -120,6 +157,12 @@ def entities(ids: list[str], props: str) -> dict:
     if CACHED_WIKIDATA_ONLY:
         if len(result) < len(wanted):
             print(f"  {len(wanted) - len(result)} Wikidata items not in the cache, left out (--cached-wikidata)", file=sys.stderr)
+        return result
+    if WIKIDATA_PAGES:
+        missing = [qid for qid in wanted if qid not in known]
+        if missing:
+            print(f"  {len(missing)} Wikidata items from their data pages (--wikidata-pages)", file=sys.stderr, flush=True)
+        result.update({qid: entity_page(qid) for qid in missing})
         return result
     for batch in batches([qid for qid in wanted if qid not in known]):
         data = wiki.api("www.wikidata.org", action="wbgetentities", ids="|".join(batch), props=props, languages="en|de")
@@ -341,11 +384,14 @@ def main():
                         help="German phrases of the facts (field;en;de)")
     parser.add_argument("--cached-wikidata", action="store_true",
                         help="use only Wikidata items already in the cache (when Wikidata is not answering)")
+    parser.add_argument("--wikidata-pages", action="store_true",
+                        help="fetch Wikidata items not in the cache one by one from their data pages (when the API refuses)")
     args = parser.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
     wiki.CACHE = args.cache
-    global CACHED_WIKIDATA_ONLY
+    global CACHED_WIKIDATA_ONLY, WIKIDATA_PAGES
     CACHED_WIKIDATA_ONLY = args.cached_wikidata
+    WIKIDATA_PAGES = args.wikidata_pages
     sights = json.loads(args.sights.read_text(encoding="utf-8"))["sights"]
     entries = json.loads(args.info.read_text(encoding="utf-8"))["entries"]
     facts = read_facts(args.facts)

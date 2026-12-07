@@ -124,7 +124,10 @@ entries; Wikidata items are taken one by one from earlier cached answers, so
 new sights fetch only their own items even though they shift the batches.
 When Wikidata does not answer for hours, `--cached-wikidata` builds from the
 items already in the cache and leaves the others to the hand-checked facts and
-the infoboxes; run it again without the flag once Wikidata answers.
+the infoboxes; run it again without the flag once Wikidata answers. When the
+API keeps refusing (HTTP 429) while the items' data pages still answer,
+`--wikidata-pages` fetches the missing items one by one from
+`Special:EntityData` instead, cached like the API's answers.
 
 ```bash
 pip install mwparserfromhell
