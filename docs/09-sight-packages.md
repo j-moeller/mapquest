@@ -346,8 +346,8 @@ copies the bundles into the app (`App/MapQuest/Resources/Packages`, unless
 
 | Package | Includes | Sights | Achievements | Other |
 |---|---|---|---|---|
-| `mapquest.berlin` – Berlin | the three below | 153 | 72 | Berlin's chronicle |
-| `mapquest.berlin.churches` – Berlin churches | | 13 | 1 ("Bells of Berlin") | chronicle |
+| `mapquest.berlin` – Berlin | the three below | 177 | 75 | Berlin's chronicle |
+| `mapquest.berlin.churches` – Berlin churches | | 54 | 3 ("Bells of Berlin", "Village Churches", "Schinkel's Suburban Churches") | chronicle |
 | `mapquest.berlin.remembrance` – Berlin remembers | | 18 places of remembrance | | 5 chapters, 2 walks |
 | `mapquest.berlin.transit` – Berlin U-Bahn and S-Bahn | | | 29 (lines, stations) | 343 stations, 25 lines |
 | `mapquest.braunschweig` – Braunschweig | the two below | 40 | 32 | Braunschweig's chronicle |

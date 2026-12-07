@@ -247,11 +247,11 @@ final class SightPackageTests: XCTestCase {
             "mapquest.braunschweig", "mapquest.braunschweig.churches", "mapquest.braunschweig.remembrance",
             "mapquest.peine", "mapquest.peine.churches", "mapquest.peine.duttenstedt", "mapquest.peine.remembrance",
         ])
-        XCTAssertEqual(library.catalog.count, 184 + 55 + 57)
+        XCTAssertEqual(library.catalog.count, 249 + 55 + 57)
         XCTAssertEqual(library.regions.map(\.id), ["berlin", "braunschweig", "peine"])
         XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "braunschweig" }.count, 55)
         XCTAssertEqual(library.catalog.sights.filter { library.regionOfSight[$0.id] == "peine" }.count, 57)
-        XCTAssertEqual(library.achievements.entries.count, 102 + 33 + 28)
+        XCTAssertEqual(library.achievements.entries.count, 107 + 33 + 28)
         XCTAssertEqual(library.achievements.skipped, [])
         for package in library.packages {
             XCTAssertFalse(package.title(.de).isEmpty, package.id)
@@ -262,9 +262,9 @@ final class SightPackageTests: XCTestCase {
         XCTAssertTrue(berlin.contains(GeoCoordinate(latitude: 52.5163, longitude: 13.3777)))
         XCTAssertFalse(berlin.contains(GeoCoordinate(latitude: 52.2647, longitude: 10.5238)))
         // The city package counts everything it includes; the churches package only churches.
-        XCTAssertEqual(library.scope(of: "mapquest.berlin.churches").count, 13)
+        XCTAssertEqual(library.scope(of: "mapquest.berlin.churches").count, 54)
         XCTAssertTrue(library.scope(of: "mapquest.berlin").isSuperset(of: library.scope(of: "mapquest.berlin.churches")))
-        XCTAssertEqual(library.achievements["all-sights"]?.target, 166, "every Berlin sight but the 18 places of remembrance")
+        XCTAssertEqual(library.achievements["all-sights"]?.target, 231, "every Berlin sight but the 18 places of remembrance")
         XCTAssertEqual(library.achievements["bs-all-sights"]?.target, 51)
         XCTAssertTrue(Set(library.achievements["churches"]?.members ?? []).isSubset(of: library.scope(of: "mapquest.berlin.churches")))
     }
@@ -274,8 +274,8 @@ final class SightPackageTests: XCTestCase {
         let churches = try SightPackageFile.decode(Data(contentsOf: parts.appendingPathComponent("mapquest.berlin.churches.sights.json")))
         let library = SightLibrary(packages: churches)
         XCTAssertEqual(library.issues, [])
-        XCTAssertEqual(library.catalog.count, 13)
-        XCTAssertEqual(library.achievements["churches"]?.members.count, 13)
+        XCTAssertEqual(library.catalog.count, 54)
+        XCTAssertEqual(library.achievements["churches"]?.members.count, 54)
         XCTAssertEqual(library.histories(.en)["marienkirche"]?.context?.era.id, "margraviate", "with its chronicle")
         XCTAssertEqual(library.infos(.de)["berliner-dom"]?.language, "de")
 
@@ -292,14 +292,14 @@ final class SightPackageTests: XCTestCase {
             if case .missingInclude(let id) = issue.kind { return id }
             return nil
         }), ["mapquest.berlin.churches", "mapquest.berlin.remembrance", "mapquest.berlin.transit"])
-        XCTAssertEqual(alone.catalog.count, 153)
+        XCTAssertEqual(alone.catalog.count, 177)
     }
 
     func testThirdPartyPackageOverlapsBerlin() throws {
         let file = TestPackages.directory.appendingPathComponent("examples/example.berlin.fountain-walk.sights.json")
         let example = try SightPackageFile.decode(Data(contentsOf: file))
         let library = SightLibrary(packages: try TestPackages.packages("berlin") + example)
-        XCTAssertEqual(library.catalog.count, 184, "the fountains are Berlin's")
+        XCTAssertEqual(library.catalog.count, 249, "the fountains are Berlin's")
         XCTAssertEqual(library.aliases, ["example.neptune": "neptunbrunnen", "example.spindler": "spindlerbrunnen",
                                          "example.friendship": "brunnen-voelkerfreundschaft"])
         XCTAssertEqual(Set(library.achievements["example.fountain-walk"]?.members ?? []),

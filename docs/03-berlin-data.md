@@ -109,8 +109,8 @@ so a re-run only fetches what is new.
 python3 Tools/capture/fetch_sight_info.py Packages/sources/berlin/berlin-sights.json Packages/sources/berlin/berlin-sight-info.json --cache build-sights/wiki --aliases Tools/capture/berlin_sights.csv --overrides Tools/capture/berlin_sight_articles.csv --german Packages/sources/berlin/berlin-sight-info-de.json
 ```
 
-Their historical facts (`berlin-sight-history.json`: all 184 dated, about 135
-with architects, about 145 with a client, 107 with a history section) are built by
+Their historical facts (`berlin-sight-history.json`: all 249 dated, about 175
+with architects, about 185 with a client, 167 with a history section) are built by
 `Tools/capture/fetch_sight_history.py` from the same articles and their
 Wikidata items (docs/02, "Capture"), with the hand-checked table
 `Tools/capture/berlin_sight_history.csv` taking precedence: the year a
@@ -122,6 +122,9 @@ Every sight needs a row there; an empty cell keeps the fetched value, "-"
 clears it. It shares the cache (and the patience with rate limits) of the
 entries; Wikidata items are taken one by one from earlier cached answers, so
 new sights fetch only their own items even though they shift the batches.
+When Wikidata does not answer for hours, `--cached-wikidata` builds from the
+items already in the cache and leaves the others to the hand-checked facts and
+the infoboxes; run it again without the flag once Wikidata answers.
 
 ```bash
 pip install mwparserfromhell

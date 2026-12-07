@@ -108,10 +108,19 @@ def cached_entities(props: str) -> dict:
     return found
 
 
+# --cached-wikidata: only items already in the cache (when Wikidata does not answer);
+# the others keep the hand-checked facts and what the articles' infoboxes say.
+CACHED_WIKIDATA_ONLY = False
+
+
 def entities(ids: list[str], props: str) -> dict:
     wanted = sorted(set(ids))
     known = cached_entities(props)
     result = {qid: known[qid] for qid in wanted if qid in known}
+    if CACHED_WIKIDATA_ONLY:
+        if len(result) < len(wanted):
+            print(f"  {len(wanted) - len(result)} Wikidata items not in the cache, left out (--cached-wikidata)", file=sys.stderr)
+        return result
     for batch in batches([qid for qid in wanted if qid not in known]):
         data = wiki.api("www.wikidata.org", action="wbgetentities", ids="|".join(batch), props=props, languages="en|de")
         result.update(data.get("entities", {}))
@@ -330,9 +339,13 @@ def main():
     parser.add_argument("--translations", type=pathlib.Path,
                         default=pathlib.Path(__file__).resolve().parent / "berlin_sight_history_de.csv",
                         help="German phrases of the facts (field;en;de)")
+    parser.add_argument("--cached-wikidata", action="store_true",
+                        help="use only Wikidata items already in the cache (when Wikidata is not answering)")
     args = parser.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
     wiki.CACHE = args.cache
+    global CACHED_WIKIDATA_ONLY
+    CACHED_WIKIDATA_ONLY = args.cached_wikidata
     sights = json.loads(args.sights.read_text(encoding="utf-8"))["sights"]
     entries = json.loads(args.info.read_text(encoding="utf-8"))["entries"]
     facts = read_facts(args.facts)

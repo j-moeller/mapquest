@@ -34,7 +34,7 @@ final class CaptureTests: XCTestCase {
 
     func testBundledBerlinSights() throws {
         let catalog = try Self.berlinSights()
-        XCTAssertEqual(catalog.count, 184)
+        XCTAssertEqual(catalog.count, 249)
         let berlin = try GeoJSON.playArea(named: "Berlin", from: Data(contentsOf: BraunschweigDataTests.root.appendingPathComponent("Berlin/berlin-boundary.geojson")))
         let districts = try GeoJSON.polygonFeatures(from: Data(contentsOf: BraunschweigDataTests.root.appendingPathComponent("Berlin/berlin-districts.geojson")))
             .map { PlayArea(name: $0.properties["name"] ?? "", polygons: $0.polygons) }
@@ -608,11 +608,15 @@ final class AchievementTests: XCTestCase {
         }
         XCTAssertEqual(book.entries.filter { $0.achievement.group == .districts }.count, 12)
 
-        XCTAssertEqual(try members("architect-schinkel"), ["altes-museum", "konzerthaus", "kreuzbergdenkmal", "schloss-glienicke", "schloss-tegel", "alte-nazarethkirche"],
-                       "not the Neue Wache: a place of remembrance")
+        XCTAssertEqual(try members("architect-schinkel"), ["altes-museum", "konzerthaus", "kreuzbergdenkmal", "schloss-glienicke", "schloss-tegel", "alte-nazarethkirche",
+                                                         "friedrichswerdersche-kirche", "elisabethkirche", "johanniskirche-moabit", "paulskirche-gesundbrunnen", "luisenkirche"],
+                       "not the Neue Wache: a place of remembrance; the Luisenkirche for its tower")
         XCTAssertEqual(try members("fountains").count, 7)
-        XCTAssertEqual(try members("markets"), ["hackescher-markt", "markthalle-neun", "arminiusmarkthalle", "ackerhalle", "winterfeldtplatz", "gendarmenmarkt"])
-        XCTAssertEqual(try members("churches").count, 13)
+        XCTAssertEqual(try members("markets"), ["hackescher-markt", "markthalle-neun", "arminiusmarkthalle", "ackerhalle", "winterfeldtplatz", "gendarmenmarkt", "dong-xuan-center"])
+        XCTAssertEqual(try members("churches").count, 54)
+        XCTAssertEqual(try members("village-churches").count, 23)
+        XCTAssertTrue(try members("village-churches").isSubset(of: members("churches")), "village churches are churches")
+        XCTAssertEqual(try members("volksparks").count, 11)
         XCTAssertEqual(try members("club-culture"), ["claerchens-ballhaus", "so36", "tresor", "kitkatclub", "club-der-visionaere", "berghain", "kater-club"])
         XCTAssertTrue(try members("game-day").isSuperset(of: ["olympiastadion", "alte-foersterei", "uber-arena", "velodrom", "max-schmeling-halle"]))
         XCTAssertTrue(try members("stages").isSuperset(of: ["tempodrom", "columbiahalle", "parkbuehne-wuhlheide"]), "concert venues are culture")
@@ -624,11 +628,15 @@ final class AchievementTests: XCTestCase {
         XCTAssertEqual(try members("architect-blankenstein"), ["nikolaikirche", "markthalle-neun", "arminiusmarkthalle", "ackerhalle"],
                        "names match without their notes (towers, 1878)")
         XCTAssertTrue(try members("old-fritz").isSuperset(of: ["staatsoper", "hedwigs-kathedrale", "franzoesischer-dom"]))
-        XCTAssertEqual(try members("era-margraviate"), ["dicke-marie", "kolk", "nikolaikirche", "marienkirche", "nikolaikirche-spandau"],
-                       "with the oak from the Slavic era")
+        XCTAssertTrue(try members("era-margraviate").isSuperset(of: ["dicke-marie", "kolk", "nikolaikirche", "marienkirche", "nikolaikirche-spandau",
+                                                                  "dorfkirche-marienfelde", "stralauer-spitze", "rummelsburger-bucht"]),
+                      "with the oak from the Slavic era, the village churches and Stralau (bought in 1358)")
+        XCTAssertFalse(try members("era-margraviate").contains("dorfkirche-stralau"), "built from 1459, under the electors")
+        XCTAssertFalse(try members("era-margraviate").contains("dorfkirche-schoeneberg"), "rebuilt in 1764")
         XCTAssertTrue(try members("era-east").contains("fernsehturm"))
         XCTAssertTrue(try members("era-west").contains("philharmonie"))
-        XCTAssertEqual(try members("district-spandau"), ["kolk", "zitadelle", "nikolaikirche-spandau", "rathaus-spandau", "fort-hahneberg", "flugplatz-gatow"])
+        XCTAssertEqual(try members("district-spandau"), ["kolk", "zitadelle", "nikolaikirche-spandau", "rathaus-spandau", "fort-hahneberg", "flugplatz-gatow",
+                                                         "dorfkirche-gatow", "dorfkirche-staaken"])
         for (district, minimum) in [("reinickendorf", 7), ("lichtenberg", 5), ("treptow-koepenick", 11), ("marzahn-hellersdorf", 5), ("pankow", 15)] {
             XCTAssertGreaterThanOrEqual(try members("district-\(district)").count, minimum, district)
         }

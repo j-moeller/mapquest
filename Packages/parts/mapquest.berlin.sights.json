@@ -2,14 +2,14 @@
  "format": "mapquest-sights",
  "formatVersion": 1,
  "id": "mapquest.berlin",
- "version": "2026.12.05",
+ "version": "2026.12.07",
  "title": {
   "en": "Berlin",
   "de": "Berlin"
  },
  "summary": {
-  "en": "184 sights in all of Berlin's districts with their entries and history – who built them and who ruled then – achievements, Berlin's places of remembrance and its U-Bahn and S-Bahn.",
-  "de": "184 Sehenswürdigkeiten in allen Berliner Bezirken mit Einträgen und Geschichte – wer sie erbaute und wer damals regierte –, Erfolgen, Berlins Gedenkorten und seiner U- und S-Bahn."
+  "en": "249 sights in all of Berlin's districts with their entries and history – who built them and who ruled then – achievements, Berlin's places of remembrance and its U-Bahn and S-Bahn.",
+  "de": "249 Sehenswürdigkeiten in allen Berliner Bezirken mit Einträgen und Geschichte – wer sie erbaute und wer damals regierte –, Erfolgen, Berlins Gedenkorten und seiner U- und S-Bahn."
  },
  "publisher": "MapQuest",
  "license": "Texts: Wikipedia (CC BY-SA 4.0); photos: Wikimedia Commons (licence per photo); facts: Wikidata (CC0), hand-checked; positions: OpenStreetMap (ODbL 1.0); achievements, chronicles and remembrance texts: MapQuest",
@@ -1136,7 +1136,7 @@
      "title": "Pergamon Museum",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Pergamon_Museum",
-     "text": "The Pergamon Museum is a listed building on the Museum Island in the historic centre of Berlin, Germany. It was built from 1910 to 1930 by order of Emperor Wilhelm II and according to plans by Alfred Messel and Ludwig Hoffmann in Stripped Classicism style. As part of the Museum Island complex, the Pergamon Museum was added to the UNESCO World Heritage List in 1999 because of its architecture and testimony to the evolution of museums as architectural and social phenomena.\n\nPrior to its closing in 2023, the Pergamon Museum was home to the Antikensammlung, including the famous Pergamon Altar, the Vorderasiatisches Museum and the Museum für Islamische Kunst.\n\nIn October 2023, the museum was completely closed for visitors, and is expected to remain mostly closed for 14 to 20 years – until 2037 to 2043 – for the execution of comprehensive renovation works. Its North Wing is expected to reopen in 2027.",
+     "text": "The Pergamon Museum is a listed building on the Museum Island in the historic centre of Berlin, Germany. It was built from 1910 to 1930 by order of Emperor Wilhelm II and according to plans by Alfred Messel and Ludwig Hoffmann in Stripped Classicism style. As part of the Museum Island complex, the Pergamon Museum was added to the UNESCO World Heritage List in 1999 because of its architecture and testimony to the evolution of museums as architectural and social phenomena.\n\nPrior to its closing in 2023, the Pergamon Museum was home to the Antikensammlung, including the Pergamon Altar, the Vorderasiatisches Museum and the Museum für Islamische Kunst.\n\nSince October 2023, the museum has been closed for renovations. The North Wing is expected to reopen in 2027.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pergamonmuseum_Front.jpg/960px-Pergamonmuseum_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Pergamonmuseum_Front.jpg",
@@ -1589,7 +1589,7 @@
      "title": "Red Town Hall",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Red_Town_Hall",
-     "text": "The Red Town Hall is the town hall of Berlin, Germany, located in the Mitte district on Rathausstraße near Alexanderplatz. It is the seat to the Governing Mayor of Berlin and the government (the Senate of Berlin) of the state of the city.",
+     "text": "The Red Town Hall is a municipal building in Berlin, in eastern Germany, standing on Rathausstraße, near Alexanderplatz. It accommodates the office of the Governing Mayor of Berlin and the Senate of Berlin.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rotes_Rathaus_in_Berlin-Mitte.jpg/960px-Rotes_Rathaus_in_Berlin-Mitte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Rotes_Rathaus_in_Berlin-Mitte.jpg",
@@ -1629,7 +1629,7 @@
       "commissionedBy": [
        "City of Berlin"
       ],
-      "history": "The town hall was built between 1861 and 1869 in the style of the Northern Italy High Renaissance by Hermann Friedrich Waesemann. It was modelled on the Old Town Hall of Toruń, Poland, while the architecture of the tower is reminiscent of the cathedral tower of the Cathedral of Laon, France. It replaced several individual buildings dating from the Middle Ages and now occupies an entire city block.\n\nThe building was heavily damaged by Allied bombing in World War II and rebuilt to the original plans between 1951 and 1956. The Neues Stadthaus, which survived the bombing and had formerly been the head office of Berlin's municipal fire insurance Feuersozietät in Parochialstraße served as the temporary city hall for the post-war city government for all the sectors of Berlin until September 1948. Following that time, it housed only those of the Soviet sector. The reconstructed Red Town Hall, then located in the Soviet sector, served as the town hall of East Berlin, while the Rathaus Schöneberg was the town hall of West Berlin. \"Red Town Hall\" (Rotes Rathaus) was also used figuratively to designate the socialist government of East Berlin, the Magistrat. After German reunification, the administration of reunified Berlin officially moved into the building on 1 October 1991."
+      "history": "The first town hall in Berlin was a medieval structure in the Molkenmarkt. It was replaced by a second town hall on the corner of Spandauer Straße and Königstraße (now Rathausstraße) in around 1270. It was rebuilt following fires in 1380, 1484, and 1581. The foundation stone for a third town hall was laid on 23 April 1692. It consisted of a two-storey courtroom with a stepped gable and a clock tower. However, by the mid-19th century it was in a dilapidated condition.\n\nIn 1859, the city council led by the mayor, Heinrich Wilhelm Krausnick, decided to commission a new building. The site they selected was immediately behind the old building which was retained until construction was complete. Construction of the new building started in 1860. It was designed by Hermann Friedrich Waesemann in the Renaissance Revival style, built in red clinker bricks and was completed in 1869. The design involved a symmetrical main frontage of 25 bays facing onto Rathausstraße, with the end bays slightly projected forward and the central five bays projected forward to form a five-stage tower. The first stage, which spanned three floors, featured a segmental-headed opening on the ground floor, a round-headed window niche flanked by two empty niches on the first floor, and five mullioned windows on the second floor. The second stage was arcaded with a series of openings supported by columns, the third and fourth stages both incorporated two mullioned windows, and the fifth stage featured a clock. The tower, which was 94 metres high, was surmounted by machicolations and a small spire. The wings were fenestrated by segmental-headed windows on the ground floor and by mullioned windows on the upper floors."
      },
      "de": {
       "built": "1861–1869",
@@ -1878,7 +1878,7 @@
      "title": "Gendarmenmarkt",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
-     "text": "The Gendarmenmarkt (German for 'Men-at-arms market') is a square in Berlin and the site of an architectural ensemble that includes the Berlin concert hall, along with the French and German Churches. In the centre of the square stands a monumental statue of poet Friedrich Schiller. The square was created by Johann Arnold Nering at the end of the seventeenth century as the Linden-Markt and reconstructed by Georg Christian Unger in 1773. The Gendarmenmarkt is named after a Prussian cuirassier regiment called the Gendarmen, which had stables at the square until 1773.\n\nDuring World War II, most of the buildings were badly damaged or destroyed. They have all been restored.",
+     "text": "The Gendarmenmarkt is a square in Berlin and the site of an architectural ensemble that includes the Berlin concert hall, along with the French and German Churches. In the centre of the square stands a monumental statue of poet Friedrich Schiller. The square was created by Johann Arnold Nering at the end of the seventeenth century as the Linden-Markt and reconstructed by Georg Christian Unger in 1773. The Gendarmenmarkt is named after a Prussian cuirassier regiment called the Gendarmen, which had stables at the square until 1773.\n\nDuring World War II, most of the buildings were badly damaged or destroyed. They have all been restored.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/150418_Konzerthaus_Berlin_Gendarmenmarkt.jpg/960px-150418_Konzerthaus_Berlin_Gendarmenmarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:150418_Konzerthaus_Berlin_Gendarmenmarkt.jpg",
@@ -2261,7 +2261,7 @@
      "title": "Humboldt-Universität zu Berlin",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/Humboldt-Universit%C3%A4t_zu_Berlin",
-     "text": "Die Humboldt-Universität zu Berlin, kurz HU Berlin, wurde 1809 vom preußischen König Friedrich Wilhelm III. als Universität zu Berlin gegründet und nahm im Jahr 1810 den Lehrbetrieb auf. Von 1828 bis 1945 trug sie zu Ehren ihres Gründers den Namen Friedrich-Wilhelms-Universität zu Berlin. 1949 wurde die größte und älteste Hochschule in Berlin nach den Universalgelehrten Wilhelm und Alexander von Humboldt benannt. Sie hat ihren Hauptsitz im Palais des Prinzen Heinrich an der Straße Unter den Linden Nr. 6 im Ortsteil Berlin-Mitte.\n\nDie HU Berlin gehört zu den 20 größten Hochschulen in Deutschland und den renommiertesten Universitäten weltweit. 2019 wurde sie im Rahmen der Exzellenzstrategie als Einrichtung der Berlin University Alliance (mit der Freien Universität Berlin, der Technischen Universität Berlin und der Charité) von Bund und Ländern in die zweite Förderlinie aufgenommen, nachdem sie bereits 2012 zur Exzellenzuniversität ernannt worden war.\n\nBis zum Jahr 2020 wurden insgesamt 56 Nobelpreisträger mit der Humboldt-Universität zu Berlin assoziiert. Darunter sind Absolventen der Universität sowie langjährige akademische Mitglieder der Fakultäten oder von mit der HU Berlin verbundenen Forschungsorganisationen."
+     "text": "Die Humboldt-Universität zu Berlin, kurz HU Berlin, wurde 1809 von König Friedrich Wilhelm III. von Preußen als Königliche Universität zu Berlin gegründet und nahm im Jahr 1810 den Lehrbetrieb auf. Ab 1828 trug sie zu Ehren ihres Gründers den Namen Königliche Friedrich-Wilhelms-Universität zu Berlin und ab 1918 Friedrich-Wilhelms-Universität zu Berlin. 1949 wurde die größte und älteste Hochschule in Berlin nach den Universalgelehrten Wilhelm und Alexander von Humboldt benannt. Sie hat ihren Hauptsitz im Palais des Prinzen Heinrich an der Straße Unter den Linden Nr. 6 im Ortsteil Berlin-Mitte.\n\nDie HU Berlin gehört zu den 20 größten Hochschulen in Deutschland und den renommiertesten Universitäten weltweit. 2019 wurde sie im Rahmen der Exzellenzstrategie als Einrichtung der Berlin University Alliance (mit der Freien Universität Berlin, der Technischen Universität Berlin und der Charité) von Bund und Ländern in die zweite Förderlinie aufgenommen, nachdem sie bereits 2012 zur Exzellenzuniversität ernannt worden war.\n\nBis zum Jahr 2020 wurden insgesamt 56 Nobelpreisträger mit der Humboldt-Universität zu Berlin assoziiert. Darunter sind Absolventen der Universität sowie langjährige akademische Mitglieder der Fakultäten oder von mit der HU Berlin verbundenen Forschungsorganisationen."
     }
    },
    "facts": {
@@ -2299,7 +2299,7 @@
        "Friedrich II. (Palais)",
        "Friedrich Wilhelm III. (Universität)"
       ],
-      "history": "Die Universität wurde am 16. August 1809 auf Initiative des liberalen preußischen Bildungspolitikers Wilhelm von Humboldt durch König Friedrich Wilhelm III. im Zuge der preußischen Reformen gegründet und nahm am 15. Oktober 1810 als Universität zu Berlin (lateinisch: Alma Mater Berolinensis) ihren Betrieb auf. Eine offizielle Einweihung – damals in relativ schlichtem Rahmen – erfolgte erst am 26. April 1817. Von 1828 bis 1945 trug sie zu Ehren ihres Gründers den Namen Friedrich-Wilhelms-Universität zu Berlin. Die Gründung der Berliner Universität sollte die Friedrichs-Universität Halle ersetzen, deren Aufhebung Napoleon nach dem Sieg über Preußen im Jahr 1806 verfügt hatte. Wesentliche Impulse zur Universitätsgründung gingen von bedeutenden Wissenschaftlern dieser Zeit aus, vor allem von dem Philosophen Johann Gottlieb Fichte, der 1811/12 auch erster Rektor der Universität zu Berlin wurde, und dem Theologen Friedrich Schleiermacher.\n\nUnter dem Eindruck der Reformideen Schleiermachers entwickelte der Diplomat und Sprachwissenschaftler Wilhelm von Humboldt seine Universitätskonzeption (Humboldtsches Bildungsideal). Humboldt war seit Februar 1809 für ein Jahr Sektionschef für Kultus und Unterricht im Ministerium des Innern. Sein oberstes Ziel war es, ein neues Bildungssystem in Preußen einzuführen. Die Hauptsäulen seines Konzepts waren die enge Verbindung von Forschung und Lehre, freie Wissenschaft um ihrer selbst willen und Persönlichkeitsformung. Bereits am 16. August 1809 wurde die Stiftungsurkunde in Königsberg feierlich aufgesetzt."
+      "history": "Die Universität wurde am 16. August 1809 auf Initiative des liberalen preußischen Bildungspolitikers Wilhelm von Humboldt durch König Friedrich Wilhelm III. im Zuge der preußischen Reformen gegründet und nahm am 15. Oktober 1810 als Königliche Universität zu Berlin (lateinisch: Alma Mater Berolinensis) ihren Betrieb auf. Eine offizielle Einweihung – damals in relativ schlichtem Rahmen – erfolgte erst am 26. April 1817. Ab 1828 trug sie zu Ehren ihres Gründers den Namen Königliche Friedrich-Wilhelms-Universität zu Berlin und ab 1918 im nunmehrigen Freistaat Preußen den Namen Friedrich-Wilhelms-Universität zu Berlin. Die Gründung der Berliner Universität sollte die Friedrichs-Universität Halle ersetzen, deren Aufhebung Napoleon nach dem Sieg über Preußen im Jahr 1806 verfügt hatte. Wesentliche Impulse zur Universitätsgründung gingen von bedeutenden Wissenschaftlern dieser Zeit aus, vor allem von dem Philosophen Johann Gottlieb Fichte, der 1811/12 auch erster Rektor der Universität zu Berlin wurde, und dem Theologen Friedrich Schleiermacher.\n\nUnter dem Eindruck der Reformideen Schleiermachers entwickelte der Diplomat und Sprachwissenschaftler Wilhelm von Humboldt seine Universitätskonzeption (Humboldtsches Bildungsideal). Humboldt war seit Februar 1809 für ein Jahr Sektionschef für Kultus und Unterricht im Ministerium des Innern. Sein oberstes Ziel war es, ein neues Bildungssystem in Preußen einzuführen. Die Hauptsäulen seines Konzepts waren die enge Verbindung von Forschung und Lehre, freie Wissenschaft um ihrer selbst willen und Persönlichkeitsformung. Bereits am 16. August 1809 wurde die Stiftungsurkunde in Königsberg feierlich aufgesetzt."
      }
     }
    }
@@ -3088,7 +3088,7 @@
       "commissionedBy": [
        "Senat von West-Berlin"
       ],
-      "history": "Die ersten Konzerte der im Frühjahr 1882 gegründeten Berliner Philharmoniker fanden im Charlottenburger Gartenlokal Flora statt.\n\nDie Alte Philharmonie an der Bernburger Straße 22a/23 in Kreuzberg war die erste feste Heimstatt des Orchesters. Sie war 1876 von Gustav Knoblauch als Rollschuh­bahn für Ludovico Sacerdoti erbaut worden. Ab Sommer 1882 wurde sie als Spielstätte genutzt. 1888 wurde das Gebäude von Baurat Franz Heinrich Schwechten zu einem bestuhlten Konzertsaal ohne Tische umgebaut und in Philharmonie umbenannt. Der rechteckige Saal, dem „allerdings mit Stuck und Vergoldung etwas aufgeholfen war“, wurde wegen seiner hervorragenden Akustik gerühmt.\n\nUm 1898 wurden zusätzliche Räumlichkeiten benötigt. Die Eigentümer des Gebäudes, Ludovico Sacerdoti und Sally Landeker, ließen durch Ludwig Heim im dahinterliegenden Hofbereich den Oberlichtsaal und auf einem angrenzenden Grundstück (Köthener Straße 32) den Beethoven-Saal (eröffnet Januar 1899) errichten, um Ausweichflächen zu haben.\n\nIm Zweiten Weltkrieg wurde dieser Gebäudekomplex am 30. Januar 1944 bei einem alliierten Luftangriff zerstört. In den Nachkriegsjahren nutzten die Berliner Philharmoniker zunächst verschiedene Ausweichquartiere: Konzerte fanden zumeist im Titania-Palast in Steglitz statt, für Schallplattenaufnahmen wurde oft die Jesus-Christus-Kirche in Dahlem genutzt.\n\nDie Landespostdirektion Berlin brachte 1950 eine Zuschlagmarke heraus, mit der für den Wiederaufbau der Berliner Philharmonie geworben wurde. Jede verkaufte Briefmarke erbrachte eine Spende von fünf Pfennig für diesen Zweck."
+      "history": "Die ersten Konzerte der im Frühjahr 1882 gegründeten Berliner Philharmoniker fanden im Charlottenburger Gartenlokal Flora statt.\n\nDie Alte Philharmonie an der Bernburger Straße 22a/23 in Kreuzberg war die erste feste Heimstatt des Orchesters. Sie war 1876 von Gustav Knoblauch als Rollschuh­bahn für Ludovico Sacerdoti erbaut worden. Ab Sommer 1882 wurde sie als Spielstätte für Konzerte genutzt. 1888 wurde das Gebäude von Baurat Franz Heinrich Schwechten zu einem bestuhlten Konzertsaal ohne Tische umgebaut und in Philharmonie umbenannt. Der rechteckige Saal, dem „allerdings mit Stuck und Vergoldung etwas aufgeholfen war“, wurde wegen seiner hervorragenden Akustik gerühmt.\n\nUm 1898 wurden zusätzliche Räumlichkeiten benötigt. Die Eigentümer des Gebäudes, Ludovico Sacerdoti und Sally Landeker, ließen durch Ludwig Heim im dahinterliegenden Hofbereich den Oberlichtsaal und auf einem angrenzenden Grundstück (Köthener Straße 32) den Beethoven-Saal (eröffnet Januar 1899) errichten, um Ausweichflächen zu haben.\n\nIm Zweiten Weltkrieg wurde dieser Gebäudekomplex am 30. Januar 1944 bei einem alliierten Luftangriff zerstört. In den Nachkriegsjahren nutzten die Berliner Philharmoniker zunächst verschiedene Ausweichquartiere: Konzerte fanden zumeist im Titania-Palast in Steglitz statt, für Schallplattenaufnahmen wurde oft die Jesus-Christus-Kirche in Dahlem genutzt.\n\nDie Landespostdirektion Berlin brachte 1950 eine Zuschlagmarke heraus, mit der für den Wiederaufbau der Berliner Philharmonie geworben wurde. Jede verkaufte Briefmarke erbrachte eine Spende von fünf Pfennig für diesen Zweck."
      }
     }
    }
@@ -5060,7 +5060,7 @@
      "title": "Kaufhaus des Westens",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Kaufhaus_des_Westens",
-     "text": "The Kaufhaus des Westens (German for 'Department Store of the West'), abbreviated to KaDeWe, is a department store in Berlin, Germany. With over 60,000 square meters (650,000 sq ft) of retail space and more than 380,000 articles available, it is the second-largest department store in Europe after Harrods in London. It attracts 40,000 to 50,000 visitors every day.\n\nThe store is located on Tauentzienstraße, a major shopping street, between Wittenbergplatz and Breitscheidplatz, near the heart of former West Berlin. It is technically in the extreme northwest of the south Berlin neighborhood of Schöneberg.",
+     "text": "The Kaufhaus des Westens (German for 'Department Store of the West'), abbreviated to KaDeWe, is a department store in Berlin, Germany. With over 60,000 square meters (650,000 sq ft) of retail space and more than 380,000 articles available, it is the second-largest department store in Europe after Harrods in London. It attracts 40,000 to 50,000 visitors every day.\n\nThe store is located on Tauentzienstraße, a major shopping street, between Wittenbergplatz and Breitscheidplatz, near the heart of former West Berlin.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Berlin%2C_Schoeneberg%2C_Tauentzienstrasse_21-24%2C_KaDeWe.jpg/960px-Berlin%2C_Schoeneberg%2C_Tauentzienstrasse_21-24%2C_KaDeWe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Schoeneberg,_Tauentzienstrasse_21-24,_KaDeWe.jpg",
@@ -5286,7 +5286,7 @@
      "title": "Teufelsberg",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Teufelsberg",
-     "text": "Teufelsberg is a non-natural hill in Berlin, Germany, in the Grunewald locality of former West Berlin. It rises about 80 metres (260 ft) above the surrounding Teltow plateau and 120.1 metres (394 ft) above the sea level, in the north of Berlin's Grunewald Forest. It was named after the Teufelssee (Devil's Lake) in its southerly vicinity. The hill is made of debris and rubble, and covers an unfinished Nazi military-technical college (Wehrtechnische Fakultät). During the Cold War, there was a U.S. listening station on the hill, Field Station Berlin. The site of the former field station is now fenced off and is currently being managed by an organisation which charges 12 euros for public access.",
+     "text": "Teufelsberg is a non-natural hill in Berlin, Germany, in the Grunewald locality of former West Berlin. It rises about 80 metres (260 ft) above the surrounding Teltow plateau and 120.1 metres (394 ft) above the sea level, in the north of Berlin's Grunewald Forest. It was named after the Teufelssee (Devil's Lake) in its southerly vicinity. The hill is made of debris and rubble, and covers an unfinished Nazi military-technical college (Wehrtechnische Fakultät). During the Cold War, there was a U.S. and British listening station on the hill, Field Station Berlin. The site of the former field station is now fenced off and is currently being managed by an organisation which charges 12 euros for public access.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Teufelsberg_ehem_Radaranlage.jpg/960px-Teufelsberg_ehem_Radaranlage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Teufelsberg_ehem_Radaranlage.jpg",
@@ -6499,10 +6499,10 @@
    "wikidata": "Q695194",
    "entry": {
     "en": {
-     "title": "Rathaus Schöneberg",
+     "title": "Schöneberg Town Hall",
      "language": "en",
-     "url": "https://en.wikipedia.org/wiki/Rathaus_Sch%C3%B6neberg",
-     "text": "Rathaus Schöneberg is the city hall for the borough of Tempelhof-Schöneberg in Berlin, Germany. From 1949 until 1990 it served as the seat of the state senate of West Berlin and from 1949 until 1991 as the seat of the Governing Mayor.",
+     "url": "https://en.wikipedia.org/wiki/Sch%C3%B6neberg_Town_Hall",
+     "text": "Schöneberg Town Hall (German: Rathaus Schöneberg) is a municipal building in Tempelhof-Schöneberg, Berlin, in eastern Germany, standing on John-F.-Kennedy-Platz. It accommodated the office of the Governing Mayor of Berlin and the Berlin House of Representatives during the division of Germany and is now the town hall for the borough of Tempelhof-Schöneberg.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berlin_schoeneberg_belziger_26.10.2012_11-53-22_ShiftN.jpg/960px-Berlin_schoeneberg_belziger_26.10.2012_11-53-22_ShiftN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Berlin_schoeneberg_belziger_26.10.2012_11-53-22_ShiftN.jpg",
@@ -6543,7 +6543,7 @@
       "commissionedBy": [
        "City of Schöneberg"
       ],
-      "history": "The sandstone building was constructed between 1911 and 1914, when it replaced the old town hall of Schöneberg, at that time an independent city (Stadtkreis) not yet incorporated into Greater Berlin, which took place in 1920. The Nazi authorities had a series of war murals by Franz Eichhorst added to the interior in 1938. In World War II the building was severely damaged by Allied bombing and during the final Battle of Berlin.\n\nAfter the war the undestroyed Neues Stadthaus, former head office of Berlin's municipal fire insurance Feuersozietät, on Parochialstraße in Mitte, served as intermittent city hall, replacing the ruined Rotes Rathaus (Red City Hall, also in East Berlin), the traditional seat of the Berlin government. With the division of Berlin's city government and administration in September 1948 the Neues Stadthaus was in the Communist Ostsektor (eastern sector) and became off limits to West Berlin. As a \"temporary\" measure the barely repaired Rathaus Schöneberg on Rudolph-Wilde-Platz became the city hall for West Berlin. In 1950 the Freedom Bell (Freiheitsglocke), a gift by the United States, was installed in the rebuilt tower."
+      "history": "In the mid-19th century, the town council of Schöneberg met in the home of the mayor at the time. This arrangement continued until 1874, when the council established a municipal office on Bahnstraße (now Richard-von-Weizsäcker-Platz). In the late 19th century, the council commissioned a more substantial building on an adjacent site. It was designed by Friedrich Schulze in the Renaissance Revival style, built in red brick and was completed in 1892. It was a four-storey building with two gabled projections and a lantern.\n\nIn the early 20th century, after finding the old town hall cramped, the council led by the mayor, Alexander Dominicus, decided to commission a larger building. The site they selected had been occupied by a private house known as the \"Rosenkessel'sche Grundstück\" (Rosenkessel Property). The square in front of the proposed building was named Rudolph-Wilde-Platz to commemorate the life of the former mayor, Rudolph Wilde. The foundation stone for the new building was laid on 26 May 1911. It was designed by Peter Jürgensen and Jürgen Bachmann in the Baroque Revival style, built in sandstone and was completed in 1914."
      },
      "de": {
       "built": "1911–1914",
@@ -7227,7 +7227,7 @@
      "title": "Müggelturm",
      "language": "de",
      "url": "https://de.wikipedia.org/wiki/M%C3%BCggelturm",
-     "text": "Der Müggelturm ist ein bekanntes Ausflugsziel im Südosten Berlins im Ortsteil Köpenick. Der Aussichtsturm steht südlich des Müggelsees in den Müggelbergen auf dem Kleinen Müggelberg in einer Höhe von 88,3 m ü. NHN. Wenn vom Müggelturm gesprochen wird, ist meistens der 1961 als Ersatz für den 1958 abgebrannten hölzernen Vorgängerbau errichtete Turm gemeint. Allerdings sprach man schon mindestens seit 1904 von dem „als Aussichtsturm bekannte[n] Müggelturm“.",
+     "text": "Der Müggelturm ist ein bekanntes Ausflugsziel im Südosten Berlins im Ortsteil Köpenick. Der Aussichtsturm steht südlich des Müggelsees in den Müggelbergen auf dem Kleinen Müggelberg in einer Höhe von 88,3 m ü. NHN. Wenn vom Müggelturm gesprochen wird, ist meistens der 1961 als Ersatz für den 1958 abgebrannten hölzernen Vorgängerbau errichtete Turm gemeint. Allerdings hieß es bereits 1904 „als Aussichtsturm bekannte[r] Müggelturm“.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Berlin_M%C3%BCggelturm_5.jpg/960px-Berlin_M%C3%BCggelturm_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Berlin_M%C3%BCggelturm_5.jpg",
@@ -8759,7 +8759,7 @@
       "commissionedBy": [
        "Prussian state"
       ],
-      "history": "The House of Representatives was established by the new constitution of West Berlin in 1951. It replaced the former city legislature called Stadtverordnetenversammlung (city deputies assembly), established by the Prussian Reforms in 1808 and re-established by Allied-initiated state elections of 1946.\n\nBetween 1951 and 1990 the House of Representatives was a parliament of restricted autonomy, since the Allied Control Council required that all its legislation and its elections, such as those of mayors and the senators (then still elected and not yet appointed by the mayor), be subject to Western Allied confirmation or rejection. After reunification the House of Representatives continued to be the parliament of united Berlin."
+      "history": "The House of Representatives was established by the new constitution of West Berlin in 1951. It replaced the former city legislature called Stadtverordnetenversammlung (city deputies assembly), established by the Prussian Reforms in 1808 and re-established by Allied-initiated state elections of 1946.\n\nBetween 1951 and 1990 the House of Representatives was a parliament of restricted autonomy, as all mayors and senators had to be approved by the Allied Kommandatura. (No mayor or senator was ever vetoed after 1951, though before the division of Berlin the Soviet Union vetoed the 1947 election of Ernst Reuter as mayor by the Stadtverordnetenversammlung.) During this time, the House of Representatives had two additional responsibilities: it elected West Berlin's non-voting delegates to the Bundestag on the day of West Germany's federal elections, and since the West German government technically had no power over the city, the House had to ratify all new federal laws before they could take effect.\n\nAfter reunification, the House of Representatives continued to be the parliament of united Berlin."
      },
      "de": {
       "built": "1892–1898",
@@ -8906,7 +8906,7 @@
       "commissionedBy": [
        "City of Charlottenburg"
       ],
-      "history": "Upon the death of Queen consort Sophia Charlotte of Hanover, the former village of Lietzow was renamed Charlottenburg and received town privileges by order of King Frederick I of Prussia on 5 April 1705. A first town hall was established in a court building near Charlottenburg Palace. The town's population consisted mainly of royal officials and initially the king also assumed the office of the mayor. As from the mid 19th century the population grew rapidly, the building became too small to house the municipal offices and in 1860 a new town hall was inaugurated eastwards on the road to the Prussian capital Berlin, the present-day Otto-Suhr-Allee.\n\nAround 1900, Charlottenburg had become an affluent city and its citizens expressed their confidence by holding an architectural competition to rebuild the town hall in a lavish Gründerzeit style with a 70 m long Wünschelburg sandstone façade and a spire of 88 m, exceeding the dome of Charlottenburg Palace (which allegedly caused trouble with Emperor Wilhelm II). Inaugurated on the town's 200-years-jubilee in 1905, it soon had to be enlarged by an eastern annex built in 1910 according to plans designed by Heinrich Seeling.\n\nUpon the city's incorporation according to the 1920 Greater Berlin Act, the building became the administrative seat of the Charlottenburg borough. Severely damaged during the bombing of Berlin in World War II by an RAF air raid in the night of 22 November 1943, it was gradually rebuilt by the West Berlin authorities until the 1960s. The town hall today houses several departments of the Charlottenburg-Wilmersdorf borough's administration and a community library."
+      "history": "Following the death of Queen consort Sophia Charlotte of Hanover, the former village of Lietzow was renamed Charlottenburg and received town privileges by order of King Frederick I of Prussia on 5 April 1705. The town's population consisted mainly of royal officials and initially the king also assumed the office of the mayor. The king offered an existing court building opposite the Charlottenburg Palace for use as the first town hall. It had been designed by Johann Friedrich Eosander in the neoclassical style, built in ashlar stone and had been completed in 1702. The design involved a symmetrical main frontage of 11 bays facing onto the street. The single-storey structure featured a square-headed doorway with voussoirs; a square lantern was added in 1707.\n\nIn the mid-19th century, following significant population growth, the council decided to acquire a more substantial building. The building they selected for use as the second town hall was on the northeastern side of what is now Otto-Suhr-Allee. The foundation stone for the building had been laid by King Frederick William II on 26 May 1791. It had been designed in the neoclassical style, built in ashlar stone and had probably been completed in around 1792. The design involved a symmetrical main frontage of 11 bays facing onto the street. The central bay featured a porch formed by a pair of Ionic order columns supporting an entablature on the ground floor, a French door flanked by statues on the first floor, and a coat of arms above. Following conversion for municipal use, it was officially opened on 5 December 1860.\n\nBy 1900, Charlottenburg had become an affluent city and its citizens decided to demolish the second town hall and to hold an architectural competition to build a more substantial town hall on the same site."
      },
      "de": {
       "built": "1899–1905",
@@ -8940,10 +8940,10 @@
    "wikidata": "Q7152946",
    "entry": {
     "en": {
-     "title": "Rathaus Spandau",
+     "title": "Spandau Town Hall",
      "language": "en",
-     "url": "https://en.wikipedia.org/wiki/Rathaus_Spandau",
-     "text": "The Rathaus Spandau is the town hall of the borough of Spandau in the western suburbs of Berlin, Germany. It was designed by Heinrich Reinhardt and Georg Süßenguth, and was built between 1910 and 1913. Until 1920, when Spandau was incorporated into Greater Berlin, it was the city hall of the independent city of Spandau.\n\nThe Rathaus Spandau is situated on Carl-Schurz-Straße at the southern edge of the Altstadt Spandau. The Rathaus Spandau station, on U-Bahn line U7, and the Berlin-Spandau station, served by S-Bahn, regional and intercity railway routes, are both situated nearby.",
+     "url": "https://en.wikipedia.org/wiki/Spandau_Town_Hall",
+     "text": "Spandau Town Hall (German: Rathaus Spandau) is a municipal building in Spandau, Berlin, in eastern Germany, standing on Carl-Schurz-Straße.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Rathaus_B-Spandau_07-2017.jpg/960px-Rathaus_B-Spandau_07-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Rathaus_B-Spandau_07-2017.jpg",
@@ -8983,7 +8983,8 @@
       ],
       "commissionedBy": [
        "City of Spandau"
-      ]
+      ],
+      "history": "The first town hall in Spandau was a medieval structure in the Market Place in Altstadt Spandau. After it was destroyed by French forces during the German campaign of 1813, the town council commissioned a new town hall. The site they selected was on the southwest side of the Market Place. It was designed in the neoclassical style, built in ashlar stone and was completed in 1818. The design involved a symmetrical main frontage of seven bays facing onto the Market Place. The central section of three bays, which was slightly projected forward, featured a Doric order portico on the ground floor, three segmental-headed windows on the first floor and three round-headed windows on the second floor, with a clock above. The other bays were fenestrated by square-headed windows on the ground floor, by square-headed windows with cornices on the first floor, and by round-headed windows with cornices on the second floor. After the building was demolished in 1929, the site was later occupied by a branch of the Berliner Volksbank.\n\nIn 1908, after finding the old town hall cramped, the council led by the mayor, Friedrich Koeltze, decided to commission a new town hall. The site they selected was near one of the city bastions. The foundation stone for the new building was laid in April 1911. It was designed by Heinrich Reinhardt and Georg Süßenguth in the Baroque Revival style, built in sandstone and was officially opened on 15 September 1913."
      },
      "de": {
       "built": "1910–1913",
@@ -10496,7 +10497,7 @@
      "title": "Weißer See (Berlin)",
      "language": "en",
      "url": "https://en.wikipedia.org/wiki/Wei%C3%9Fer_See_(Berlin)",
-     "text": "Weißer See is a lake in the Weissensee district of Berlin, Germany. Its surface area is 8.3011ha (84,000m2) and volume 360,606m3. With a depth of 10.64m (average depth 4.34m) it is one of the deepest areas of water in Berlin. Its dimensions are approx. 300m East-West by 350m North-South.\n\nThe lake and its surrounding landscape were shaped by the Weichsel ice age. It is embedded in the ground moraines of Niederbarnimer. During the melting of the ice a huge block of ice remained; when it subsequently thawed it created what is known as a kettle hole. This was the origin of today's Weisser See. Over the centuries settlements developed around the lake, mainly based on agriculture; the oldest known settlement dates from the 13th century.\n\nDuring the past 150 years, through development of the near shore, the water balance and catchment area have been increasingly disturbed.",
+     "text": "Weißer See is a lake in the Weissensee district of Berlin, Germany. Its surface area is 8.3011ha (84,000m2) and volume 360,606m3. With a depth of 10.64m (average depth 4.34m) it is one of the deepest areas of water in Berlin. Its dimensions are approx. 300m East-West by 350m North-South.\n\nThe lake and its surrounding landscape were shaped by the Weichsel ice age. It is embedded in the ground moraines of the lower Barnim Plateau. During the melting of the ice a huge block of ice remained; when it subsequently thawed it created what is known as a kettle hole. This was the origin of today's Weisser See. Over the centuries settlements developed around the lake, mainly based on agriculture; the oldest known settlement dates from the 13th century.\n\nDuring the past 150 years, through development of the near shore, the water balance and catchment area have been increasingly disturbed.",
      "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Weisser_See_B-Weissensee_06-2017.jpg/960px-Weisser_See_B-Weissensee_06-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Weisser_See_B-Weissensee_06-2017.jpg",
@@ -11537,6 +11538,1537 @@
      }
     }
    }
+  },
+  {
+   "id": "stralauer-spitze",
+   "name": "Stralauer Spitze",
+   "names": {
+    "en": "Stralau Point"
+   },
+   "category": "park",
+   "latitude": 52.488797,
+   "longitude": 13.482676,
+   "radius": 60,
+   "district": "Friedrichshain-Kreuzberg",
+   "wikidata": "Q821148",
+   "entry": {
+    "en": {
+     "title": "Berlin-Stralau",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Berlin-Stralau",
+     "text": "Stralau ist eine Ortslage des Berliner Ortsteils Friedrichshain im Bezirk Friedrichshain-Kreuzberg, die auf einer Landzunge zwischen der Spree und dem Rummelsburger See liegt. Der Name geht auf ein Dorf zurück, das unter dem Namen Stralow hier entstand und 1920 Teil Groß-Berlins wurde. Das Wort ist slawischen Ursprungs und bedeutet so viel wie Pfeilort, was auf die Form der Halbinsel zurückzuführen ist.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Berlin_Stralau_UAV_04-2017.jpg/960px-Berlin_Stralau_UAV_04-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Stralau_UAV_04-2017.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    },
+    "de": {
+     "title": "Berlin-Stralau",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Berlin-Stralau",
+     "text": "Stralau ist eine Ortslage des Berliner Ortsteils Friedrichshain im Bezirk Friedrichshain-Kreuzberg, die auf einer Landzunge zwischen der Spree und dem Rummelsburger See liegt. Der Name geht auf ein Dorf zurück, das unter dem Namen Stralow hier entstand und 1920 Teil Groß-Berlins wurde. Das Wort ist slawischen Ursprungs und bedeutet so viel wie Pfeilort, was auf die Form der Halbinsel zurückzuführen ist.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Berlin_Stralau_UAV_04-2017.jpg/960px-Berlin_Stralau_UAV_04-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Stralau_UAV_04-2017.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1358,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q821148",
+    "localized": {
+     "en": {
+      "built": "fishing village, first recorded in 1358",
+      "history": "Archäologische Funde wie ein Walzenbeil und ein bearbeiteter Feuerstein aus der Steinzeit weisen die Halbinsel Stralau als einen der ältesten Siedlungskerne auf heutigem Berliner Gebiet aus. Weitere Artefakte konnten Archäologen in die Bronzezeit und Eisenzeit datieren. Aus späterer Zeit ist germanische und wendische Besiedlung belegt. Die Höhenlagen Dorflage und der an der südlichen Spitze gelegene Schwanenberg sind dabei eiszeitlichen Ursprungs und bestehen aus Schwemmsand und angewehten Dünen. Bereits im 13. Jahrhundert wurde der Name Stralow erwähnt. Während unklar ist, ob ein in einer Urkunde von 1240 (oder 1244) erwähnter Ritter Thidericus von Stralow mit einer Ortschaft auf der Halbinsel in Zusammenhang steht, vermutet man dies vom 1261 erwähnten Ritter Rudolf von Ystralowe. Als erste Erwähnung des Fischerdorfes Stralau werden unterschiedliche Jahre genannt: Markgraf Otto V. legte 1288 die Grenze zwischen Berlin und Rosenfelde neu mit dem Stralowschen Damm fest, der auf das Dorf Stralow verweist. Am 6. Mai 1358 schließlich tauchte Stralow selbst erstmals in einer Urkunde auf, als die Doppelstadt Berlin-Kölln das Fischerdorf und den Rummelsburger See vom Ritter Nicolaus Bartolpsdorf kaufte. Auf einen Ritterbesitz deuten auch die im Boden aufgefundenen Reste einer Burganlage aus dem 13./14. Jahrhundert. Historiker vermuten die Ursprünge des Dorfes an der Stelle, an denen im 21. Jahrhundert die Grundstücke Alt Stralau 13–24 liegen."
+     },
+     "de": {
+      "built": "Fischerdorf, erstmals 1358 urkundlich erwähnt",
+      "history": "Archäologische Funde wie ein Walzenbeil und ein bearbeiteter Feuerstein aus der Steinzeit weisen die Halbinsel Stralau als einen der ältesten Siedlungskerne auf heutigem Berliner Gebiet aus. Weitere Artefakte konnten Archäologen in die Bronzezeit und Eisenzeit datieren. Aus späterer Zeit ist germanische und wendische Besiedlung belegt. Die Höhenlagen Dorflage und der an der südlichen Spitze gelegene Schwanenberg sind dabei eiszeitlichen Ursprungs und bestehen aus Schwemmsand und angewehten Dünen. Bereits im 13. Jahrhundert wurde der Name Stralow erwähnt. Während unklar ist, ob ein in einer Urkunde von 1240 (oder 1244) erwähnter Ritter Thidericus von Stralow mit einer Ortschaft auf der Halbinsel in Zusammenhang steht, vermutet man dies vom 1261 erwähnten Ritter Rudolf von Ystralowe. Als erste Erwähnung des Fischerdorfes Stralau werden unterschiedliche Jahre genannt: Markgraf Otto V. legte 1288 die Grenze zwischen Berlin und Rosenfelde neu mit dem Stralowschen Damm fest, der auf das Dorf Stralow verweist. Am 6. Mai 1358 schließlich tauchte Stralow selbst erstmals in einer Urkunde auf, als die Doppelstadt Berlin-Kölln das Fischerdorf und den Rummelsburger See vom Ritter Nicolaus Bartolpsdorf kaufte. Auf einen Ritterbesitz deuten auch die im Boden aufgefundenen Reste einer Burganlage aus dem 13./14. Jahrhundert. Historiker vermuten die Ursprünge des Dorfes an der Stelle, an denen im 21. Jahrhundert die Grundstücke Alt Stralau 13–24 liegen."
+     }
+    }
+   }
+  },
+  {
+   "id": "rummelsburger-bucht",
+   "name": "Rummelsburger Bucht",
+   "names": {
+    "en": "Rummelsburg Bay"
+   },
+   "category": "park",
+   "latitude": 52.4948,
+   "longitude": 13.4795,
+   "radius": 150,
+   "district": "Lichtenberg",
+   "wikidata": "Q1114660",
+   "entry": {
+    "en": {
+     "title": "Rummelsburger See",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Rummelsburger_See",
+     "text": "Der Rummelsburger See (auch Rummelsburger Bucht genannt) ist eine Spree­bucht in Berlin mit den angrenzenden Bezirken Friedrichshain-Kreuzberg (Halbinsel Stralau) und Lichtenberg (Rummelsburg).\n\nDer Rummelsburger See (RmS) mit einer Länge von 1,6 Kilometern gehört als Wasserstraßenklasse IV zur Bundeswasserstraße Spree-Oder-Wasserstraße, für die das Wasserstraßen- und Schifffahrtsamt Spree-Havel zuständig ist.\n\nAn der südlichen Verbindung der Bucht mit der Spree bei Kilometer 23,97, zwischen Stralau und Rummelsburg, befinden sich zwei kleine Inseln, der Kratzbruch und die Liebesinsel. Beide stehen unter Naturschutz.\n\nDer Rummelsburger See und seine Uferregionen werden besonders an den Wochenenden von zahlreichen Berlinern als Naherholungsgebiet genutzt. Die einzelnen Uferbereiche der Bucht haben auch individuelle Namen erhalten.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg/960px-Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Rummelsburger_See,_Wohnanlage_Hauptstrasse.jpg",
+      "artist": "Jörg Zägel",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Rummelsburger See",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Rummelsburger_See",
+     "text": "Der Rummelsburger See (auch Rummelsburger Bucht genannt) ist eine Spree­bucht in Berlin mit den angrenzenden Bezirken Friedrichshain-Kreuzberg (Halbinsel Stralau) und Lichtenberg (Rummelsburg).\n\nDer Rummelsburger See (RmS) mit einer Länge von 1,6 Kilometern gehört als Wasserstraßenklasse IV zur Bundeswasserstraße Spree-Oder-Wasserstraße, für die das Wasserstraßen- und Schifffahrtsamt Spree-Havel zuständig ist.\n\nAn der südlichen Verbindung der Bucht mit der Spree bei Kilometer 23,97, zwischen Stralau und Rummelsburg, befinden sich zwei kleine Inseln, der Kratzbruch und die Liebesinsel. Beide stehen unter Naturschutz.\n\nDer Rummelsburger See und seine Uferregionen werden besonders an den Wochenenden von zahlreichen Berlinern als Naherholungsgebiet genutzt. Die einzelnen Uferbereiche der Bucht haben auch individuelle Namen erhalten.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg/960px-Berlin%2C_Rummelsburger_See%2C_Wohnanlage_Hauptstrasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Rummelsburger_See,_Wohnanlage_Hauptstrasse.jpg",
+      "artist": "Jörg Zägel",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1358,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q1114660",
+    "localized": {
+     "en": {
+      "built": "bought by Berlin-Cölln with Stralau in 1358, new quarters on its shores since the 1990s",
+      "history": "Bis in die 1770er Jahre nannten die ersten Siedler der Halbinsel Stralau die Bucht der Spree hier See oder später Stralower See. Die darin liegende Liebesinsel hieß bis Ende des 19. Jahrhunderts Entenwerder. Am Nordufer entwässerte der Kraatzgraben aus dem Bereich Kolonie Friedrichsberg. Nachdem Siedlungsteile nach dem Gastwirt Rummel die Bezeichnung Rummelsburg übernahmen, übertrug sich dieser Eigenname auch auf den See, der nun Rummelsburger See oder Rummelsburger Bucht genannt wurde.\n\nIm Zusammenhang mit der Inbetriebnahme des Kraftwerks Klingenberg in den 1920er Jahren diente ein Abschnitt des Nordostufers als Freibadeanstalt Städtisches Flußbad Lichtenberg. Das Wasser wurde mittels der Kraftwerksabwärme erwärmt. Ab den 1950er Jahren wurde es geschlossen und seine Begrenzungen beseitigt.\n\nSowohl nördlich als auch südlich des Rummelsburger Sees wurden nach der politischen Wende auf Industriebrachen neue Wohnviertel (Wasserstadt) von der Entwicklungsträgergesellschaft Wasserstadt errichtet. Von 1999 bis 2001 fand wegen der starken Kontaminationen des Sees eine Teilsanierung statt. Eine ab Mai 2014 durchgeführte Studie stellte fest, dass das Sediment weiterhin mit hohen Schadstoffkonzentrationen belastet ist.\n\nUm den Anwohnern der angrenzenden Berliner Bezirke eine verbesserte Infrastruktur zur Verfügung zu stellen, ist der Bau einer Schule, von Kitas und Wohnungen im Bebauungsplan (Bebauungsplan Ostkreuz XVII-4) vorgesehen."
+     },
+     "de": {
+      "built": "1358 mit Stralau von Berlin-Cölln gekauft, neue Wohnviertel an seinen Ufern seit den 1990er-Jahren",
+      "history": "Bis in die 1770er Jahre nannten die ersten Siedler der Halbinsel Stralau die Bucht der Spree hier See oder später Stralower See. Die darin liegende Liebesinsel hieß bis Ende des 19. Jahrhunderts Entenwerder. Am Nordufer entwässerte der Kraatzgraben aus dem Bereich Kolonie Friedrichsberg. Nachdem Siedlungsteile nach dem Gastwirt Rummel die Bezeichnung Rummelsburg übernahmen, übertrug sich dieser Eigenname auch auf den See, der nun Rummelsburger See oder Rummelsburger Bucht genannt wurde.\n\nIm Zusammenhang mit der Inbetriebnahme des Kraftwerks Klingenberg in den 1920er Jahren diente ein Abschnitt des Nordostufers als Freibadeanstalt Städtisches Flußbad Lichtenberg. Das Wasser wurde mittels der Kraftwerksabwärme erwärmt. Ab den 1950er Jahren wurde es geschlossen und seine Begrenzungen beseitigt.\n\nSowohl nördlich als auch südlich des Rummelsburger Sees wurden nach der politischen Wende auf Industriebrachen neue Wohnviertel (Wasserstadt) von der Entwicklungsträgergesellschaft Wasserstadt errichtet. Von 1999 bis 2001 fand wegen der starken Kontaminationen des Sees eine Teilsanierung statt. Eine ab Mai 2014 durchgeführte Studie stellte fest, dass das Sediment weiterhin mit hohen Schadstoffkonzentrationen belastet ist.\n\nUm den Anwohnern der angrenzenden Berliner Bezirke eine verbesserte Infrastruktur zur Verfügung zu stellen, ist der Bau einer Schule, von Kitas und Wohnungen im Bebauungsplan (Bebauungsplan Ostkreuz XVII-4) vorgesehen."
+     }
+    }
+   }
+  },
+  {
+   "id": "theater-an-der-parkaue",
+   "name": "Theater an der Parkaue",
+   "category": "culture",
+   "latitude": 52.516995,
+   "longitude": 13.477204,
+   "radius": 40,
+   "district": "Lichtenberg",
+   "wikidata": "Q2416046",
+   "entry": {
+    "en": {
+     "title": "Theater an der Parkaue",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Theater_an_der_Parkaue",
+     "text": "Das Theater an der Parkaue – Junges Staatstheater Berlin in Berlin-Lichtenberg ist eines der größten Staatstheater für junges Publikum in Deutschland. Das Repertoire richtet sich an Kinder ab vier Jahren, Schulklassen aller Altersstufen, Jugendliche und junge Erwachsene, Familien sowie Individualbesucher jeden Alters.\n\nDas Theater belegt eine Hälfte eines im beginnenden 20. Jahrhundert erbauten Schulgebäudes und wurde 1948 auf Anordnung der sowjetischen Militäradministration gegründet. Die andere Hälfte des Schulgebäudes war das Haus der Kinder bzw. das Zentralhaus der Jungen Pioniere (auch „Pionierhaus“). Das Gebäudeensemble steht unter Denkmalschutz.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg/960px-Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg",
+      "artist": "Christian Brachwitz",
+      "license": "Public domain"
+     }
+    },
+    "de": {
+     "title": "Theater an der Parkaue",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Theater_an_der_Parkaue",
+     "text": "Das Theater an der Parkaue – Junges Staatstheater Berlin in Berlin-Lichtenberg ist eines der größten Staatstheater für junges Publikum in Deutschland. Das Repertoire richtet sich an Kinder ab vier Jahren, Schulklassen aller Altersstufen, Jugendliche und junge Erwachsene, Familien sowie Individualbesucher jeden Alters.\n\nDas Theater belegt eine Hälfte eines im beginnenden 20. Jahrhundert erbauten Schulgebäudes und wurde 1948 auf Anordnung der sowjetischen Militäradministration gegründet. Die andere Hälfte des Schulgebäudes war das Haus der Kinder bzw. das Zentralhaus der Jungen Pioniere (auch „Pionierhaus“). Das Gebäudeensemble steht unter Denkmalschutz.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg/960px-Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Theater_an_der_Parkaue_Berlin_au%C3%9Fen_1.jpg",
+      "artist": "Christian Brachwitz",
+      "license": "Public domain"
+     }
+    }
+   },
+   "facts": {
+    "year": 1910,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q2416046",
+    "localized": {
+     "en": {
+      "built": "school 1910–1911, theatre since 1950",
+      "opened": "1950 (theatre)",
+      "styles": [
+       "Neo-Renaissance"
+      ],
+      "architects": [
+       "Johannes Uhlig",
+       "Wilhelm Grieme"
+      ],
+      "commissionedBy": [
+       "City of Lichtenberg",
+       "Soviet Military Administration (theatre)"
+      ]
+     },
+     "de": {
+      "built": "Schule 1910–1911, Theater seit 1950",
+      "opened": "1950 (Theater)",
+      "styles": [
+       "Neorenaissance"
+      ],
+      "architects": [
+       "Johannes Uhlig",
+       "Wilhelm Grieme"
+      ],
+      "commissionedBy": [
+       "Stadt Lichtenberg",
+       "Sowjetische Militäradministration (Theater)"
+      ],
+      "history": "Der U-förmige Gebäudekomplex wurde 1910/1911 nach den Entwürfen des Stadtbaurates Johannes Uhlig und des Architekten Wilhelm Grieme als Höhere Knabenschule (Realgymnasium) errichtet. Architektonisch ist der viergeschossige Putzbau an die Renaissance angelehnt; ihm unmittelbar angeschlossen ist das ehemalige Rektorenwohnhaus auf der linken Seite mit einem kleinen Wandbrunnen.\n\nIm Zuge der nationalsozialistischen Maßnahmen zur Instrumentalisierung von Bildung und Erziehung wurde die Schule am 27. Januar 1934 nach dem Reichsminister für Volksaufklärung und Propaganda Joseph Goebbels in Goebbelsschule umbenannt. 1941 fand dort die „1. Kunstausstellung des Künstlerbundes Berlin-Ost und seiner Gäste aus der Ateliergemeinschaft Klosterstraße“ statt.\n\nNach kleineren Reparaturen und Beginn des Schulbetriebs erließ am 30. Juni 1948 die Sowjetische Militäradministration in Deutschland (SMAD) den Befehl 65, eine Anordnung zur Umwidmung des Schulgebäudes für kulturelle Zwecke. Nach Faschismus und Krieg sollten Kindern und Jugendlichen neue Kulturinhalte vermittelt und Freizeitmöglichkeiten angeboten werden."
+     }
+    }
+   }
+  },
+  {
+   "id": "stadtpark-lichtenberg",
+   "name": "Stadtpark Lichtenberg",
+   "names": {
+    "en": "Lichtenberg Town Park"
+   },
+   "category": "park",
+   "latitude": 52.518398,
+   "longitude": 13.477199,
+   "radius": 60,
+   "district": "Lichtenberg",
+   "wikidata": "Q1793017",
+   "entry": {
+    "en": {
+     "title": "Stadtpark Lichtenberg",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Stadtpark_Lichtenberg",
+     "text": "Der Stadtpark Lichtenberg ist eine 5,3 Hektar große Grünanlage im Berliner Ortsteil Lichtenberg, die ab 1907 angelegt und mehrfach umgestaltet wurde. Sie ist ein Freizeitpark mit kleiner Freilichtbühne, vielen Sportanlagen und Kunstobjekten, einem ruhigen großen Teich und seltenen alten Bäumen. Die Fläche des Sees beträgt rund 1786 m²."
+    },
+    "de": {
+     "title": "Stadtpark Lichtenberg",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Stadtpark_Lichtenberg",
+     "text": "Der Stadtpark Lichtenberg ist eine 5,3 Hektar große Grünanlage im Berliner Ortsteil Lichtenberg, die ab 1907 angelegt und mehrfach umgestaltet wurde. Sie ist ein Freizeitpark mit kleiner Freilichtbühne, vielen Sportanlagen und Kunstobjekten, einem ruhigen großen Teich und seltenen alten Bäumen. Die Fläche des Sees beträgt rund 1786 m²."
+    }
+   },
+   "facts": {
+    "year": 1907,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q1793017",
+    "localized": {
+     "en": {
+      "built": "manor park from 1798, public park from 1907",
+      "architects": [
+       "Karl Theodor Fischer"
+      ],
+      "commissionedBy": [
+       "Municipality of Lichtenberg"
+      ],
+      "history": "General Wichard von Möllendorff hatte im Jahr 1798 ein etwa drei Morgen großes Areal im Dorf Lichtenberg erworben, auf welchem er sich ein schlossartiges Landhaus bauen und einen dazugehörigen Gutspark anlegen ließ. In einer zeitgenössischen Quelle findet sich die folgende kurze Beschreibung: „… worinn ein Saal und verschiedene Zimmer von Verona gemalet sind. Auch hat der Besitzer bey demselben kürzlich einen botanischen Garten angelegt.“ Der hier erwähnte botanische Garten wurde mit seltenen Laub- und Nadelgehölzen bepflanzt, dazu kamen Treibhäuser, Orangerien, Sonnen- und Lusthäuser. Moellendorff ließ in diesem Park einen Obelisken mit dem Reliefporträt von Friedrich dem Großen aufstellen. Im Park fand am 3. August 1808 die Geburtstagsfeier zu Ehren von Friedrich Wilhelm III. statt, die letztendlich zu einer politischen Kundgebung führender Persönlichkeiten gegen das „korsische Joch“, die Herrschaft Napoleons, wurde.\n\nEinige Jahre nach dem Tode Moellendorffs 1816 erwarb der Armeelieferant Dotti, nach dem die nahe gelegene Dottistraße benannt ist, das Anwesen sowie weitere Flächen in der Nachbarschaft und versuchte aus Teilflächen Gewinn zu ziehen: So gründete Fabrikanten Claudius am Rande des Gutsparks Mitte des 19. Jahrhunderts eine bedeutende Wachstuchfabrik."
+     },
+     "de": {
+      "built": "Gutspark ab 1798, öffentlicher Park ab 1907",
+      "architects": [
+       "Karl Theodor Fischer"
+      ],
+      "commissionedBy": [
+       "Gemeinde Lichtenberg"
+      ],
+      "history": "General Wichard von Möllendorff hatte im Jahr 1798 ein etwa drei Morgen großes Areal im Dorf Lichtenberg erworben, auf welchem er sich ein schlossartiges Landhaus bauen und einen dazugehörigen Gutspark anlegen ließ. In einer zeitgenössischen Quelle findet sich die folgende kurze Beschreibung: „… worinn ein Saal und verschiedene Zimmer von Verona gemalet sind. Auch hat der Besitzer bey demselben kürzlich einen botanischen Garten angelegt.“ Der hier erwähnte botanische Garten wurde mit seltenen Laub- und Nadelgehölzen bepflanzt, dazu kamen Treibhäuser, Orangerien, Sonnen- und Lusthäuser. Moellendorff ließ in diesem Park einen Obelisken mit dem Reliefporträt von Friedrich dem Großen aufstellen. Im Park fand am 3. August 1808 die Geburtstagsfeier zu Ehren von Friedrich Wilhelm III. statt, die letztendlich zu einer politischen Kundgebung führender Persönlichkeiten gegen das „korsische Joch“, die Herrschaft Napoleons, wurde.\n\nEinige Jahre nach dem Tode Moellendorffs 1816 erwarb der Armeelieferant Dotti, nach dem die nahe gelegene Dottistraße benannt ist, das Anwesen sowie weitere Flächen in der Nachbarschaft und versuchte aus Teilflächen Gewinn zu ziehen: So gründete Fabrikanten Claudius am Rande des Gutsparks Mitte des 19. Jahrhunderts eine bedeutende Wachstuchfabrik."
+     }
+    }
+   }
+  },
+  {
+   "id": "dong-xuan-center",
+   "name": "Dong Xuan Center",
+   "category": "market",
+   "latitude": 52.5267,
+   "longitude": 13.4909,
+   "radius": 80,
+   "district": "Lichtenberg",
+   "wikidata": "Q88556237",
+   "entry": {
+    "en": {
+     "title": "Dong Xuan Center",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Dong_Xuan_Center",
+     "text": "Das Dong-Xuan-Center (Eigenschreibweise Dong Xuan Center) ist ein asiatischer Großmarkt in der Herzbergstraße im Berliner Ortsteil Lichtenberg im Bezirk Lichtenberg. Er wurde ab den späten 1990er Jahren auf der früheren Fläche der Siemens Plania AG (in der DDR: VEB Elektrokohle) entwickelt, teils unter Nachnutzung vorhandener Industrie- und Verwaltungsbauten. Vergrößerungen und Neunutzungen finden stetig statt. Schwerpunkte sind Verkäufe, Dienstleistungen und auch Kulturveranstaltungen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg/960px-Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg",
+      "artist": "Fridolin freudenfett (Peter Kuley)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Dong Xuan Center",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Dong_Xuan_Center",
+     "text": "Das Dong-Xuan-Center (Eigenschreibweise Dong Xuan Center) ist ein asiatischer Großmarkt in der Herzbergstraße im Berliner Ortsteil Lichtenberg im Bezirk Lichtenberg. Er wurde ab den späten 1990er Jahren auf der früheren Fläche der Siemens Plania AG (in der DDR: VEB Elektrokohle) entwickelt, teils unter Nachnutzung vorhandener Industrie- und Verwaltungsbauten. Vergrößerungen und Neunutzungen finden stetig statt. Schwerpunkte sind Verkäufe, Dienstleistungen und auch Kulturveranstaltungen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg/960px-Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lichtenberg_Herzbergstra%C3%9Fe_Dong_Xuan_Center-010.jpg",
+      "artist": "Fridolin freudenfett (Peter Kuley)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 2005,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q88556237",
+    "localized": {
+     "en": {
+      "built": "2005, on the site of VEB Elektrokohle (a Siemens works from 1872)",
+      "commissionedBy": [
+       "Nguyễn Văn Hiền (founder)"
+      ]
+     },
+     "de": {
+      "built": "2005, auf dem Gelände des VEB Elektrokohle (ab 1872 ein Siemens-Werk)",
+      "commissionedBy": [
+       "Nguyễn Văn Hiền (Gründer)"
+      ],
+      "history": "Die Geschichte des Standortes begann 1872, als hier Siemens & Halske eine Teilproduktionsstätte zur Herstellung von Alkohol-Messapparaturen errichteten. Nach 1880 wurden Beleuchtungskohle und Kohlebürsten Produktionsschwerpunkte, ergänzt 1904 durch die Herstellung von Siliziumkarbid-Heizstäben. Im Ersten Weltkrieg wurde das Unternehmen ein kriegswichtiger Rüstungsbetrieb. Nach der Verschmelzung 1928 mit dem Rütgers-Konzern erhielt er den Namen Siemens-Plania AG.\n\nAuch im Zweiten Weltkrieg wurden kriegswichtige Kohleerzeugnisse hergestellt. Nach Kriegsende wurde der Betrieb zunächst Sowjetische Aktiengesellschaft, 1954 Volkseigener Betrieb mit dem Namen VEB Elektrokohle Lichtenberg (EKL). 1969 kam EKL verwaltungstechnisch zum VEB Chemiekombinat Bitterfeld.\n\nDie Hauptproduktion in Elektrokohle ging nach der Wende deutlich zurück, vor allem waren auch die osteuropäischen Auftraggeber weggebrochen. 1996 übernahm der US-amerikanische Konzern UCAR International den Produktionsbereich Großkohle, der Bereich Kleinkohle ging 1997 an die SGL-Carbon-Gruppe. Im gleichen Jahr wurde die Großproduktion auf dem Lichtenberger Gelände komplett eingestellt, die Gebäude wurden geräumt und die Schornsteine in der Folge gesprengt. In den Jahren 1992 und 1997–1999 erfolgten im Auftrag der Lichtenberger Bezirksverwaltung genaue Untersuchungen über die Belastung der Flächen mit verschiedenen Schadstoffen, gefunden wurden zum Beispiel 15–55 mg Polyzyklische aromatische Kohlenwasserstoffe (PAK) pro Kilogramm Trockenmasse in der gesamten Auffüllschicht, auf Teilflächen auch Chrom (23 g/kg), Kupfer (3,6 g/kg) und Phenole (bis 7,3 g/kg). Eine Grundwassergefährdung konnte nicht festgestellt werden."
+     }
+    }
+   }
+  },
+  {
+   "id": "fennpfuhlpark",
+   "name": "Fennpfuhlpark",
+   "names": {
+    "en": "Fennpfuhl Park"
+   },
+   "category": "park",
+   "latitude": 52.529874,
+   "longitude": 13.476282,
+   "radius": 80,
+   "district": "Lichtenberg",
+   "wikidata": "Q1404794",
+   "entry": {
+    "en": {
+     "title": "Fennpfuhlpark",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Fennpfuhlpark",
+     "text": "Der Fennpfuhlpark ist ein Naherholungsgebiet im Berliner Ortsteil Fennpfuhl des Bezirks Lichtenberg. Seinen Ursprung hat er in Stillgewässern, die seit der Eiszeit in dem flachen Gelände zurückgeblieben sind.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fennpfuhlpark_gesamt.jpg/960px-Fennpfuhlpark_gesamt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Fennpfuhlpark_gesamt.jpg",
+      "artist": "Angela Monika Arnold",
+      "license": "CC BY-SA 2.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+     }
+    },
+    "de": {
+     "title": "Fennpfuhlpark",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Fennpfuhlpark",
+     "text": "Der Fennpfuhlpark ist ein Naherholungsgebiet im Berliner Ortsteil Fennpfuhl des Bezirks Lichtenberg. Seinen Ursprung hat er in Stillgewässern, die seit der Eiszeit in dem flachen Gelände zurückgeblieben sind.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fennpfuhlpark_gesamt.jpg/960px-Fennpfuhlpark_gesamt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Fennpfuhlpark_gesamt.jpg",
+      "artist": "Angela Monika Arnold",
+      "license": "CC BY-SA 2.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1972,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q1404794",
+    "localized": {
+     "en": {
+      "built": "from the 1970s, with the Fennpfuhl housing estate (1972–1984)",
+      "commissionedBy": [
+       "East Berlin"
+      ]
+     },
+     "de": {
+      "built": "ab den 1970er-Jahren, mit dem Neubaugebiet Fennpfuhl (1972–1984)",
+      "commissionedBy": [
+       "Ost-Berlin"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "landschaftspark-herzberge",
+   "name": "Landschaftspark Herzberge",
+   "names": {
+    "en": "Herzberge Landscape Park"
+   },
+   "category": "park",
+   "latitude": 52.520357,
+   "longitude": 13.508222,
+   "radius": 100,
+   "district": "Lichtenberg",
+   "wikidata": "Q1803789",
+   "entry": {
+    "en": {
+     "title": "Landschaftspark Herzberge",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Landschaftspark_Herzberge",
+     "text": "Das gesamte ehemalige Areal rund um das Evangelische Krankenhaus Königin Elisabeth Herzberge (KEH) ist seit 2010 als Landschaftspark Herzberge bekannt. Er liegt im Berliner Bezirk Lichtenberg. Bis zum Jahr 2007 bestand das Gebiet noch aus einer Mischung von Brach-, Wirtschafts-, Wohn- und Grünflächen ohne gemeinsame Entwicklung mit vielfältigen Problemlagen. Die Agrarbörse Deutschland Ost e. V. initiierte ab 2004 zusammen mit dem Bezirksamt Lichtenberg eine Reihe geförderter Projekte zur behutsamen, naturnahen Entwicklung des Gebiets zu einem Modellvorhaben urbaner Landwirtschaft in Berlin. In verschiedenen Etappen wurden im Laufe der Jahre die unterschiedlichen Areale zusammengeführt und zu landwirtschaftlich genutzten Flächen, vernetzten Biotopen, Wegesystemen und Erholungsflächen umgestaltet. Die hauptsächlichen baulichen Umgestaltungsarbeiten waren im Jahr 2013 im Wesentlichen abgeschlossen. Die landwirtschaftliche Nutzung durch die extensive Beweidung der Flächen mit Rauhwolligen Pommerschen Landschafen geht dabei einher mit der Erhaltung und Entwicklung eines artenreichen und wertvollen Landschaftsschutzgebietes im Bezirk. Die Ausweisung des Landschaftsparks Herzberge als Landschaftsschutzgebiet wurde vom Senat von Berlin im Frühjahr 2019 beschlossen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG/960px-2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG",
+      "artist": "Angela M. Arnold, Berlin (=44penguins)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Landschaftspark Herzberge",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Landschaftspark_Herzberge",
+     "text": "Das gesamte ehemalige Areal rund um das Evangelische Krankenhaus Königin Elisabeth Herzberge (KEH) ist seit 2010 als Landschaftspark Herzberge bekannt. Er liegt im Berliner Bezirk Lichtenberg. Bis zum Jahr 2007 bestand das Gebiet noch aus einer Mischung von Brach-, Wirtschafts-, Wohn- und Grünflächen ohne gemeinsame Entwicklung mit vielfältigen Problemlagen. Die Agrarbörse Deutschland Ost e. V. initiierte ab 2004 zusammen mit dem Bezirksamt Lichtenberg eine Reihe geförderter Projekte zur behutsamen, naturnahen Entwicklung des Gebiets zu einem Modellvorhaben urbaner Landwirtschaft in Berlin. In verschiedenen Etappen wurden im Laufe der Jahre die unterschiedlichen Areale zusammengeführt und zu landwirtschaftlich genutzten Flächen, vernetzten Biotopen, Wegesystemen und Erholungsflächen umgestaltet. Die hauptsächlichen baulichen Umgestaltungsarbeiten waren im Jahr 2013 im Wesentlichen abgeschlossen. Die landwirtschaftliche Nutzung durch die extensive Beweidung der Flächen mit Rauhwolligen Pommerschen Landschafen geht dabei einher mit der Erhaltung und Entwicklung eines artenreichen und wertvollen Landschaftsschutzgebietes im Bezirk. Die Ausweisung des Landschaftsparks Herzberge als Landschaftsschutzgebiet wurde vom Senat von Berlin im Frühjahr 2019 beschlossen.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG/960px-2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2010-07-01_KGA_Eisenbahn_Anschlu%C3%9F_Roeder_eV_2_-_Angela_M._Arnold_fec.JPG",
+      "artist": "Angela M. Arnold, Berlin (=44penguins)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 2004,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q1803789",
+    "localized": {
+     "en": {
+      "built": "landscape park from 2004 (on the farmland of the Herzberge hospital)",
+      "history": "Ein Großteil der heutigen Flächen des Landschaftsparks diente bereits der damaligen Städtischen Irrenanstalt Herzberge als landwirtschaftliche Anbau- und Beweidungsfläche mit einem zentralen Gutshof. In Werkstätten und auf landwirtschaftlichen Flächen fanden auch Patienten therapeutische Beschäftigung. Im Laufe der Entwicklung änderten sich die Nutzungen der Flächen und Gebäude bedarfsbedingt öfter. Mit der Erschließung der Neubaugebiete in Marzahn und der infrastrukturellen Anbindung erfolgten weitere Eingriffe in die historische Struktur des Geländes. Die Straßenbahnlinie, ursprünglich am Krankenhaus endend, führte man durch den Park bis nach Marzahn weiter. Das Krankenhaus blieb erhalten, die ehemaligen landwirtschaftlichen Flächen erhielten mit dem VEG Gartenbau einen neuen Nutzer. Das eröffnete hier 1981 eine großflächige Gewächshausanlage.\n\nDie politische Wende führte zu großen Umstrukturierungen, auch auf dem Gelände des späteren Landschaftsparks Herzberge. Das VEG Gartenbau gab schrittweise die Bewirtschaftung ihrer Gewächshausanlage auf. Einige Folgefirmen und Bildungseinrichtungen nutzten die Gebäude bis Ende der 1990er Jahre, bevor ein Großteil der Fläche dem Vandalismus verfiel. Lediglich ein kleiner Teil wurde und wird weiterhin für den Gartenbau genutzt."
+     },
+     "de": {
+      "built": "Landschaftspark ab 2004 (auf dem Ackerland des Krankenhauses Herzberge)",
+      "history": "Ein Großteil der heutigen Flächen des Landschaftsparks diente bereits der damaligen Städtischen Irrenanstalt Herzberge als landwirtschaftliche Anbau- und Beweidungsfläche mit einem zentralen Gutshof. In Werkstätten und auf landwirtschaftlichen Flächen fanden auch Patienten therapeutische Beschäftigung. Im Laufe der Entwicklung änderten sich die Nutzungen der Flächen und Gebäude bedarfsbedingt öfter. Mit der Erschließung der Neubaugebiete in Marzahn und der infrastrukturellen Anbindung erfolgten weitere Eingriffe in die historische Struktur des Geländes. Die Straßenbahnlinie, ursprünglich am Krankenhaus endend, führte man durch den Park bis nach Marzahn weiter. Das Krankenhaus blieb erhalten, die ehemaligen landwirtschaftlichen Flächen erhielten mit dem VEG Gartenbau einen neuen Nutzer. Das eröffnete hier 1981 eine großflächige Gewächshausanlage.\n\nDie politische Wende führte zu großen Umstrukturierungen, auch auf dem Gelände des späteren Landschaftsparks Herzberge. Das VEG Gartenbau gab schrittweise die Bewirtschaftung ihrer Gewächshausanlage auf. Einige Folgefirmen und Bildungseinrichtungen nutzten die Gebäude bis Ende der 1990er Jahre, bevor ein Großteil der Fläche dem Vandalismus verfiel. Lediglich ein kleiner Teil wurde und wird weiterhin für den Gartenbau genutzt."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-friedrichshain",
+   "name": "Volkspark Friedrichshain",
+   "names": {
+    "en": "Friedrichshain People's Park"
+   },
+   "category": "park",
+   "latitude": 52.527159,
+   "longitude": 13.432149,
+   "radius": 120,
+   "district": "Friedrichshain-Kreuzberg",
+   "wikidata": "Q648023",
+   "entry": {
+    "en": {
+     "title": "Volkspark Friedrichshain",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Friedrichshain",
+     "text": "Volkspark Friedrichshain is a large urban park on the border of the Berlin neighborhoods of Friedrichshain and Prenzlauer Berg. The oldest public park in Berlin, at 52 hectares, it is also the fourth-largest, after Tempelhofer Park (>300 hectares), Tiergarten (210 hectares), and Jungfernheide (146 hectares).",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg/960px-Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    },
+    "de": {
+     "title": "Volkspark Friedrichshain",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Friedrichshain",
+     "text": "Der Volkspark Friedrichshain ist ein Erholungspark im Berliner Ortsteil Friedrichshain. Er entstand 1846 als erste kommunale Grünanlage Berlins. Er grenzt im Norden an das Bötzowviertel im Ortsteil Prenzlauer Berg, im Süden bildet die Landsberger Allee die Parkgrenze.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg/960px-Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Volkspark_Friedrichshain_09-2017_img1.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1846,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q648023",
+    "localized": {
+     "en": {
+      "built": "1846–1848, extended 1874–1875",
+      "architects": [
+       "Gustav Meyer",
+       "Peter Joseph Lenné (idea)"
+      ],
+      "commissionedBy": [
+       "City of Berlin"
+      ],
+      "history": "The park was originally conceived by the landscape gardener Peter Joseph Lenné, and in 1840 the Berlin city council decided to construct it on the occasion of the centennial of Frederick the Great's ascension to the Prussian throne. The oldest parts of the park were laid out in 1846-1848 based on plans by Johann Heinrich Gustav Meyer, a landscape architect who held the post of city park director, and learned his craft in the botanical garden of Schöneberg. The park was constructed on the space of a former vineyard, and officially opened in 1848 with an area of 46 hectares.\n\nThe size, shape, and layout of the park have changed over the intervening years. In 1848, the Friedhof der Märzgefallenen (a cemetery commemorating those who died in the March revolution) was created. Another of the earliest changes was due to the construction of Berlin's first urban hospital, Krankenhaus im Friedrichshain, which was built in 1868 to 1874 in the southeast part of the park. The hospital, which was designed by Martin Gropius and Heino Schmieden, was originally directed by the notable Rudolf Virchow.\n\nAn element of the park that has survived the destruction wrought during the Second World War is the . Designed in 1913 by Berlin's city building director, Ludwig Hoffmann, the fountain contains 106 stone sculptures representing characters from traditional German fairy tales. The fountain was created for the children of Berlin, during a time in which rickets and typhoid were endemic, and took 12 years to complete.\n\nThe Second World War had a dramatic impact upon the rest of the park. The Nazi military made use of the park, constructing flak towers in 1941, as well as bunkers, and as a result much of the park was destroyed by Allied bombing during the war."
+     },
+     "de": {
+      "built": "1846–1848, erweitert 1874–1875",
+      "architects": [
+       "Gustav Meyer",
+       "Peter Joseph Lenné (Idee)"
+      ],
+      "commissionedBy": [
+       "Stadt Berlin"
+      ],
+      "history": "Der Friedrichshain ist die erste kommunale Parkanlage Berlins. Nach einer Idee von Peter Joseph Lenné beschloss die Berliner Stadtverordnetenversammlung 1840 anlässlich des Thronjubiläums Friedrichs II., für den dicht besiedelten Berliner Osten einen Erholungspark (vgl. Hain) anzulegen.\n\nDie Gestaltung des ältesten Teils erfolgte 1846–1848 nach Plänen von Johann Heinrich Gustav Meyer. Nach der Revolution von 1848 wurde der Friedhof der Märzgefallenen im Park angelegt. Das Krankenhaus im Friedrichshain auf der Ostseite des Parks entstand 1868–1874 nach Plänen von Martin Gropius und Heino Schmieden. Als Ausgleich für den damit verbundenen Flächenverlust wurde 1874/75 der Park von Meyer, inzwischen Gartenbaudirektor von Berlin, um den Neuen Hain erweitert.\n\nNach zwölfjähriger Bauzeit wurde 1913 mit dem Märchenbrunnen eine der schönsten Brunnenanlagen der Stadt fertiggestellt. Architekt war der langjährige Berliner Stadtbaurat Ludwig Hoffmann. Die zehn Figurengruppen nach Märchen der Brüder Grimm hat der Bildhauer Ignatius Taschner geschaffen, zahlreiche weitere Skulpturen stammen von Josef Rauch und Georg Wrba.\n\nDer 1941 erfolgte Bau der Flaktürme sowie die folgenden Luftangriffe vernichteten den alten Baumbestand fast vollständig. Nach dem Ende des Krieges 1946 wurden die beiden Bunker gesprengt und die Ruinen 1946–1950 mit Bauschutt verfüllt und überdeckt. Der dadurch entstandene Trümmerberg („Mont Klamott“) wurde im Verlauf der Parkerneuerung nach einem Entwurf von Reinhold Lingner begrünt."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-prenzlauer-berg",
+   "name": "Volkspark Prenzlauer Berg",
+   "names": {
+    "en": "Prenzlauer Berg People's Park"
+   },
+   "category": "park",
+   "latitude": 52.53579,
+   "longitude": 13.463209,
+   "radius": 100,
+   "district": "Pankow",
+   "wikidata": "Q877341",
+   "entry": {
+    "en": {
+     "title": "Volkspark Prenzlauer Berg",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Prenzlauer_Berg",
+     "text": "Volkspark Prenzlauer Berg is a public park in the Prenzlauer Berg quarter of the Pankow borough in Berlin, Germany. Laid out over a landscaped rubble hill (Schuttberg) historically called the Oderbruchkippe (Oderbruch landfill), it covers roughly 29 hectares and consists of planted slopes and plateaus with footpaths, lawns and viewpoints. The area was regraded and planted in the 1960s after serving as a deposition site for post-war building debris cleared from inner-city districts such as Alexanderplatz; the park was inaugurated under its present name in 1969.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ParkPrenzlBg26.JPG/960px-ParkPrenzlBg26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ParkPrenzlBg26.JPG",
+      "artist": "Angela Monika Arnold",
+      "license": "CC BY-SA 2.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+     }
+    },
+    "de": {
+     "title": "Volkspark Prenzlauer Berg",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Prenzlauer_Berg",
+     "text": "Der Volkspark Prenzlauer Berg – entstanden aus der früheren Oderbruchkippe – ist eine rund 29 Hektar große Parkanlage am östlichen Rand des Bezirks Pankow, Ortsteil Prenzlauer Berg. Den wesentlichen Bestandteil des Parks bildet ein Trümmerberg-Doppelgipfel, der an seiner höchsten Stelle (genannt: „Pappelplateau“) 90,9 m ü. NHN hoch ist. Der andere Gipfel, mehr zur Hohenschönhauser Straße hin gelegen, heißt zwar Hohes Plateau und auf einer steinernen Markierung steht, er sei „die höchste Erhebung in Prenzlauer Berg“, was aber ungenau ist. Denn nach Vermessungen in den 1990er Jahren ist er nur 89 m hoch. Die Gipfelzwillinge gehören zu den höheren Erhebungen Berlins.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ParkPrenzlBg26.JPG/960px-ParkPrenzlBg26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ParkPrenzlBg26.JPG",
+      "artist": "Angela Monika Arnold",
+      "license": "CC BY-SA 2.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1969,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q877341",
+    "localized": {
+     "en": {
+      "built": "rubble tip (Oderbruchkippe) from 1945, park 1969",
+      "commissionedBy": [
+       "East Berlin"
+      ],
+      "history": "After the Second World War, construction rubble from heavily damaged central districts was transported by truck and rubble tram to an area on Berlin’s northeastern edge, forming a double-summit dump known administratively as the Oderbruchkippe. By the late 1960s the slopes had been contoured; mid-1967 saw large-scale planting with hardy, predominantly European tree species, and former service routes were adapted as footpaths. The park opened to the public in 1969 as Volkspark Prenzlauer Berg. The site’s origins as a debris landscape have also been the subject of artistic and cultural projects; for example, a 2013 feature discussed found shards and traces from the rubble layers."
+     },
+     "de": {
+      "built": "Trümmerkippe (Oderbruchkippe) ab 1945, Park 1969",
+      "commissionedBy": [
+       "Ost-Berlin"
+      ],
+      "history": "Am symbolischen Parkeingangstor hat das Bezirksamt eine Informationstafel anbringen lassen, deren Text die Geschichte des Berges wie folgt darstellt: „Der Park, den Sie nun betreten, bedeckt eine Fläche von fast 29 ha. Noch um die Jahrhundertwende bestimmten hier landwirtschaftliche Flächen, Wiesen und ein Abfallplatz der Berliner Markthallen das Bild. Mit dem industriellen Aufschwung Berlins nach 1871 begann sich die Stadt bis in ihrem Grüngürtel auszudehnen. Zwischen Kniprode- und Oderbruchstraße entstanden nun Kleingärten und Einfamilienhäuser. Während des II. Weltkrieges flüchteten hierher die Menschen aus der Innenstadt vor den Bomben. Als nach 1945 der Aufbau begann, brachte man an diesen Ort Trümmerschutt aus dem Gebiet um den Alexanderplatz. Die Oderbruchkippe entstand und nahm rund 15 Millionen Kubikmeter Abraum auf. Das nunmehr bergige Gelände füllten die freiwilligen Helfer mit Mutterboden auf, säten Rasen und pflanzten Pioniergehölze. 1969 konnte die neu entstandene Naturlandschaft feierlich als Volkspark Prenzlauer Berg eingeweiht werden. Im Laufe der Zeit entstand das heute waldartige Biotop mit 60 % Gehölzfläche und 40 % Wiesen. Seit 1971 gibt es den botanischen Lehrpfad, seit 1997 das Feuchtbiotop und den Abenteuerspielplatz. Die Vogelwelt weist 57 Arten auf. Wildtiere bis hin zu Füchsen finden hier ihren Lebensraum. Als Gestalter des Parks wirkten bis 1999 die Gartenamtsleiter Dr. W. Zipperling, R. Zagrodnik und W. Krause.“"
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-anton-saefkow",
+   "name": "Volkspark Anton Saefkow",
+   "names": {
+    "en": "Anton Saefkow People's Park"
+   },
+   "category": "park",
+   "latitude": 52.537402,
+   "longitude": 13.440109,
+   "radius": 80,
+   "district": "Pankow",
+   "wikidata": "Q15853129",
+   "entry": {
+    "en": {
+     "title": "Volkspark Anton Saefkow",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Anton_Saefkow",
+     "text": "Der Volkspark Anton Saefkow liegt im Berliner Ortsteil Prenzlauer Berg des Bezirks Pankow. Er ist nach dem deutschen Kommunisten und Widerstandskämpfer gegen den Nationalsozialismus Anton Saefkow benannt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2011-2-8_PrBg_AMA_fec_%28114%29.JPG/960px-2011-2-8_PrBg_AMA_fec_%28114%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2011-2-8_PrBg_AMA_fec_(114).JPG",
+      "artist": "Angela M. Arnold (=44penguins)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Volkspark Anton Saefkow",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Anton_Saefkow",
+     "text": "Der Volkspark Anton Saefkow liegt im Berliner Ortsteil Prenzlauer Berg des Bezirks Pankow. Er ist nach dem deutschen Kommunisten und Widerstandskämpfer gegen den Nationalsozialismus Anton Saefkow benannt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2011-2-8_PrBg_AMA_fec_%28114%29.JPG/960px-2011-2-8_PrBg_AMA_fec_%28114%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2011-2-8_PrBg_AMA_fec_(114).JPG",
+      "artist": "Angela M. Arnold (=44penguins)",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1955,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q15853129",
+    "localized": {
+     "en": {
+      "built": "rubble piled 1948–1950, park 1955",
+      "commissionedBy": [
+       "East Berlin"
+      ],
+      "history": "Das Gebiet um den heutigen Park war bis zum Ende des 19. Jahrhunderts landwirtschaftliche Nutzfläche. Nach und nach entstanden Wohnhäuser und Industrie- und Verkehrsbauten, beispielsweise ein Zementwerk sowie der Güterbahnhof Greifswalder Straße. Nach dem Ende des Zweiten Weltkrieges ließ die Berliner Verwaltung zwischen 1948 und 1950 auf der Fläche Trümmer der abgeräumten Kriegsruinen und Schutt abladen. Dazu kamen Feldbahnen und Arbeitszüge der Berliner Straßenbahn als Trümmerbahnen sowie Lastkraftwagen zum Einsatz. Die Anlage wurde bis zu etwa 15 Meter aufgeschüttet und hügelig geformt, mit Oberboden bedeckt, begrünt und am 18. September 1955 als Park Gumbinner Grund eröffnet. Als Parkbasis kamen insgesamt rund 40.000 Kubikmeter Material zur Endlagerung. Der Name wurde von der daneben verlaufenden Gumbinner Straße abgeleitet.\n\nDrei Jahre später stellte man eine Büste des Widerstandskämpfers auf, die vom Bildhauer Hans Kies aus schwedischem Granit hergestellt worden war. Der Park erhielt genau elf Jahre nach dem Todestag von Anton Saefkow dessen Namen, zeitgleich mit der Umbenennung der Gumbinner Straße. Dem Park wird eine „stark stadtbildprägende Wirkung“ zugesprochen."
+     },
+     "de": {
+      "built": "Trümmerschutt aufgeschüttet 1948–1950, Park 1955",
+      "commissionedBy": [
+       "Ost-Berlin"
+      ],
+      "history": "Das Gebiet um den heutigen Park war bis zum Ende des 19. Jahrhunderts landwirtschaftliche Nutzfläche. Nach und nach entstanden Wohnhäuser und Industrie- und Verkehrsbauten, beispielsweise ein Zementwerk sowie der Güterbahnhof Greifswalder Straße. Nach dem Ende des Zweiten Weltkrieges ließ die Berliner Verwaltung zwischen 1948 und 1950 auf der Fläche Trümmer der abgeräumten Kriegsruinen und Schutt abladen. Dazu kamen Feldbahnen und Arbeitszüge der Berliner Straßenbahn als Trümmerbahnen sowie Lastkraftwagen zum Einsatz. Die Anlage wurde bis zu etwa 15 Meter aufgeschüttet und hügelig geformt, mit Oberboden bedeckt, begrünt und am 18. September 1955 als Park Gumbinner Grund eröffnet. Als Parkbasis kamen insgesamt rund 40.000 Kubikmeter Material zur Endlagerung. Der Name wurde von der daneben verlaufenden Gumbinner Straße abgeleitet.\n\nDrei Jahre später stellte man eine Büste des Widerstandskämpfers auf, die vom Bildhauer Hans Kies aus schwedischem Granit hergestellt worden war. Der Park erhielt genau elf Jahre nach dem Todestag von Anton Saefkow dessen Namen, zeitgleich mit der Umbenennung der Gumbinner Straße. Dem Park wird eine „stark stadtbildprägende Wirkung“ zugesprochen."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-am-weinbergsweg",
+   "name": "Volkspark am Weinbergsweg",
+   "names": {
+    "en": "Weinbergsweg People's Park"
+   },
+   "category": "park",
+   "latitude": 52.532374,
+   "longitude": 13.401282,
+   "radius": 60,
+   "district": "Mitte",
+   "wikidata": "Q1648437",
+   "entry": {
+    "en": {
+     "title": "Volkspark am Weinberg",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_am_Weinberg",
+     "text": "The Volkspark am Weinberg (also called Weinbergspark) is the only Volkspark (public park) in Berlin's Mitte locality in the district of the same name and covers an area of 4.3 hectares (11 acres). It is bordered by Weinbergsweg to the southeast, Brunnenstraße to the southwest, Veteranenstraße to the northwest and Fehrbelliner Straße to the northeast. The name Weinberg (vineyard) goes back to the vineyards that formerly occupied the hill on which the park is now situated. Since the late 1970s, the park has been designated as a garden monument (Gartendenkmal).",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Weinbergspark_juni_2024.jpg/960px-Weinbergspark_juni_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Weinbergspark_juni_2024.jpg",
+      "artist": "Traktorminze",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Volkspark am Weinbergsweg",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_am_Weinbergsweg",
+     "text": "Der Volkspark am Weinbergsweg in Berlin-Mitte ist ein als Gartendenkmal geschützter Stadtpark vor dem Rosenthaler Tor. 1956 angelegt auf einem im Zweiten Weltkrieg zerstörten Geschäfts- und Vergnügungsviertel, erstreckt sich der Park in Hanglage auf einem südwestlichen Ausläufer des Barnim. Der meist Weinbergspark genannte, vier Hektar große Park ist der kleinste Volkspark Berlins. Östlich angrenzend lag ein bis ins 18. Jahrhundert bewirtschafteter Weinberg.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Weinbergspark_juni_2024.jpg/960px-Weinbergspark_juni_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Weinbergspark_juni_2024.jpg",
+      "artist": "Traktorminze",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1954,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q1648437",
+    "localized": {
+     "en": {
+      "built": "1954–1956",
+      "architects": [
+       "Helmut Kruse"
+      ],
+      "commissionedBy": [
+       "East Berlin"
+      ],
+      "history": "A Gründerzeit (founders' period) development existed on the current park's location since the middle of the 18th century. In the area along the Invaliden- and Brunnenstraße, and from Fehrbelliner Straße up to the level of Zehdenicker Straße, was used as Mullberry plantation and housed the Villa Wollank. Later, the space was used as a garden pub and amusement site.\n\nFrom 1936, a part of the villa belonging to the park was leased to the city of Berlin and opened to the public. Several theatres opened on either side of the park, including the Walhalla-Theater with Carows Lachbühne. During the Second World War, Allied Air Raids from 1943 onwards destroyed the buildings and developments around the current Weinberg park, with the area being cleared of debris after the war. In 1954-1956, the park was constructed according to the plans of landscape architect Helmut Kruse, who planned a richly structured park with diverse design and utilisation areas taking into account the hillside location.\n\nBetween 1957 and 1958, the Café am Weinberg building was constructed on the elevated plateau, offering visitors a panoramic view of the park. The building was designed by Hans Jahrig and Max Kowohl. In the southwestern corner of the park, a kidney-shaped pond was laid out, surrounded by a central lawn for sunbathing. The park occupied a special position in the Berlin green plan of the 1950s, as it is the only park of its size and consistently independent formal form, at a time when the restoration or renewal of war-damaged parks was the city's main focus."
+     },
+     "de": {
+      "built": "1954–1956",
+      "architects": [
+       "Helmut Kruse"
+      ],
+      "commissionedBy": [
+       "Ost-Berlin"
+      ],
+      "history": "Östlich des heutigen Parks war der Hang spätestens ab dem 16. Jahrhundert als Weinberg und ab Mitte des 18. Jahrhunderts auch gastronomisch bewirtschaftet. Ab 1801 in Besitz der Familie Wollank, waren zwischen 1840 und 1943 am Weinbergsweg mehrere große Theater und Lichtspielhäuser ansässig, darunter das Vorstädtische Theater, das National-Theater, sowie später das Walhalla-Theater mit Carow’s Lachbühne. Die westliche Hälfte des heutigen Parks an der Brunnen- und Veteranenstraße wurde ab Mitte des 19. Jahrhunderts mit gründerzeitlichen Wohn- und Geschäftshäusern bebaut, im Norden, inmitten eines großen Gartens an der Fehrbelliner Straße, befand sich ab 1875 die Villa Wollank. Nach der Zerstörung fast aller Gebäude im Zweiten Weltkrieg wurde der Park 1954–1956 neu angelegt.\n\nAuf einem Gebiet zwischen dem heutigen Weinbergsweg und der Choriner Straße befand sich ab der Reformationszeit ein Weinberg:\n\nNach einem Bankrott Engels war der Weinberg über 30 Jahre hinweg als Engelsche Verlassenheit bekannt, bevor er 1666 in den Besitz des Adelsgeschlechts von Sparr kam, 1668 verkaufte der preußische Generalfeldmarschall Otto Christoph von Sparr den damals von Contributionalen befreiten Weinberg an den Freiherrn Christoph Caspar von Blumenthal. Auf dem Anwesen befand sich zu dieser Zeit bereits ein Belvedere, gelegen östlich des heutigen Weinbergsweg 6/7, weiter oben am Hang ließ Blumenthal zusätzlich einen dreigeschossigen Aussichtsturm errichten. Ab 1720 war ein größerer Gebäudekomplex am Ort des heutigen Weinbergsweg kartiert. 1737 wurde die Berliner Akzisemauer errichtet und der Weinberg befand sich nurmehr wenige Schritte außerhalb der Stadt nordöstlich des Rosenthaler Thores."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-wuhlheide",
+   "name": "Volkspark Wuhlheide",
+   "names": {
+    "en": "Wuhlheide People's Park"
+   },
+   "category": "park",
+   "latitude": 52.466667,
+   "longitude": 13.526389,
+   "radius": 150,
+   "district": "Treptow-Köpenick",
+   "wikidata": "Q2532136",
+   "entry": {
+    "en": {
+     "title": "Volkspark Wuhlheide",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Wuhlheide",
+     "text": "Volkspark Wuhlheide (often simply Wuhlheide) is a large public forest park in south eastern Berlin, Germany. Laid out mainly between the 1920s and 1932 under garden director Ernst Harrich, it combines woodland and designed recreation areas. During the former German Democratic Republic (GDR) period its eastern section operated as the youth oriented Pionierpark Ernst Thälmann (1950 – 1990). Within the park are the children’s park railway, the leisure and education complex now known as FEZ Berlin (opened in 1979 as the Pionierpalast; operating as FEZ since 1990), and the listed open air amphitheatre Parkbühne Wuhlheide.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Wuhlheide_hauptweg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wuhlheide_hauptweg.jpg",
+      "artist": "Queryzo",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    },
+    "de": {
+     "title": "Volkspark Wuhlheide",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Wuhlheide",
+     "text": "Der Volkspark Wuhlheide ist eine Parkanlage in der Berliner Wuhlheide, einem Waldgebiet im Ortsteil Oberschöneweide. Seit seiner Anlage in den 1920er Jahren bis heute wurde er häufig umgebaut oder umgenutzt, manchmal auch nur Teile des großen Areals.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Wuhlheide_hauptweg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wuhlheide_hauptweg.jpg",
+      "artist": "Queryzo",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   "facts": {
+    "year": 1924,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q2532136",
+    "localized": {
+     "en": {
+      "built": "1924–1932, Pioneer Park (today FEZ) from 1950",
+      "architects": [
+       "Ernst Harrich"
+      ],
+      "history": "The Wuhlheide forms part of a historic forest belt in Berlin’s east; in 1911 the Greater Berlin association acquired land in the area for drinking water purposes, with obligations to preserve forest and create a public park. After 1919 the Treptow gardens authority resumed planning a combined public forest and landscape park; the city assembly approved the project in 1922, and Ernst Harrich produced plans in 1923 (supplemented in 1924). Implementation continued until 1932, merging quiet woodland with open lawns and sports/play fields.\n\nWar damage and subsequent Soviet military use altered parts of the landscape after 1945. From about 1950, following Soviet models, the eastern section was converted into the Pionier- und Kulturpark Ernst Thälmann (Pioneer's and Culture park Ernst Thälmann) for state youth work, including a children’s railway.\n\nThe large open air stage (later Parkbühne Wuhlheide) was built on rubble mounds for the 3rd World Festival of Youth and Students in summer 1951; the opening ceremony took place on 27 July 1951 under (East) Berlin's mayor Friedrich Ebert.\n\nIn 1979, the Pionierpalast Ernst Thälmann opened within the park as a central venue for youth education and leisure.\n\nAfter 1990, restoration and reactivation of facilities progressed. The open air stage, protected as a garden monument, was renovated in 1996–1997 (architect Werner Weickenmeier), adding a permanent tented roof and modern visitor infrastructure; it reopened in June 1996.\n\nSince 1990, the former Pionierpalast has operated as the FEZ Berlin (Abbreviation for Freizeit- und Erholungszentrum; English: Leisure and Recreation Center), a major children's and youth complex. In May 2025 the FEZ complex was formally listed as a monument by the State Monuments Office (Landesdenkmalamt) Berlin."
+     },
+     "de": {
+      "built": "1924–1932, Pionierpark (heute FEZ) ab 1950",
+      "architects": [
+       "Ernst Harrich"
+      ],
+      "history": "Der Volkspark Wuhlheide entstand zwischen 1924 und 1932 nach Plänen des damaligen Treptower Gartendirektors Ernst Harrich. Mit der Errichtung des Volks- und Waldparks Wuhlheide sollten über die Verbindung von Wald und Park die unterschiedlichsten Wünsche und Ansprüche an die Nutzung des städtischen Waldgebietes berücksichtigt werden. Das gartenbauliche Konzept sah landschaftlich geprägte Ruhezonen mit abwechslungsreichen Waldbildern für die stille Erholung ebenso vor wie Bereiche für die aktive Erholung. So wurden neben Sport- und Spielwiesen, Kinderspiel- und Sportplätzen auch ein Tanzplatz, ein Planschbecken, ein Rodelhang und ein Freibad (Licht- und Luftbad) errichtet. Gebäude und Terrassen aus Naturstein und Rosenspaliere machten den Park zum beliebten Treffpunkt für die Bewohner der nahegelegenen Ortsteile Oberschöneweide und Karlshorst. Mit der Verschmelzung von intensiv genutztem Park und naturnahem Wald wurde die im Rahmen der „Volksparkbewegung“ der 1920er Jahre entstandene Waldparkidee verwirklicht. Der Volkspark Wuhlheide war einer der drei größten Waldparks, die in dieser Zeit entstanden.\n\nMit dem Zweiten Weltkrieg begann der Verfall des Parks. Auf dem Gelände wurde zunächst ein Barackenlager für Zwangsarbeiter errichtet. Der Bau von Flak-Stellungen, eines kleineren Luftschutzbunkers an der Straße An der Wuhlheide sowie die damit einhergehenden Kriegshandlungen führten zur Zerstörung vieler Parkbereiche und -gebäude.\n\nNach 1945 wurden zudem große Bereiche des Parks – unter anderem das Zwangsarbeiterlager – als Militärlager der sowjetischen Stadtkommandantur beschlagnahmt und später zu einem Kasernengelände der Gruppe der Sowjetischen Streitkräfte in Deutschland ausgebaut."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-hasenheide",
+   "name": "Volkspark Hasenheide",
+   "names": {
+    "en": "Hasenheide People's Park"
+   },
+   "category": "park",
+   "latitude": 52.484505,
+   "longitude": 13.416731,
+   "radius": 120,
+   "district": "Neukölln",
+   "wikidata": "Q2027549",
+   "entry": {
+    "en": {
+     "title": "Volkspark Hasenheide",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Hasenheide",
+     "text": "The Volkspark Hasenheide is a park of around fifty hectares in the Berlin quarter of Neukölln on the border with Kreuzberg. The name of the park goes back to the use of the area as a rabbit enclosure from 1678. The Great Elector, Frederick William, hunted there.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg/960px-Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    },
+    "de": {
+     "title": "Volkspark Hasenheide",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Hasenheide",
+     "text": "Die Hasenheide ist ein rund 50 Hektar großer Park im Berliner Ortsteil Neukölln an der Grenze zu Kreuzberg.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg/960px-Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tempelhofer_Feld_asv2019-09_img5.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1678,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q2027549",
+    "localized": {
+     "en": {
+      "built": "hare enclosure from 1678, Jahn's gymnastics ground 1811, people's park 1936–1954",
+      "opened": "1954 (people's park)",
+      "architects": [
+       "Kurt Pöthig (park)"
+      ],
+      "history": "Long before the planning for Hasenheide as a park, there was a cemetery located there. Originating in 1798, it was the first Muslim burial place near Berlin. Turks who died in Berlin were buried there.\n\nThe first Turnplatz, or open-air gymnasium, was opened here by Friederich Ludwig Jahn, in 1811. However, the impressive wooden exercise structures were taken down in 1819 because of political turmoil.\n\nIn 1904, Hasenheide was transferred from the then Teltow district to Rixdorf. As early as the 1920s, there were plans to turn the area, with its old trees, into a public park. Construction began 1936, only after the monument to the father of the German gymnastics movement, Friederich Ludwig Jahn, was moved to a new location. By 1939, only an eastern section of the park had been completed. In the same year, the city of Berlin purchased around 26 hectares of Hasenheide for 522,987 Marks.\n\nDuring the Second World War, there were plans to build a pair of flak towers in Hasenheide. They were meant to be the fourth pair, adding to the existing ones in the Tiergarten, Volkspark Friedrichshain and Volkspark Humboldthain. However, they were never built.\n\nAfter the end of the Second World War, 700,000 m3 of rubble were used to create a hill in the western part of Hasenheide called the Rixdorfer Höhe (en: Rixdorf Height). It towers around the surrounding area, reaching a height of 68 m above sea level. Until around 1950, the US Army used the area as a shooting range.\n\nThe area was again planned as a park and opened as such on June 7, 1954. The shooting range was removed and the area was landscaped according to the plans of Neukölln gardening authority, Kurt Pöthig.\n\nFounded in 2009, the park now has a tree nature trail with trees of the year. Each year a new tree is added to expand the trail."
+     },
+     "de": {
+      "built": "Hasengehege ab 1678, Jahns Turnplatz 1811, Volkspark 1936–1954",
+      "opened": "1954 (Volkspark)",
+      "architects": [
+       "Kurt Pöthig (Park)"
+      ],
+      "history": "Der Name des Parks geht auf die Nutzung des Geländes als Hasengehege ab 1678 zurück. Der Große Kurfürst ging hier zur Jagd. Von 1816 bis 1821 gehörte die Hasenheide, zusammen mit dem Weichbild der Stadt Berlin und dem Tiergarten zum kleinen, kurzlebigen Regierungsbezirk Berlin.\n\nAm 19. Juni 1811 eröffnete Friedrich Ludwig Jahn hier den ersten Turnplatz in Preußen. Noch heute erinnert das Jahndenkmal am nördlichen Eingang des Parks an den sogenannten Turnvater und daran, dass die deutsche Turnbewegung hier ihren Anfang nahm. Im Jahr 1886 kam es hier zum Duell zwischen dem Offizier Armand von Ardenne und dem Richter Emil Hartwich."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-jungfernheide",
+   "name": "Volkspark Jungfernheide",
+   "names": {
+    "en": "Jungfernheide People's Park"
+   },
+   "category": "park",
+   "latitude": 52.543889,
+   "longitude": 13.290833,
+   "radius": 120,
+   "district": "Charlottenburg-Wilmersdorf",
+   "wikidata": "Q1713427",
+   "entry": {
+    "en": {
+     "title": "Jungfernheide",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jungfernheide",
+     "text": "Jungfernheide is an area of forest and heathland located in Berlin in the present-day district of Charlottenburg-Nord, a locality of the borough of Charlottenburg-Wilmersdorf. Formerly a large forested area, it was progressively reduced in size through development and military use. The recently closed Tegel Airport now divides the remainder, with Volkspark Jungfernheide (Jungfernheidepark) to the south, and a larger still-forested region between the airport and Lake Tegel.\n\nWith the creation of Greater Berlin in 1920, Charlottenburg was joined with the former districts of Heerstraße and Jungfernheide to become the seventh district of Berlin.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jungfernheide_um_1820.jpg/960px-Jungfernheide_um_1820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Jungfernheide_um_1820.jpg",
+      "artist": "Mehlitz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    "de": {
+     "title": "Jungfernheide",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Jungfernheide",
+     "text": "Die Jungfernheide ist ein Wald östlich von Spandau. Das ehemals sehr ausgedehnte Forstgebiet wurde zwischen etwa 1895 und 1960 stark verkleinert. Im Süden entstanden die neuen Ortsteile Siemensstadt und Charlottenburg-Nord. Ein großes zentrales Gebiet wurde zum Flughafen Berlin-Tegel. Nur ein kleiner Teil im Norden westlich vom Flughafensee ist heute noch als Forst erhalten.\n\nDie Schule an der Jungfernheide, eine integrierte Sekundarschule im Ortsteil Siemensstadt\n\nSeit 2001 ist Jungfernheide der Name einer Ortslage in Berlin-Charlottenburg-Nord. Von 1904 bis 1920 war Jungfernheide der Name eines Gutsbezirks im Kreis Niederbarnim.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jungfernheide_um_1820.jpg/960px-Jungfernheide_um_1820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Jungfernheide_um_1820.jpg",
+      "artist": "Mehlitz",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1920,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q1713427",
+    "localized": {
+     "en": {
+      "built": "1920–1927",
+      "architects": [
+       "Erwin Barth"
+      ],
+      "history": "The forest and heathland located east of Spandau were used as a royal hunting ground until 1800. In 1823, the forest areas of Charlottenburg and Tegel were designated as an estate (Gutsbezirk).\n\nBeginning in 1824, the Jungfernheide was used for military drills and shooting grounds. In 1828, the Reinickendorf artillery grounds were relocated here by Frederick William III of Prussia. Barracks were constructed between 1896 and 1901 for the airshipmen battalion Luftschiffer-Bataillon Berlin-Jungfernheide.\n\nThe railway station Berlin Jungfernheide station was opened in 1877. In this year, the western section of the Berlin Ringbahn was also completed, which was primarily built for military purposes. S-train service between Jungfernheide and the Berlin Sonnenallee station stopped from 1980 until 1997 due in part to the Berlin Wall. Since reopening, Jungfernheide has served as an important junction in the northwest of Berlin, offering transfers between the Ringbahn, the U7 (Berlin U-Bahn), regional trains, local and express buses to the nearby Tegel Airport. Tegel Airport was built after World War II in the heathland of the Jungfernheide.\n\nIn 1896, the Jungfernheide waterworks were opened, providing drinking water from Lake Tegel. The plant has been mothballed since 2001."
+     },
+     "de": {
+      "built": "1920–1927",
+      "architects": [
+       "Erwin Barth"
+      ],
+      "history": "Das östlich von Spandau gelegene Waldgebiet wurde bis um 1800 als kurfürstliches und königliches Jagdrevier genutzt. Entsprechend dem Sprachgebrauch im östlichen Deutschland wurde dieses Waldgebiet als „Heide“ bezeichnet. Am 28. Mai 1813 wurden in der Jungfernheide letztmals in Preußen Todesurteile durch Verbrennen auf dem Scheiterhaufen vollstreckt. Im Jahr 1823 wurden aus den Forstrevieren Charlottenburg und Tegel die Gutsbezirke Tegeler Forst und Jungfernheide gebildet.\n\nAb 1824 befanden sich Exerzier- und Schießplätze in der Jungfernheide. Unter anderem wurde 1828 der Reinickendorfer Artillerie-Schießplatz von König Friedrich Wilhelm III. hierher verlegt. Zwischen 1896 und 1901 wurden in der Jungfernheide Kasernenbauten (Architekt: Feuerstein) für das Luftschiffer-Bataillon Berlin-Jungfernheide errichtet. In den 1930er Jahren wurde auf dem ehemals militärisch genutzten Gelände ein privat betriebener Raketenflugplatz betrieben.\n\nDer Bahnhof Jungfernheide wurde 1877 eröffnet. In diesem Jahr wurde der westliche Teil der Ringbahn vollendet, der vor allem für militärische Zwecke gebaut worden war. Er führte etwa 500 Meter am damaligen westlichen Stadtrand vorbei. Der Bahnhof, von dem seit 1980 mit der Stilllegung der Strecke Sonnenallee – Jungfernheide keine S-Bahn mehr fuhr, entwickelte sich seit der Wiedereröffnung im Jahr 1997 zu einem wichtigen Verkehrsknotenpunkt im Nordwesten Berlins. Hier gibt es Umsteigemöglichkeiten zwischen den S-Bahn-Linien S41 und S42, der U-Bahn-Linie U7, Regionalzügen und Bussen, darunter ehemals Schnellbusse zum nahegelegenen damaligen Flughafen Tegel. Der Flughafen entstand nach dem Zweiten Weltkrieg in der eigentlichen Jungfernheide."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-wilmersdorf",
+   "name": "Volkspark Wilmersdorf",
+   "names": {
+    "en": "Wilmersdorf People's Park"
+   },
+   "category": "park",
+   "latitude": 52.483385,
+   "longitude": 13.325504,
+   "radius": 100,
+   "district": "Charlottenburg-Wilmersdorf",
+   "wikidata": "Q1371159",
+   "entry": {
+    "en": {
+     "title": "Volkspark Wilmersdorf",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Wilmersdorf",
+     "text": "Volkspark Wilmersdorf is a public park in the Charlottenburg-Wilmersdorf borough of Berlin, Germany. Together with the adjacent Rudolph Wilde Park in Tempelhof-Schöneberg, it forms a linear green corridor about 2.5 km (1.6 mi) long and roughly 150 m (490 ft) wide across south-western Berlin. The Wilmersdorf section covers about 12.3 ha (30 acres) and includes the elongated Fennsee at its western end as well as sports fields near Bundesallee.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/VolksparkWilmersdorf1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:VolksparkWilmersdorf1.JPG",
+      "artist": "Lienhard Schulz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    },
+    "de": {
+     "title": "Volkspark Wilmersdorf",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Wilmersdorf",
+     "text": "Die öffentliche Grün- und Erholungsanlage Volkspark Wilmersdorf liegt im Ortsteil Wilmersdorf des Berliner Bezirks Charlottenburg-Wilmersdorf nahe der Straße Wilhelmsaue, dem ehemaligen Ortskern von Alt-Wilmersdorf. Gemeinsam mit dem benachbarten Schöneberger Rudolph-Wilde-Park bildet der Volkspark einen insgesamt rund 2,5 Kilometer langen und nur rund 150 Meter breiten innerstädtischen Grünzug. Davon beträgt der Wilmersdorfer Anteil rund 1850 Meter, der sich vom Rudolph-Wilde-Park an der Kufsteiner Straße im Osten bis zum Stadtring im Westen erstreckt. Zum Park, mit 12,3 Hektar Wilmersdorfs größter Grünanlage, gehören der Fennsee am westlichen Ausgang sowie zwei Sportplätze zwischen der Uhlandstraße und der Bundesallee, an deren Stelle sich der Wilmersdorfer See befand.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/VolksparkWilmersdorf1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:VolksparkWilmersdorf1.JPG",
+      "artist": "Lienhard Schulz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   "facts": {
+    "year": 1913,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q1371159",
+    "localized": {
+     "en": {
+      "built": "1913–1920, middle part 1933–1936",
+      "architects": [
+       "Richard Thieme"
+      ],
+      "commissionedBy": [
+       "City of Wilmersdorf"
+      ],
+      "history": "Plans for a \"Seepark\" (lake park) in the low lying glacial channel were pursued from the late 19th century and placed under the direction of municipal head gardener Richard Thieme in 1904. Construction progressed in stages: parts were laid out in 1912/13; further sections were built up to 1920 and, after redesign, between 1933 and 1936. The former Wilmersdorfer See, once used for bathing, silted up and was finally filled in during the early 1920s; the area later hosted sports grounds.\n\nDuring the interwar and Nazi era, the park was commonly referred to as Hindenburgpark. Contemporary plans and municipal materials from the 1920s–30s use that name, as well as the annual report of the Städtische Oberrealschule am Hindenburgpark (Municipal Upper Secondary School from the Hindenburg park), in 1933/34."
+     },
+     "de": {
+      "built": "1913–1920, Mittelteil 1933–1936",
+      "architects": [
+       "Richard Thieme"
+      ],
+      "commissionedBy": [
+       "Stadt Wilmersdorf"
+      ],
+      "history": "Der Park war ein ehrgeiziges Projekt der wohlhabenden Gemeinde Deutsch-Wilmersdorf (Stadtrechte 1906). Die seit 1899 verfolgte Planung des „Seeparks“ lag seit 1904 in den Händen des Gemeinde-Obergärtners Richard Thieme.\n\nZwischen Blisse- und Rudolstädter Straße wurde nach 1903 in der nicht bebaubaren Fennrinne ein Regenauffangbecken ausgehoben (Fennsee). Der Wilmersdorfer See verlandete zunehmend. Der Gesamtentwurf Thiemes von 1912 sah eine Gestaltung im gemischten Parkstil des 19. Jahrhunderts vor und war in drei Teile untergliedert.\n\nTeil A vom bereits zwischen 1910 und 1912 angelegten Rudolph-Wilde-Park in Schöneberg (Grenze: Kufsteiner Straße) über die Prinzregentenstraße bis zur Kaiserallee (heute: Bundesallee), 1913 ausgeführt\n\nTeil B von der Kaiserallee bis zur Augustastraße (heute: Blissestraße), erst in den Jahren 1933 bis 1936 nach neuem Entwurf ausgeführt\n\nTeil C von der Augustastraße bis zur Rudolstädter Straße, von 1913 bis 1920 ausgeführt\n\nZwischen 1917 und 1945 hieß der Volkspark Wilmersdorf Hindenburgpark."
+     }
+    }
+   }
+  },
+  {
+   "id": "volkspark-mariendorf",
+   "name": "Volkspark Mariendorf",
+   "names": {
+    "en": "Mariendorf People's Park"
+   },
+   "category": "park",
+   "latitude": 52.442471,
+   "longitude": 13.389738,
+   "radius": 100,
+   "district": "Tempelhof-Schöneberg",
+   "wikidata": "Q427819",
+   "entry": {
+    "en": {
+     "title": "Volkspark Mariendorf",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkspark_Mariendorf",
+     "text": "The Volkspark Mariendorf is a park located in the Mariendorf part of Berlin's borough Tempelhof-Schöneberg, and was built between 1923 and 1935. It covers approximately 13 hectares. The landscape architect was Ernst A. Harrich.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg/960px-Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg",
+      "artist": "Noop1958",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Volkspark Mariendorf",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Volkspark_Mariendorf",
+     "text": "Der Volkspark Mariendorf ist ein Gartendenkmal im Berliner Bezirk Tempelhof-Schöneberg, Ortsteil Mariendorf, und wurde mit Unterbrechungen zwischen 1923 und 1931 erbaut. Zu der Parkanlage gehören ein kleiner Hang (der auch als Rodelberg dient), der an drei Seiten eingefasste Blümelteich (ca. 12.500 m², siehe Bild), drei weitgehend naturbelassene und umpflanzte Teiche (Dillgesteich, Kleiner Teich und Eckernpfuhl) sowie ein Rosengarten.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg/960px-Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCmelteich_im_Volkspark_Mariendorf.jpg",
+      "artist": "Noop1958",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1923,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q427819",
+    "localized": {
+     "en": {
+      "built": "1923–1931",
+      "opened": "1931",
+      "architects": [
+       "Erwin Barth",
+       "Rudolf Fischer"
+      ],
+      "commissionedBy": [
+       "City of Berlin"
+      ]
+     },
+     "de": {
+      "built": "1923–1931",
+      "opened": "1931",
+      "architects": [
+       "Erwin Barth",
+       "Rudolf Fischer"
+      ],
+      "commissionedBy": [
+       "Stadt Berlin"
+      ],
+      "history": "Der Volkspark bildet die größte zusammenhängende Grünfläche Mariendorfs und ist als Grün- und Freifläche angelegt. Im ersten Bebauungsplan aus dem Jahr 1906 war er nicht vorgesehen. Das Gebiet sollte durch Straßen erschlossen und anschließend bebaut werden.\n\nBereits ein Jahr später schlug der Gemeindevorsteher Wilhelm Hugo Westphal vor, einen Gemeindepark zu realisieren. Ab 1908 wurden die ersten Grundstücke aufgekauft, 1909 nahm die Gemeinde eine Anleihe für den Grunderwerb auf und kaufte die Teiche des Gasthofbesitzers Georg Freiberg. Die ersten Entwürfe (u. a. 1914 im Gesamtbebauungsplan für Mariendorf von Bruno Möhring) für einen Park wurden von 1912 bis 1914 in der Amtszeit des Bürgermeisters Karl Prühß entwickelt. Der Erste Weltkrieg stoppte die Umsetzung. Auch eine Bürgerinitiative aus Mariendorfer Grundbesitzern zeigte kein Interesse am Grün, sie favorisierten die Besiedlung des Terrains.\n\nAlte Ansichtskarten, die zum Beispiel Café, Restaurant und sogar eine Ruderbootstation am Blümelteich zeigen, belegen, dass das Gelände zur Freizeiterholung genutzt wurde. Auch ein 60 Meter hoher Rodelberg war bereits vorhanden. Er war in den Jahren 1927–1929 im Rahmen eines Notstandsprogramms durch Ablagerung von Hausmüll und Aushub vom Straßen- und U-Bahn-Bau entstanden und wurde von 1952 bis 1954 durch Trümmer und Schutt um zehn Meter erhöht."
+     }
+    }
+   }
+  },
+  {
+   "id": "tiergarten",
+   "name": "Großer Tiergarten",
+   "names": {
+    "en": "Tiergarten"
+   },
+   "category": "park",
+   "latitude": 52.513333,
+   "longitude": 13.358333,
+   "radius": 150,
+   "district": "Mitte",
+   "wikidata": "Q694020",
+   "entry": {
+    "en": {
+     "title": "Tiergarten (park)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tiergarten_(park)",
+     "text": "The Tiergarten, formal German name: Großer Tiergarten (English: Greater Animal Garden, or deer park, game hunting park), is a prominent park in Berlin's inner-city area, located completely in the district of the same name. It is one of the most popular parks in the city and at 210 hectares (520 acres) in size, is among the largest urban gardens in Germany. Only the Tempelhofer Park (previously Berlin's Tempelhof airport) and Munich's Englischer Garten are larger.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg",
+      "artist": "beedubz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    },
+    "de": {
+     "title": "Großer Tiergarten",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Tiergarten",
+     "text": "Der Große Tiergarten in Berlin ist eine zentral im Ortsteil Tiergarten des Bezirks Mitte gelegene Parkanlage, die sich auf 210 Hektar (2,1 km²) erstreckt. Einige breite Straßen durchschneiden den Park, darunter die Straße des 17. Juni; sie kreuzen sich am Großen Stern, in dessen Mitte die Siegessäule steht.",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tiergarten_Siegess%C3%A4ule_Luftansicht.jpg",
+      "artist": "beedubz",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   "facts": {
+    "year": 1742,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q694020",
+    "localized": {
+     "en": {
+      "built": "hunting ground from 1527, pleasure park from 1742, redesigned 1833–1840",
+      "architects": [
+       "Georg Wenzeslaus von Knobelsdorff",
+       "Peter Joseph Lenné (redesign, 1840)"
+      ],
+      "commissionedBy": [
+       "Frederick II"
+      ],
+      "history": "The beginnings of the Tiergarten can be traced back to 1527. It was founded as a hunting area for the Elector of Brandenburg, and was situated to the west of the Cölln city wall, which was the sister town of Old Berlin. It also sat in the same vicinity as the City Palace (Stadtschloss). In 1530 the expansion began; acres of land were purchased and the garden began to expand towards the north and west. The total area extended beyond the current Tiergarten, and the forests were perfect for hunting deer and other wild animals (Tiergarten literally translates as animal garden). The Elector of Brandenburg had wild animals placed within the Tiergarten, which was fenced off from the outside to prevent the creatures from escaping, and was the main hunting ground for the electors of Brandenburg. This hobby, however, began to fade away as the city of Berlin began to expand and the hunting area shrank to accommodate the growth.\n\nFrederick Wilhelm I (1688–1740), Elector of Brandenburg (1713–1740), feeling the need to bring change to his private hunting grounds, built many structures that are still visible today. As the King was expanding Unter den Linden, a roadway that connected the City Palace and the Tiergarten, he had a swathe of forest removed in order to connect his castle to the newly built Charlottenburg Palace. Der Große Stern, the central square of the Tiergarten, and Kurfürstenplatz, the electoral plaza, were added, with seven and eight boulevards respectively. This is seen as the beginning of a transformation in the Tiergarten, a movement from the king's personal hunting territory to a forest park designed for the people."
+     },
+     "de": {
+      "built": "Jagdrevier ab 1527, Lustpark ab 1742, Neugestaltung 1833–1840",
+      "architects": [
+       "Georg Wenzeslaus von Knobelsdorff",
+       "Peter Joseph Lenné (Neugestaltung, 1840)"
+      ],
+      "commissionedBy": [
+       "Friedrich II."
+      ],
+      "history": "Ein erster Tiergarten wurde schon 1527 an anderer Stelle angelegt, nämlich in der Nähe des Berliner Schlosses, westlich der Berliner Stadtmauer. Das kleine Gebiet wurde seit 1530 nach Westen und Norden hin durch Zukäufe erweitert, bis zu den Grenzen des heutigen Tiergartens und darüber hinaus. Man setzte Wildtiere aus und hinderte sie durch Zäune daran, auf die umliegenden Äcker zu entweichen. Das Gelände diente als Jagdpark der Kurfürsten von Brandenburg. Als die Stadt Berlin wuchs, wurde das Jagdgebiet nach und nach verkleinert.\n\nIn der Regierungszeit Friedrichs I. entstanden Strukturen, die bis heute sichtbar sind. In Verlängerung der Allee Unter den Linden wurde eine breite Schneise durch den Tiergarten geschlagen, als Verbindung zwischen dem Stadtschloss und dem zwischen 1695 und 1699 erbauten Schloss Charlottenburg. Der Große Stern mit acht und der Kurfürstenplatz mit sieben Alleen wurden angelegt. Damit begann die allmähliche Umwandlung des Wildreviers in einen zur Erholung bestimmten Waldpark."
+     }
+    }
+   }
+  },
+  {
+   "id": "treptower-park",
+   "name": "Treptower Park",
+   "category": "park",
+   "latitude": 52.490278,
+   "longitude": 13.47,
+   "radius": 100,
+   "district": "Treptow-Köpenick",
+   "wikidata": "Q666937",
+   "entry": {
+    "en": {
+     "title": "Treptower Park",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Treptower_Park",
+     "text": "Der Treptower Park, angelegt in der zweiten Hälfte des 19. Jahrhunderts, liegt direkt an der Spree im Ortsteil Alt-Treptow des Bezirks Treptow-Köpenick in Berlin. Im Park befinden sich die Archenhold-Sternwarte und das Sowjetische Ehrenmal mit Soldatenfriedhof.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Treptower_Park_-_Wiese.jpg/960px-Berlin_Treptower_Park_-_Wiese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Treptower_Park_-_Wiese.jpg",
+      "artist": "Andreas Steinhoff",
+      "license": "Attribution"
+     }
+    },
+    "de": {
+     "title": "Treptower Park",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Treptower_Park",
+     "text": "Der Treptower Park, angelegt in der zweiten Hälfte des 19. Jahrhunderts, liegt direkt an der Spree im Ortsteil Alt-Treptow des Bezirks Treptow-Köpenick in Berlin. Im Park befinden sich die Archenhold-Sternwarte und das Sowjetische Ehrenmal mit Soldatenfriedhof.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Treptower_Park_-_Wiese.jpg/960px-Berlin_Treptower_Park_-_Wiese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Treptower_Park_-_Wiese.jpg",
+      "artist": "Andreas Steinhoff",
+      "license": "Attribution"
+     }
+    }
+   },
+   "facts": {
+    "year": 1876,
+    "sector": "east",
+    "wikidata": "https://www.wikidata.org/wiki/Q666937",
+    "localized": {
+     "en": {
+      "built": "1876–1888",
+      "opened": "1888",
+      "architects": [
+       "Gustav Meyer"
+      ],
+      "commissionedBy": [
+       "City of Berlin"
+      ],
+      "history": "Der 88,2 Hektar große Park wurde 1876–1888 nach Plänen des Städtischen Gartendirektors Gustav Meyer angelegt. Als Vorläufer gilt die von Johann Peter Paul Bouché begründete „geregelte Anpflanzung von Gehölzen bei Treptow“. Er ist eine von vier Berliner Parkanlagen, die aus dem 19. Jahrhundert erhalten geblieben sind. Die übrigen drei sind der Volkspark Friedrichshain von 1846, der Volkspark Humboldthain aus dem Jahr 1869 und der Viktoriapark aus dem Jahr 1894. Sie alle entstanden, um der wachsenden Bevölkerung der Stadt Berlin ausreichende Naherholungsflächen zu bieten."
+     },
+     "de": {
+      "built": "1876–1888",
+      "opened": "1888",
+      "architects": [
+       "Gustav Meyer"
+      ],
+      "commissionedBy": [
+       "Stadt Berlin"
+      ],
+      "history": "Der 88,2 Hektar große Park wurde 1876–1888 nach Plänen des Städtischen Gartendirektors Gustav Meyer angelegt. Als Vorläufer gilt die von Johann Peter Paul Bouché begründete „geregelte Anpflanzung von Gehölzen bei Treptow“. Er ist eine von vier Berliner Parkanlagen, die aus dem 19. Jahrhundert erhalten geblieben sind. Die übrigen drei sind der Volkspark Friedrichshain von 1846, der Volkspark Humboldthain aus dem Jahr 1869 und der Viktoriapark aus dem Jahr 1894. Sie alle entstanden, um der wachsenden Bevölkerung der Stadt Berlin ausreichende Naherholungsflächen zu bieten."
+     }
+    }
+   }
+  },
+  {
+   "id": "viktoriapark",
+   "name": "Viktoriapark",
+   "names": {
+    "en": "Victoria Park"
+   },
+   "category": "park",
+   "latitude": 52.488889,
+   "longitude": 13.380556,
+   "radius": 80,
+   "district": "Friedrichshain-Kreuzberg",
+   "wikidata": "Q566495",
+   "entry": {
+    "en": {
+     "title": "Viktoriapark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Viktoriapark",
+     "text": "The Viktoriapark (English: Victoria Park) is an urban park in the locality of Kreuzberg in Berlin, Germany. It opened in 1894 and is named after the British princess and later Queen of Prussia Victoria.\n\nIt is situated on the Tempelhofer Berge range, forming the northern slope of the ground moraine Teltow Plateau, overlooking the glacial valley with Berlin's city centre. The major landmark of the park is a cast iron monument of 1815 dedicated by King Frederick William III of Prussia to the liberation wars (Befreiungskriege) fought at the end of the War of the Sixth coalition against France in the course of the Napoleonic Wars. It provides an excellent viewpoint over much of the central and southern portions of the city. In summer an artificial waterfall originates at the foot of the monument and continues down the hillside to the intersection of Großbeerenstraße and Kreuzbergstraße.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Viktoriapark_B-Kreuzberg_06-2017_img1.jpg/960px-Viktoriapark_B-Kreuzberg_06-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Viktoriapark_B-Kreuzberg_06-2017_img1.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    },
+    "de": {
+     "title": "Viktoriapark",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Viktoriapark",
+     "text": "Der Viktoriapark ist eine Grünanlage von 12,8 Hektar Fläche auf dem Kreuzberg, der höchsten natürlichen Erhebung der Berliner Innenstadt. Er liegt im Ortsteil Kreuzberg des Bezirks Friedrichshain-Kreuzberg. Der Park wurde zu Ehren Kaiserin Victorias benannt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Viktoriapark_B-Kreuzberg_06-2017_img1.jpg/960px-Viktoriapark_B-Kreuzberg_06-2017_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Viktoriapark_B-Kreuzberg_06-2017_img1.jpg",
+      "artist": "A.Savin",
+      "license": "FAL",
+      "licenseURL": "http://artlibre.org/licence/lal/en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1888,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q566495",
+    "localized": {
+     "en": {
+      "built": "1888–1894, extended 1913–1916",
+      "opened": "1894",
+      "architects": [
+       "Hermann Mächtig",
+       "Albert Brodersen (extension, 1916)"
+      ],
+      "commissionedBy": [
+       "City of Berlin"
+      ],
+      "history": "In 1821 the Neoclassical Prussian National Monument for the Liberation Wars by architect Karl Friedrich Schinkel was inaugurated at the top of the 66 m promontory west of the road to Tempelhof, then known as Tempelhofer Berg or Runder Berg (i.e. Tempelhof or round hill). The king renamed the hill Kreuzberg after the Iron Cross (Eisernes Kreuz) at the top of the monument, in September 1921 it became the name giver of the Kreuzberg borough created by the 1920 Greater Berlin Act. The monument comprised only a small plot of land measuring about 2839.83 m². The surrounding fields were private real estate.\n\nAs the surrounding area incorporated into Berlin in 1861 as Tempelhofer Vorstadt had become a densely built-up suburb, in 1879 Guido von Madai, president of the royal police, decreed a maximum height of buildings in the adjacent streets to uphold the visibility of the monument. The year before it had been elevated through a basement structure of 8 m. The ordinance, however, was annulled by the groundbreaking 1882 \"Kreuzberg judgement\" of the Prussian Royal administrative court, stating that the police had exceeded its authority to ensure public security."
+     },
+     "de": {
+      "built": "1888–1894, erweitert 1913–1916",
+      "opened": "1894",
+      "architects": [
+       "Hermann Mächtig",
+       "Albert Brodersen (Erweiterung, 1916)"
+      ],
+      "commissionedBy": [
+       "Stadt Berlin"
+      ],
+      "history": "Die Vorgeschichte des Viktoriaparks begann 1821 mit der feierlichen Einweihung des Nationaldenkmals für die Siege in den Befreiungskriegen (1813–1815) gegen Napoleon Bonaparte. Der Entwurf stammt von Karl Friedrich Schinkel (1781–1841). Das Monument ist geformt wie der Turm einer gotischen Kathedrale auf einem abgestuften, achteckigen Sockel. Es steht auf dem höchsten Punkt eines Hügels, der bis zu jener Zeit als Tempelhofer Berg oder Runder Weinberg bezeichnet wurde. Das Kreuz auf der Turmspitze gab nun dem Berg und später dem Verwaltungsbezirk seinen Namen. Schon Schinkel hatte geplant, die damals sandige, weitgehend kahle Umgebung des Denkmals angemessen zu gestalten. Das geschah allerdings erst rund 70 Jahre später. Zwischen 1888 und 1894 entstand ein Park nach Plänen des Stadtgartendirektors Hermann Mächtig. In den Jahren 1913–1916 ließ der Gartendirektor Albert Brodersen die Anlage in westlicher Richtung wesentlich erweitern.\n\nIm Park gab es viele Jahre um die Wende vom 19. zum 20. Jahrhundert eine Milchkuranstalt, deren Betreiber Oekonomierath BGrub regelmäßig in Berliner Tageszeitungen warb.\n\nIm Zweiten Weltkrieg erlitt der Viktoriapark erhebliche Schäden. Nachdem diese endgültig behoben waren, wurde der Park als erste Berliner Grünanlage 1980 vollständig unter Denkmalschutz gestellt."
+     }
+    }
+   }
+  },
+  {
+   "id": "goerlitzer-park",
+   "name": "Görlitzer Park",
+   "category": "park",
+   "latitude": 52.496578,
+   "longitude": 13.437604,
+   "radius": 100,
+   "district": "Friedrichshain-Kreuzberg",
+   "wikidata": "Q896816",
+   "entry": {
+    "en": {
+     "title": "Görlitzer Park",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6rlitzer_Park",
+     "text": "Görlitzer Park (nicknamed \"Görli\") is a major park and recreation area in the Kreuzberg district of Berlin. The 14-hectare park area contains, among other things, a petting zoo, several sports and football fields, and a small lake. At its north-west end is the Görlitzer Bahnhof U-Bahn station.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg/960px-Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg",
+      "artist": "Boris Niehaus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Görlitzer Park",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/G%C3%B6rlitzer_Park",
+     "text": "Der Görlitzer Park, umgangssprachlich auch „Görli“ genannt, zählt zu den großen Parks und Naherholungsgebieten im Berliner Ortsteil Kreuzberg. Er wurde in den späten 1980er und frühen 1990er Jahren nach dem Abriss der Bahnanlagen des alten Görlitzer Bahnhofs angelegt. Den Namen Görlitzer Bahnhof trägt seitdem nur noch der in der Nähe gelegene U-Bahnhof Görlitzer Bahnhof. Im 14 Hektar großen Görlitzer Park gibt es unter anderem einen Kinderbauernhof, mehrere Sport-, Spiel- und Bolzplätze, zwei Aussichtsberge und einen kleinen See. Der Park wird von der Berliner Polizei als kriminalitätsbelasteter Ort geführt; Auswertungen der Jahre 2023 bis 2025 zeigen, dass der Großteil der registrierten Straftaten tagsüber begangen wird, was eine geplante nächtliche Schließung politisch umstritten macht.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg/960px-Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Vogelperspektive_-_G%C3%B6rlitzer_Park_in_Berlin-Kreuzberg.jpg",
+      "artist": "Boris Niehaus",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1987,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q896816",
+    "localized": {
+     "en": {
+      "built": "late 1980s to early 1990s, on the site of the Görlitzer Bahnhof",
+      "history": "The original Görlitzer Bahnhof (named after the Saxon town of Görlitz) suffered heavy damage during the Battle of Berlin. The last passenger train services to operate through the station ended on April 29, 1951. Demolition of the site took place on 24 October 1962, at the behest of former Berlin Senator, Rolf Schwedler (SPD), despite protests by many residents.\n\nIn the postwar period, the site was used as a coal depot. Until 1985, freight trains still operated through the Görlitzer Bahnhof train lines, supplying nearby storage sheds and a junkyard on the station grounds. During the division of Berlin, a border crossing was erected on the bridge over the Landwehr canal to control the passage of these freight trains. The remains of this border crossing are still visible today, as are a short piece of track to the east of the canal bridge and two former freight sheds still remain from the former station.\n\nGörlitzer Park is widely known as a hotspot for purchasing cannabis.\n\nIn the early 1980s, a civil and squatter movement began pushing for the creation of a \"Görlitzer City Park\" on the site of the old Bahnhof. In the spring of 1983, a program of \"greening\" of the area was scheduled:\n\nAt this time, the soil at the site of a former scrap metal compactor was heavily contaminated with oil and needed to be replaced, and an area of the future park was still being used as a coal depot. However, the Reichsbahn management proved to be supportive of the park plans and \"Cheerfully developed a children's petting zoo on the southern track. Material and feed donations from surrounding industries flowed in abundantly, and bulldozers from a local cement plant came by occasionally to donate topsoil. Only the money to lease the land was still lacking."
+     },
+     "de": {
+      "built": "späte 1980er- bis frühe 1990er-Jahre, auf dem Gelände des Görlitzer Bahnhofs",
+      "history": "Am 29. April 1951 war der Personenverkehr im Görlitzer Bahnhof endgültig eingestellt worden. Das in der Schlacht um Berlin Ende April 1945 zerstörte klassizistische Bahnhofsgebäude wurde auf Betreiben des damaligen Bausenators Rolf Schwedler (SPD) trotz Bürgerprotesten vieler Anwohner am 24. Oktober 1962 gesprengt und abgerissen, um einer Neubebauung des nicht mehr benötigten Bahngeländes Platz zu machen.\n\nIn der Nachkriegszeit befanden sich auf dem Gelände riesige Kohlenhalden. Von hier aus wurde ein Teil Berlins mit Brennmaterial versorgt. Bis 1985 verkehrten über die Verbindung noch Güterzüge zu auf dem Bahnhofsgelände ansässigen Betrieben (Kieslager, Lagerschuppen einer Spedition, Schrottplatz). An der Landwehrkanalbrücke war dafür extra ein Grenzübergang eingerichtet worden. Reste der eisernen Beschaubrücke an dieser Stelle sind bis heute erhalten. Heute erinnern ein kurzes Stück Gleis östlich der Kanalbrücke und zwei ehemalige Güterschuppen im Görlitzer Park an die ehemalige Nutzung als Bahnhof.\n\nDie Bürger- und Hausbesetzerbewegung in Kreuzberg forderte bereits Anfang der 1980er Jahre die Anlage eines Görlitzer Stadtparks. Im Frühjahr 1983 stand eine „Begrünung“ an:\n\nZu diesem Zeitpunkt wurde der ölverseuchte Boden der ehemaligen Schrottpresse ausgetauscht. Es befand sich noch Gewerbe auf dem Platz (Kohleversorgung). Die verantwortliche Reichsbahnvermögensverwaltung hatte sich jedoch kooperativ gezeigt und „am südlichen Geländerand entwickelte sich der Kinderbauernhof munter voran. Material- und Futterspenden von umliegendem Gewerbe fließen reichlich, der Bulldozer vom Zementwerk kam ab und an zum Planieren gespendeten Mutterbodens vorbei. Nur beim Geld für die Geländepacht hapert’s noch sehr.“"
+     }
+    }
+   }
+  },
+  {
+   "id": "park-am-gleisdreieck",
+   "name": "Park am Gleisdreieck",
+   "names": {
+    "en": "Gleisdreieck Park"
+   },
+   "category": "park",
+   "latitude": 52.494997,
+   "longitude": 13.376251,
+   "radius": 120,
+   "district": "Friedrichshain-Kreuzberg",
+   "wikidata": "Q2052591",
+   "entry": {
+    "en": {
+     "title": "Park am Gleisdreieck",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Park_am_Gleisdreieck",
+     "text": "The Park am Gleisdreieck is an inner city public park on former railway land between Kreuzberg and Schöneberg in Berlin, Germany. Developed in stages between 2011 and 2014, it comprises the Ostpark (East Park), the Westpark, and the southern Dora-Duncker Park (formerly \"Flaschenhalspark\"). The design by Atelier LOIDL integrates lawns and recreational facilities with preserved railway relics and ruderal habitats. The combined area is about 31.5 hectares.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Karte_Park_am_Gleisdreieck_2014.jpg/960px-Karte_Park_am_Gleisdreieck_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Karte_Park_am_Gleisdreieck_2014.jpg",
+      "artist": "Lienhard Schulz (picture). Grün Berlin GmbH, Bezirksamt Tempelhof-Schöneberg, Senatsverwaltung für Stadtentwicklung und ",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Park am Gleisdreieck",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Park_am_Gleisdreieck",
+     "text": "Der Park am Gleisdreieck ist eine öffentliche Grün- und Erholungsanlage in Berlin. Der rund 31,5 Hektar umfassende Park liegt auf den Brachen des ehemaligen Anhalter und Potsdamer Güterbahnhofs am Gleisdreieck und erstreckt sich vom Landwehrkanal über die Yorckstraße bis zur Monumentenbrücke. Die Anlage besteht aus drei Parkteilen, die zwischen 2011 und 2014 eröffnet wurden:\n\nOstpark in Kreuzberg, 17 Hektar, eröffnet am 2. September 2011,\n\nWestpark in Kreuzberg, 9 Hektar, eröffnet am 31. Mai 2013,\n\nDora-Duncker-Park (vormals: Flaschenhalspark) in Schöneberg, 5,5 Hektar, eröffnet am 21. März 2014.\n\nDie Trasse der Nord-Süd-Fernbahn trennt den Ostpark vom Westpark. Den zum Teil unter engagierter Bürgerbeteiligung realisierten Park charakterisieren weite Rasenflächen mit Liegewiesen und historische Relikte aus der Bahnzeit des Geländes: Die „Gleiswildnis“ genannten, als „ungesichert“ bezeichneten dichten Wildwuchsflächen, die sich aus den alten Gleisanlagen, Signalresten, Gleisgruben und Wassertümpeln heraus entwickelt haben, bilden ein eigenes Biotop. Im Norden liegen zwischen den Parkteilen die Gebäude und Anlagen des Deutschen Technikmuseums. Der zentrumsnahe City-Park hat über 30.000 unmittelbare Anwohner.\n\nIn der Berliner Freiraumkonzeption bildet der Park ein wichtiges Bindeglied in der 40 Kilometer langen Nord-Süd-Tangente und zum Ost-West-Grünzug.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Karte_Park_am_Gleisdreieck_2014.jpg/960px-Karte_Park_am_Gleisdreieck_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Karte_Park_am_Gleisdreieck_2014.jpg",
+      "artist": "Lienhard Schulz (picture). Grün Berlin GmbH, Bezirksamt Tempelhof-Schöneberg, Senatsverwaltung für Stadtentwicklung und ",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 2011,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q2052591",
+    "localized": {
+     "en": {
+      "built": "2011–2014, on the old Anhalt and Potsdam freight yards",
+      "architects": [
+       "Atelier Loidl"
+      ],
+      "commissionedBy": [
+       "State of Berlin"
+      ],
+      "history": "The park occupies parts of the former Anhalter and Potsdamer freight yards and the historic \"railway triangle\" (Gleisdreieck). After freight operations declined in the post-war decades, the area became an overgrown wasteland with disused tracks and infrastructure. In the late 1990s the State of Berlin and rail property owners agreed to develop a public park as compensation for nearby redevelopment around Potsdamer and Leipziger Platz.\n\nA two-stage landscape competition (2005–2006) selected the final concept. Works for Ostpark (approx. 17 ha) began in 2008–2009, with opening in September 2011; Westpark (approx. 9–10 ha) was inaugurated on 31 May 2013; and the southern strip, renamed Dora-Duncker Park (approx. 5.5 ha; formerly Flaschenhalspark), opened on 21 March 2014."
+     },
+     "de": {
+      "built": "2011–2014, auf dem alten Anhalter und Potsdamer Güterbahnhof",
+      "architects": [
+       "Atelier Loidl"
+      ],
+      "commissionedBy": [
+       "Land Berlin"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lietzenseepark",
+   "name": "Lietzenseepark",
+   "names": {
+    "en": "Lietzensee Park"
+   },
+   "category": "park",
+   "latitude": 52.508431,
+   "longitude": 13.290265,
+   "radius": 80,
+   "district": "Charlottenburg-Wilmersdorf",
+   "wikidata": "Q258569",
+   "entry": {
+    "en": {
+     "title": "Lietzensee",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Lietzensee",
+     "text": "Der Lietzensee ist ein innerstädtischer See im Berliner Ortsteil Charlottenburg des Bezirks Charlottenburg-Wilmersdorf. Der sichelförmige See hat eine Fläche von 6,6 Hektar und ist drei bis vier Meter tief. Die umliegenden Parkanlagen des Lietzenseeparks sind weitere 10,1 Hektar groß. Der Park wurde 1918–1920 von Gartendirektor Erwin Barth angelegt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Funkturm_Berlin_View_03.jpg/960px-Funkturm_Berlin_View_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Funkturm_Berlin_View_03.jpg",
+      "artist": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    "de": {
+     "title": "Lietzensee",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Lietzensee",
+     "text": "Der Lietzensee ist ein innerstädtischer See im Berliner Ortsteil Charlottenburg des Bezirks Charlottenburg-Wilmersdorf. Der sichelförmige See hat eine Fläche von 6,6 Hektar und ist drei bis vier Meter tief. Die umliegenden Parkanlagen des Lietzenseeparks sind weitere 10,1 Hektar groß. Der Park wurde 1918–1920 von Gartendirektor Erwin Barth angelegt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Funkturm_Berlin_View_03.jpg/960px-Funkturm_Berlin_View_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Funkturm_Berlin_View_03.jpg",
+      "artist": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   },
+   "facts": {
+    "year": 1912,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q258569",
+    "localized": {
+     "en": {
+      "built": "1912–1920",
+      "architects": [
+       "Erwin Barth",
+       "Heinrich Seeling (cascade)"
+      ],
+      "commissionedBy": [
+       "City of Charlottenburg"
+      ]
+     },
+     "de": {
+      "built": "1912–1920",
+      "architects": [
+       "Erwin Barth",
+       "Heinrich Seeling (Kaskade)"
+      ],
+      "commissionedBy": [
+       "Stadt Charlottenburg"
+      ],
+      "history": "Der See existierte bereits vor der Besiedlung des Gebietes und lag mitten in einem Wald. 1824 erwarb der spätere preußische Staats- und Kriegsminister Job von Witzleben den Lietzensee und ließ in den Folgejahren erste Parkanlagen anlegen. Als besondere Attraktion wollte er inmitten des Sees eine Insel aufschütten lassen. Doch soviel Schutt und Erde die beauftragten Bauleute auch in das Gewässer einfüllten, das Material reichte nicht und so musste das Vorhaben fallen gelassen werden. Nach dem Tod Witzlebens 1837 wechselte der See mehrfach den Besitzer. So erwarb 1840 der Kunstgärtner Ferdinand Deppe die Besitzung und machte sie mit einer Rosen- und Georginenzucht zu einer besonderen Sehenswürdigkeit. Dennoch blieben die Parks öffentlich zugänglich.\n\nIm Jahr 1905 wurden vornehme Mietshäuser direkt am Ostufer des Lietzensees gebaut. Dabei wurden drei Grünflächen ausgespart: der Witzlebenplatz, der Kuno-Fischer-Platz und der Dernburgplatz. Ein Beschluss des Charlottenburger Stadtrats im Jahr 1910 verhinderte die totale Bebauung des West- und Nordufers. Diese Aufteilung des Ufergeländes ist bis heute erhalten geblieben.\n\nAls Arbeitsbeschaffungsmaßnahme wurden unter Leitung von Erwin Barth von 1918 bis 1920 neue Grünflächen um den Lietzensee im Jugendstil angelegt. Die Entwürfe dazu stammten von 1912, dem Jahr, in dem Barth zum Gartendirektor von Charlottenburg ernannt worden war.\n\ndie Große Kaskade, 1912/1913 von Erwin Barth und Heinrich Seeling angelegt am Südende des Sees, dem Dernburgplatz, (2005/2006 von der Stiftung Denkmalschutz Berlin restauriert)"
+     }
+    }
+   }
+  },
+  {
+   "id": "suedgelaende",
+   "name": "Natur-Park Schöneberger Südgelände",
+   "names": {
+    "en": "Schöneberg Südgelände Nature Park"
+   },
+   "category": "park",
+   "latitude": 52.463982,
+   "longitude": 13.359557,
+   "radius": 100,
+   "district": "Tempelhof-Schöneberg",
+   "wikidata": "Q1422089",
+   "entry": {
+    "en": {
+     "title": "Natur-Park Südgelände",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Natur-Park_S%C3%BCdgel%C3%A4nde",
+     "text": "Natur-Park Südgelände is a public park located in the Schöneberg district in the Berlin borough of Tempelhof-Schöneberg. The 18 hectare park is located on the former Tempelhof railway yard. The park is known for its mix of wild nature, decaying railway facilities and art.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg/960px-Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg",
+      "artist": "Hanson59",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    },
+    "de": {
+     "title": "Natur-Park Südgelände",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Natur-Park_S%C3%BCdgel%C3%A4nde",
+     "text": "Der Natur-Park Schöneberger Südgelände ist ein 18 Hektar großer Park im Berliner Ortsteil Schöneberg, der sich über die frühere Trasse der Anhalter und Dresdener Bahn, den westlichen Teil des ehemaligen Rangierbahnhofs Tempelhof sowie das ehemalige Bahnbetriebswerk Tempelhof Rangierbahnhof erstreckt. Der Park liegt im Ostteil des Schöneberger Südgeländes und zeichnet sich durch die Kombination von verfallenden Eisenbahnanlagen, Naturschutz und neuen Kunstobjekten aus.\n\nAußerhalb Berlins wurde der Park im Rahmen der Expo 2000 bekannt.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg/960px-Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde_Uhuuuu.jpg",
+      "artist": "Hanson59",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   "facts": {
+    "year": 1999,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q1422089",
+    "localized": {
+     "en": {
+      "built": "marshalling yard from 1889, nature park since 1999",
+      "commissionedBy": [
+       "Grün Berlin",
+       "Allianz Environmental Foundation"
+      ],
+      "history": "In 1889 the Tempelhof marshalling yard was built on the site and extended several times until the 1930s. A Bahnbetriebswerk was constructed in 1931. After the closure of the Berlin Anhalter Bahnhof in 1952 the western section of the marshalling yard was closed. Nature began reclaiming the disused yard and lines. However, the eastern half of the yard remained in use for limited shunting operation with the Bahnbetriebswerk continuing to be used by Deutsche Reichsbahn. During the late 1970s construction of a new freight station on the site was proposed; however these proposals met community resistance and were finally abandoned in 1989. In 1995 Deutsche Bahn donated the site to the Berlin city government as compensation for other environmental impacts caused by the company. The state-owned Grün Berlin was responsible for the expansion, and received financial assistance from the Allianz Umweltstiftung (Allianz Environmental Foundation).\n\nThe park was officially opened in 1999 and was a project of the Expo 2000."
+     },
+     "de": {
+      "built": "Rangierbahnhof ab 1889, Naturpark seit 1999",
+      "commissionedBy": [
+       "Grün Berlin",
+       "Allianz Umweltstiftung"
+      ],
+      "history": "Nach der Eröffnung der Berlin-Anhaltischen Eisenbahn im Jahr 1841 und der Berlin-Dresdener Eisenbahn 1875 verliefen die Gleise beider Bahnstrecken nördlich des heutigen Prellerwegs auf einer gemeinsamen Trasse. 1889 wurde östlich davon der Rangierbahnhof Tempelhof angelegt, der bis in die 1930er Jahre mehrfach erweitert wurde. Nördlich der Bahnüberführung Prellerweg wurde außerdem 1931 das Bahnbetriebswerk Tempelhof Rangierbahnhof aufgebaut.\n\nAm 18. Mai 1952 erfolgte die endgültige Schließung des Fernbahnhofs des Anhalter Bahnhofs, damit wurde auch der Personenverkehr über die Fernbahngleise der Anhalter und Dresdener Bahn eingestellt. Später wurde auch die Westhälfte des Rangierbahnhofs Tempelhof außer Betrieb genommen. Seit dieser Zeit wurden die nicht mehr genutzten Gleise und der Rangierbahnhof allmählich von der Natur zurückerobert. Die Osthälfte des Rangierbahnhofs wurde jedoch für einen eingeschränkten Rangierbetrieb weiter genutzt, während das Bahnbetriebswerk zum Sitz der Brückenmeisterei West der Deutschen Reichsbahn umfunktioniert wurde.\n\nEnde der 1970er Jahre kamen Überlegungen auf, auf dem Gelände einen neuen Südgüterbahnhof zu errichten, der alle Güterbahnhöfe im Süden Berlins ersetzen sollte. Hierzu wurden entsprechende Vereinbarungen zwischen dem West-Berliner Senat und der Reichsbahn getroffen, letztlich jedoch nicht umgesetzt. Als 1980 mit den Rodungen des teilweise überwachsenen Gebietes begonnen werden sollte, konnten Bürgerinitiativen den Nachweis des ökologischen Wertes des Geländes erbringen und die Rodung verhindern. 1989 wurden die Planungen für den Südgüterbahnhof endgültig aufgegeben."
+     }
+    }
+   }
+  },
+  {
+   "id": "kleistpark",
+   "name": "Heinrich-von-Kleist-Park",
+   "names": {
+    "en": "Kleist Park"
+   },
+   "category": "park",
+   "latitude": 52.492083,
+   "longitude": 13.359091,
+   "radius": 60,
+   "district": "Tempelhof-Schöneberg",
+   "wikidata": "Q873246",
+   "entry": {
+    "en": {
+     "title": "Heinrich-von-Kleist-Park",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Heinrich-von-Kleist-Park",
+     "text": "Der Heinrich-von-Kleist-Park, meist kurz nur Kleistpark genannt, ist eine Grünanlage im Norden des Berliner Ortsteils Schöneberg (Bezirk Tempelhof-Schöneberg) zwischen Potsdamer Straße und Elßholzstraße.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/960px-141019_Kammergericht_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg",
+      "artist": "Ansgar Koreng",
+      "license": "CC BY-SA 3.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+     }
+    },
+    "de": {
+     "title": "Heinrich-von-Kleist-Park",
+     "language": "de",
+     "url": "https://de.wikipedia.org/wiki/Heinrich-von-Kleist-Park",
+     "text": "Der Heinrich-von-Kleist-Park, meist kurz nur Kleistpark genannt, ist eine Grünanlage im Norden des Berliner Ortsteils Schöneberg (Bezirk Tempelhof-Schöneberg) zwischen Potsdamer Straße und Elßholzstraße.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/960px-141019_Kammergericht_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg",
+      "artist": "Ansgar Koreng",
+      "license": "CC BY-SA 3.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+     }
+    }
+   },
+   "facts": {
+    "year": 1679,
+    "sector": "west",
+    "wikidata": "https://www.wikidata.org/wiki/Q873246",
+    "localized": {
+     "en": {
+      "built": "court garden from 1679, botanic garden until 1910, park since 1911",
+      "architects": [
+       "Johann Sigismund Elsholtz (court garden)"
+      ],
+      "commissionedBy": [
+       "Frederick William, the Great Elector"
+      ],
+      "history": "Auf dem Schloss- und Apothekengarten beim Berliner Lustgarten wurde 1679 eine Bastion der neuen Festung gebaut. Als Ersatz ließ der Große Kurfürst Friedrich Wilhelm beim Dorf Schöneberg den dortigen Hopfengarten durch Johann Sigismund Elsholtz in einen größeren Hof- und Küchengarten sowie einen landwirtschaftlichen Mustergarten umgestalten. Die spätere Grünanlage erhielt erstmals 1718 die Bezeichnung „Botanischer Garten“. Ab 1801 entstand hier ein 7,5 Hektar großer regulärer Botanischer Garten im heutigen Sinn.\n\nBevor der heutige Botanische Garten im Ortsteil Lichterfelde entstand, befanden sich dieser Botanische Garten und das zugehörige Königlich Botanische Museum mehr als zweihundert Jahre am Standort des heutigen Kleistparks. Der Naturforscher und Dichter Adelbert von Chamisso war hier von 1819 bis 1839 Pflanzenaufseher. Die Hauptattraktion des Botanischen Gartens war ein 1858 in Glas-Stahl-Bauweise errichtetes 17 Meter hohes Palmenhaus. Auch ein Victoria-regia-Haus wurde errichtet.\n\nNachdem dieser Teil Schönebergs 1861 als Schöneberger Vorstadt nach Berlin eingemeindet wurde, verlegte man den Botanischen Garten 1899–1910 wegen Platzproblemen auf eine sechsmal größere Fläche der ehemaligen Domäne Dahlem. Auf einer Teilfläche des alten Standortes entstand die Radrennbahn Botanischer Garten. Auf dieser Bahn kam es am Einweihungstag (18. Juli 1909) zur Rennbahnkatastrophe von Berlin, bei der ein Schrittmacher-Motorrad ins Publikum schleuderte, explodierte, neun Menschen tötete und über 40 schwer verletzte. Kein anderes Unglück im deutschen Radsport forderte so viele Opfer. Die Radrennbahn wurde daraufhin abgerissen. Danach war vorgesehen, das gesamte Schöneberger Areal zu bebauen."
+     },
+     "de": {
+      "built": "Hofgarten ab 1679, Botanischer Garten bis 1910, Park seit 1911",
+      "architects": [
+       "Johann Sigismund Elsholtz (Hofgarten)"
+      ],
+      "commissionedBy": [
+       "Friedrich Wilhelm, der Große Kurfürst"
+      ],
+      "history": "Auf dem Schloss- und Apothekengarten beim Berliner Lustgarten wurde 1679 eine Bastion der neuen Festung gebaut. Als Ersatz ließ der Große Kurfürst Friedrich Wilhelm beim Dorf Schöneberg den dortigen Hopfengarten durch Johann Sigismund Elsholtz in einen größeren Hof- und Küchengarten sowie einen landwirtschaftlichen Mustergarten umgestalten. Die spätere Grünanlage erhielt erstmals 1718 die Bezeichnung „Botanischer Garten“. Ab 1801 entstand hier ein 7,5 Hektar großer regulärer Botanischer Garten im heutigen Sinn.\n\nBevor der heutige Botanische Garten im Ortsteil Lichterfelde entstand, befanden sich dieser Botanische Garten und das zugehörige Königlich Botanische Museum mehr als zweihundert Jahre am Standort des heutigen Kleistparks. Der Naturforscher und Dichter Adelbert von Chamisso war hier von 1819 bis 1839 Pflanzenaufseher. Die Hauptattraktion des Botanischen Gartens war ein 1858 in Glas-Stahl-Bauweise errichtetes 17 Meter hohes Palmenhaus. Auch ein Victoria-regia-Haus wurde errichtet.\n\nNachdem dieser Teil Schönebergs 1861 als Schöneberger Vorstadt nach Berlin eingemeindet wurde, verlegte man den Botanischen Garten 1899–1910 wegen Platzproblemen auf eine sechsmal größere Fläche der ehemaligen Domäne Dahlem. Auf einer Teilfläche des alten Standortes entstand die Radrennbahn Botanischer Garten. Auf dieser Bahn kam es am Einweihungstag (18. Juli 1909) zur Rennbahnkatastrophe von Berlin, bei der ein Schrittmacher-Motorrad ins Publikum schleuderte, explodierte, neun Menschen tötete und über 40 schwer verletzte. Kein anderes Unglück im deutschen Radsport forderte so viele Opfer. Die Radrennbahn wurde daraufhin abgerissen. Danach war vorgesehen, das gesamte Schöneberger Areal zu bebauen."
+     }
+    }
+   }
   }
  ],
  "achievements": [
@@ -11662,8 +13194,8 @@
     "de": "Markttag"
    },
    "description": {
-    "en": "Shop like a Berliner: the market halls of the 1880s, Hackescher Markt, the city's biggest weekly market on Winterfeldtplatz – and the Gendarmenmarkt, once a market square.",
-    "de": "Kauf ein wie ein Berliner: die Markthallen der 1880er-Jahre, der Hackesche Markt, der größte Wochenmarkt der Stadt auf dem Winterfeldtplatz – und der Gendarmenmarkt, einst ein Marktplatz."
+    "en": "Shop like a Berliner: the market halls of the 1880s, Hackescher Markt, the city's biggest weekly market on Winterfeldtplatz, the Vietnamese wholesale market in Lichtenberg – and the Gendarmenmarkt, once a market square.",
+    "de": "Kauf ein wie ein Berliner: die Markthallen der 1880er-Jahre, der Hackesche Markt, der größte Wochenmarkt der Stadt auf dem Winterfeldtplatz, der vietnamesische Großmarkt in Lichtenberg – und der Gendarmenmarkt, einst ein Marktplatz."
    },
    "rule": {
     "categories": [
@@ -11823,6 +13355,34 @@
     "categories": [
      "park",
      "zoo"
+    ]
+   }
+  },
+  {
+   "id": "volksparks",
+   "group": "collections",
+   "symbol": "figure.and.child.holdinghands",
+   "title": {
+    "en": "People's Parks",
+    "de": "Volksparks"
+   },
+   "description": {
+    "en": "Parks for everyone: the Friedrichshain, laid out from 1846 as Berlin's first public park, the Volksparks of the 1910s to the 1930s with lawns for play and sport, and those made after the war on rubble.",
+    "de": "Parks für alle: der Friedrichshain, ab 1846 als erster öffentlicher Park Berlins angelegt, die Volksparks der 1910er- bis 1930er-Jahre mit Spiel- und Sportwiesen und die nach dem Krieg auf Trümmern entstandenen."
+   },
+   "rule": {
+    "sights": [
+     "volkspark-friedrichshain",
+     "volkspark-hasenheide",
+     "humboldthain",
+     "volkspark-jungfernheide",
+     "volkspark-rehberge",
+     "volkspark-wilmersdorf",
+     "volkspark-mariendorf",
+     "volkspark-wuhlheide",
+     "volkspark-am-weinbergsweg",
+     "volkspark-prenzlauer-berg",
+     "volkspark-anton-saefkow"
     ]
    }
   },
@@ -12300,6 +13860,50 @@
    }
   },
   {
+   "id": "rummelsburg-bay",
+   "group": "stories",
+   "symbol": "water.waves",
+   "title": {
+    "en": "Around the Rummelsburg Bay",
+    "de": "Rund um die Rummelsburger Bucht"
+   },
+   "description": {
+    "en": "The old fishing village of Stralau on its peninsula between the Spree and the Rummelsburger See: its late Gothic church, the point at its tip, the bay, and the Church of the Redeemer on the far shore.",
+    "de": "Das alte Fischerdorf Stralau auf seiner Landzunge zwischen Spree und Rummelsburger See: seine spätgotische Kirche, die Spitze der Halbinsel, die Bucht und die Erlöserkirche am anderen Ufer."
+   },
+   "rule": {
+    "sights": [
+     "dorfkirche-stralau",
+     "stralauer-spitze",
+     "rummelsburger-bucht",
+     "erloeserkirche-rummelsburg"
+    ]
+   }
+  },
+  {
+   "id": "old-lichtenberg",
+   "group": "stories",
+   "symbol": "figure.walk.motion",
+   "title": {
+    "en": "Old Lichtenberg",
+    "de": "Altes Lichtenberg"
+   },
+   "description": {
+    "en": "The heart of Lichtenberg within a kilometre: the medieval village church on the green, the town hall, the town park with the theatre beside it, the Catholic St. Maurice and the Coptic church on Roedeliusplatz.",
+    "de": "Das Herz von Lichtenberg auf einem Kilometer: die mittelalterliche Dorfkirche auf dem Anger, das Rathaus, der Stadtpark mit dem Theater daneben, die katholische St. Mauritius und die koptische Kirche am Roedeliusplatz."
+   },
+   "rule": {
+    "sights": [
+     "alte-pfarrkirche-lichtenberg",
+     "rathaus-lichtenberg",
+     "stadtpark-lichtenberg",
+     "theater-an-der-parkaue",
+     "st-mauritius-lichtenberg",
+     "koptische-kirche-lichtenberg"
+    ]
+   }
+  },
+  {
    "id": "era-margraviate",
    "group": "eras",
    "symbol": "shield.fill",
@@ -12308,8 +13912,8 @@
     "de": "Mittelalterliche Wurzeln"
    },
    "description": {
-    "en": "The oldest things in Berlin: churches built while Berlin, Cölln and Spandau were young trading towns, Spandau's old quarter – and an oak said to have sprouted before them.",
-    "de": "Das Älteste in Berlin: Kirchen aus der Zeit, als Berlin, Cölln und Spandau junge Handelsstädte waren, Spandaus Altstadt – und eine Eiche, die schon vor ihnen gekeimt haben soll."
+    "en": "The oldest things in Berlin: churches built while Berlin, Cölln and Spandau were young trading towns and the villages around them were settled, Spandau's old quarter, the fishing village of Stralau that Berlin and Cölln bought in 1358 with its bay – and an oak said to have sprouted before them.",
+    "de": "Das Älteste in Berlin: Kirchen aus der Zeit, als Berlin, Cölln und Spandau junge Handelsstädte waren und die Dörfer ringsum gegründet wurden, Spandaus Altstadt, das Fischerdorf Stralau, das Berlin und Cölln 1358 samt seiner Bucht kauften – und eine Eiche, die schon vor ihnen gekeimt haben soll."
    },
    "rule": {
     "era": "margraviate",
@@ -12516,8 +14120,8 @@
     "de": "Schinkels Berlin"
    },
    "description": {
-    "en": "Karl Friedrich Schinkel shaped Prussia's capital like no other architect: a museum, a theatre, a monument, country houses and a church for the new suburbs.",
-    "de": "Karl Friedrich Schinkel prägte Preußens Hauptstadt wie kein anderer Architekt: ein Museum, ein Theater, ein Denkmal, Landhäuser und eine Kirche für die neuen Vorstädte."
+    "en": "Karl Friedrich Schinkel shaped Prussia's capital like no other architect: a museum, a theatre, a monument, country houses, the brick Gothic Friedrichswerder Church and the four churches for the new suburbs.",
+    "de": "Karl Friedrich Schinkel prägte Preußens Hauptstadt wie kein anderer Architekt: ein Museum, ein Theater, ein Denkmal, Landhäuser, die neugotische Friedrichswerdersche Kirche und die vier Kirchen für die neuen Vorstädte."
    },
    "rule": {
     "architect": "Karl Friedrich Schinkel"
@@ -12532,8 +14136,8 @@
     "de": "Friedrichs Architekt"
    },
    "description": {
-    "en": "Georg Wenzeslaus von Knobelsdorff built for his friend Frederick the Great: the opera, the cathedral, the forum, a palace for Prince Henry and a wing of Charlottenburg Palace.",
-    "de": "Georg Wenzeslaus von Knobelsdorff baute für seinen Freund Friedrich den Großen: die Oper, die Kathedrale, das Forum, ein Palais für Prinz Heinrich und einen Flügel von Schloss Charlottenburg."
+    "en": "Georg Wenzeslaus von Knobelsdorff built for his friend Frederick the Great: the opera, the cathedral, the forum, a palace for Prince Henry, a wing of Charlottenburg Palace and the Tiergarten, which he turned into a park for the people.",
+    "de": "Georg Wenzeslaus von Knobelsdorff baute für seinen Freund Friedrich den Großen: die Oper, die Kathedrale, das Forum, ein Palais für Prinz Heinrich, einen Flügel von Schloss Charlottenburg und den Tiergarten, den er zum Park für die Berliner machte."
    },
    "rule": {
     "architect": "Georg Wenzeslaus von Knobelsdorff"
@@ -12548,8 +14152,8 @@
     "de": "Barocke Anfänge"
    },
    "description": {
-    "en": "Johann Arnold Nering planned the Friedrichstadt and began the arsenal and the palaces of Brandenburg's last elector – the first Prussian king – and his court.",
-    "de": "Johann Arnold Nering plante die Friedrichstadt und begann den Bau des Zeughauses und der Schlösser des letzten Kurfürsten von Brandenburg – des ersten preußischen Königs – und seines Hofes."
+    "en": "Johann Arnold Nering planned the Friedrichstadt and began the arsenal, the Parochialkirche and the palaces of Brandenburg's last elector – the first Prussian king – and his court.",
+    "de": "Johann Arnold Nering plante die Friedrichstadt und begann den Bau des Zeughauses, der Parochialkirche und der Schlösser des letzten Kurfürsten von Brandenburg – des ersten preußischen Königs – und seines Hofes."
    },
    "rule": {
     "architect": "Johann Arnold Nering"
@@ -12564,8 +14168,8 @@
     "de": "Schinkels Erbe"
    },
    "description": {
-    "en": "Friedrich August Stüler, Schinkel's pupil: two museums, a church in Russian style and the golden dome of the New Synagogue.",
-    "de": "Friedrich August Stüler, Schinkels Schüler: zwei Museen, eine Kirche im russischen Stil und die goldene Kuppel der Neuen Synagoge."
+    "en": "Friedrich August Stüler, Schinkel's pupil: two museums, the Matthäuskirche, a church in Russian style, the golden dome of the New Synagogue and additions to two older churches.",
+    "de": "Friedrich August Stüler, Schinkels Schüler: zwei Museen, die St.-Matthäus-Kirche, eine Kirche im russischen Stil, die goldene Kuppel der Neuen Synagoge und Anbauten an zwei ältere Kirchen."
    },
    "rule": {
     "architect": "Friedrich August Stüler"
@@ -12739,8 +14343,8 @@
     "de": "Älter als Berlin"
    },
    "description": {
-    "en": "Spandau was a town before Berlin was: its citadel, its old quarter on the Kolk, its old church, its town hall, a hidden fort and the airfield of Gatow.",
-    "de": "Spandau war schon eine Stadt, bevor Berlin eine war: seine Zitadelle, seine Altstadt am Kolk, seine alte Kirche, sein Rathaus, ein verstecktes Fort und der Flugplatz Gatow."
+    "en": "Spandau was a town before Berlin was: its citadel, its old quarter on the Kolk, its old church, its town hall, a hidden fort, the airfield of Gatow and the village churches of Gatow and Staaken.",
+    "de": "Spandau war schon eine Stadt, bevor Berlin eine war: seine Zitadelle, seine Altstadt am Kolk, seine alte Kirche, sein Rathaus, ein verstecktes Fort, der Flugplatz Gatow und die Dorfkirchen von Gatow und Staaken."
    },
    "rule": {
     "district": "Spandau"
@@ -12835,8 +14439,8 @@
     "de": "Lichtenberg freigeschaltet"
    },
    "description": {
-    "en": "Lichtenberg: the Tierpark and its palace, a house by Mies van der Rohe, the town hall and the Orankesee.",
-    "de": "Lichtenberg: der Tierpark und sein Schloss, ein Haus von Mies van der Rohe, das Rathaus und der Orankesee."
+    "en": "Lichtenberg: the Tierpark and its palace, a house by Mies van der Rohe, the town hall, the village churches, the Dong Xuan Center and the parks from the Fennpfuhl to the Orankesee.",
+    "de": "Lichtenberg: der Tierpark und sein Schloss, ein Haus von Mies van der Rohe, das Rathaus, die Dorfkirchen, das Dong Xuan Center und die Parks vom Fennpfuhl bis zum Orankesee."
    },
    "rule": {
     "district": "Lichtenberg"
