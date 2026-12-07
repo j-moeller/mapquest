@@ -96,7 +96,7 @@ pip install mapbox-vector-tile
 python3 Tools/capture/locate_sights.py Tools/capture/berlin_sights.csv --cache build-sights --districts App/MapQuest/Resources/Berlin/berlin-districts.geojson Packages/sources/berlin/berlin-sights.json
 ```
 
-Their entries (`berlin-sight-info.json`, all 184, 178 with a photo; logos and other drawings are skipped) are
+Their entries (`berlin-sight-info.json`, all 249, 242 with a photo; logos and other drawings are skipped) are
 built by `Tools/capture/fetch_sight_info.py` from Wikipedia and Wikimedia
 Commons (docs/02, "Capture"); `Tools/capture/berlin_sight_articles.csv` names
 the article where the sight's name is none or another one (e.g. Reichstag,

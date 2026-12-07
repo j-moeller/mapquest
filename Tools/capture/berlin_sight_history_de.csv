@@ -6,19 +6,26 @@ style;Brick Expressionism;Backsteinexpressionismus
 style;Brick Gothic;Backsteingotik
 style;Brick Gothic Revival;Backsteinneugotik
 style;Brick Gothic Revival (Historicism);Backsteinneugotik (Historismus)
+style;Brick Gothic Revival (extension);Backsteinneugotik (Erweiterung)
 style;Brutalism;Brutalismus
 style;Contemporary;Zeitgenössische Architektur
 style;Contemporary (1990s rebuilding);Zeitgenössische Architektur (Neubebauung der 1990er-Jahre)
 style;Contemporary sculpture;Zeitgenössische Skulptur
 style;Deconstructivism;Dekonstruktivismus
+style;Early Gothic;Frühgotik
 style;Frederician Rococo;Friderizianisches Rokoko
+style;Gothic;Gotik
 style;Gothic Revival;Neugotik
+style;Gothic Revival (tower);Neugotik (Turm)
 style;High-tech;High-Tech-Architektur
 style;Historicism;Historismus
 style;Historicism (1880s);Historismus (1880er-Jahre)
 style;Historicism (Brick Gothic and Renaissance);Historismus (Backsteingotik und Renaissance)
 style;Industrial architecture;Industriearchitektur
+style;Late Gothic;Spätgotik
+style;Late Gothic (chancel);Spätgotik (Chor)
 style;Late Neoclassicism;Spätklassizismus
+style;Late Romanesque;Spätromanik
 style;Modernism;Moderne
 style;Modernism (1961);Moderne (1961)
 style;Modernism (Bauhaus);Moderne (Bauhaus)
@@ -39,6 +46,7 @@ style;Postmodernism;Postmoderne
 style;Reform architecture;Reformarchitektur
 style;Renaissance;Renaissance
 style;Rococo;Rokoko
+style;Romanesque;Romanik
 style;Romanticism (artificial ruin);Romantik (künstliche Ruine)
 style;Rundbogenstil;Rundbogenstil
 style;Russian Revival;Neorussischer Stil
@@ -66,10 +74,13 @@ commissionedBy;City of Berlin;Stadt Berlin
 commissionedBy;City of Berlin (a gift to Wilhelm II);Stadt Berlin (Geschenk an Wilhelm II.)
 commissionedBy;City of Charlottenburg;Stadt Charlottenburg
 commissionedBy;City of Köpenick;Stadt Köpenick
+commissionedBy;City of Lichtenberg;Stadt Lichtenberg
 commissionedBy;City of Neukölln;Stadt Neukölln
 commissionedBy;City of Rixdorf;Stadt Rixdorf
 commissionedBy;City of Schöneberg;Stadt Schöneberg
 commissionedBy;City of Spandau;Stadt Spandau
+commissionedBy;City of Wilmersdorf;Stadt Wilmersdorf
+commissionedBy;Crown Prince Frederick William (King Frederick William IV from 1840);Kronprinz Friedrich Wilhelm (ab 1840 König Friedrich Wilhelm IV.)
 commissionedBy;Daimler-Benz;Daimler-Benz
 commissionedBy;Deutsche Bahn;Deutsche Bahn
 commissionedBy;Deutsche Post of the GDR;Deutsche Post der DDR
@@ -81,11 +92,13 @@ commissionedBy;East Berlin (redesign of Alexanderplatz);Ost-Berlin (Umgestaltung
 commissionedBy;Electoral Prince Frederick (King Frederick I from 1701);Kurprinz Friedrich (ab 1701 König Friedrich I.)
 commissionedBy;English Waterworks Company;Englische Wasserwerksgesellschaft
 commissionedBy;Ernst Marlier;Ernst Marlier
+commissionedBy;Evangelical Church Building Association;Evangelischer Kirchenbauverein
 commissionedBy;Federal Government;Bundesregierung
 commissionedBy;Federal Government (Helmut Kohl);Bundesregierung (Helmut Kohl)
 commissionedBy;Federal Government and Berlin;Bund und Land Berlin
 commissionedBy;Federal Ministry of Education and Research;Bundesministerium für Bildung und Forschung
 commissionedBy;Federal Republic and Berlin (memorial);Bundesrepublik und Land Berlin (Gedenkstätte)
+commissionedBy;Frederick I (tower);Friedrich I. (Turm)
 commissionedBy;Frederick II;Friedrich II.
 commissionedBy;Frederick II (gave the land);Friedrich II. (schenkte das Gelände)
 commissionedBy;Frederick II (palace);Friedrich II. (Palais)
@@ -97,6 +110,7 @@ commissionedBy;Frederick William III;Friedrich Wilhelm III.
 commissionedBy;Frederick William III (university);Friedrich Wilhelm III. (Universität)
 commissionedBy;Frederick William IV;Friedrich Wilhelm IV.
 commissionedBy;Frederick William IV (first sketch);Friedrich Wilhelm IV. (erste Skizze)
+commissionedBy;Frederick William, the Great Elector;Friedrich Wilhelm, der Große Kurfürst
 commissionedBy;Freibad Müggelsee GmbH;Freibad Müggelsee GmbH
 commissionedBy;French military government (airfield);Französische Militärregierung (Flugplatz)
 commissionedBy;Friedrich Simon Archenhold;Friedrich Simon Archenhold
@@ -109,6 +123,7 @@ commissionedBy;GEHAG;GEHAG
 commissionedBy;German Aviation Research Institute (DVL);Deutsche Versuchsanstalt für Luftfahrt (DVL)
 commissionedBy;German Bundestag;Deutscher Bundestag
 commissionedBy;German Reich (for the 1936 Olympics);Deutsches Reich (für die Olympischen Spiele 1936)
+commissionedBy;Grün Berlin;Grün Berlin
 commissionedBy;Hans Christoph Friedrich von Hacke (city commandant);Hans Christoph Friedrich von Hacke (Stadtkommandant)
 commissionedBy;Hermann Killisch von Horn;Hermann Killisch von Horn
 commissionedBy;Huguenot congregation;Hugenottengemeinde
@@ -121,12 +136,14 @@ commissionedBy;John George;Johann Georg
 commissionedBy;Karl Schmidt-Rottluff (founding gift);Karl Schmidt-Rottluff (Gründungsschenkung)
 commissionedBy;Karl and Martha Lemke;Karl und Martha Lemke
 commissionedBy;Kirsten Krüger (founders);Kirsten Krüger (Gründer)
+commissionedBy;Knights Templar;Templerorden
 commissionedBy;Luftwaffe;Luftwaffe
 commissionedBy;Max Liebermann;Max Liebermann
 commissionedBy;Ministry for State Security;Ministerium für Staatssicherheit
 commissionedBy;Ministry for State Security (from 1951);Ministerium für Staatssicherheit (ab 1951)
 commissionedBy;Municipality of Lichtenberg;Gemeinde Lichtenberg
 commissionedBy;Municipality of Pankow;Gemeinde Pankow
+commissionedBy;Nguyễn Văn Hiền (founder);Nguyễn Văn Hiền (Gründer)
 commissionedBy;Paul Dahlke;Paul Dahlke
 commissionedBy;Primus (non-profit housing company);Primus (gemeinnützige Wohnungsbaugesellschaft)
 commissionedBy;Prince Augustus Ferdinand of Prussia;Prinz August Ferdinand von Preußen
@@ -135,6 +152,7 @@ commissionedBy;Prussian Cultural Heritage Foundation;Stiftung Preußischer Kultu
 commissionedBy;Prussian army;Preußische Armee
 commissionedBy;Prussian state;Preußischer Staat
 commissionedBy;Prussian state (Museum of Decorative Arts);Preußischer Staat (Kunstgewerbemuseum)
+commissionedBy;Reformed congregation;Reformierte Gemeinde
 commissionedBy;Reich Ministry of Aviation (Hermann Göring);Reichsluftfahrtministerium (Hermann Göring)
 commissionedBy;Reichstag of the German Empire;Reichstag des Deutschen Kaiserreichs
 commissionedBy;Royal Museums of Berlin;Königliche Museen zu Berlin
@@ -151,6 +169,7 @@ commissionedBy;Sony (1990s rebuilding);Sony (Neubebauung der 1990er-Jahre)
 commissionedBy;Sophia Charlotte;Sophie Charlotte
 commissionedBy;Soviet Army;Sowjetarmee
 commissionedBy;Soviet Military Administration;Sowjetische Militäradministration
+commissionedBy;Soviet Military Administration (theatre);Sowjetische Militäradministration (Theater)
 commissionedBy;Soviet NKVD;Sowjetisches NKWD
 commissionedBy;State of Berlin;Land Berlin
 commissionedBy;State of Berlin (bid for the 2000 Olympics);Land Berlin (Olympiabewerbung 2000)
@@ -174,10 +193,16 @@ architectNote;1960s rebuilding;Umgestaltung der 1960er-Jahre
 architectNote;Quadriga;Quadriga
 architectNote;Victoria;Viktoria
 architectNote;book-burning memorial, 1995;Denkmal zur Bücherverbrennung, 1995
+architectNote;campanile, 1857;Campanile, 1857
+architectNote;cascade;Kaskade
 architectNote;conversion;Umbau
+architectNote;court garden;Hofgarten
 architectNote;exhibition hall, 2003;Ausstellungshalle, 2003
+architectNote;extension, 1859;Erweiterung, 1859
+architectNote;extension, 1916;Erweiterung, 1916
 architectNote;glasshouses;Gewächshäuser
 architectNote;gmp;gmp
+architectNote;idea;Idee
 architectNote;landscape;Landschaft
 architectNote;layout;Anlage
 architectNote;memorial stone;Gedenkstein
@@ -186,6 +211,7 @@ architectNote;memorial, 1998;Denkmal, 1998
 architectNote;middle span, 1995;Mittelteil, 1995
 architectNote;museum, 1996;Museum, 1996
 architectNote;new church, 1963;Neubau, 1963
+architectNote;new nave, 1959;neues Kirchenschiff, 1959
 architectNote;palace;Schloss
 architectNote;palace of 1698–1713;Schloss von 1698–1713
 architectNote;park;Park
@@ -194,37 +220,63 @@ architectNote;plan;Plan
 architectNote;plan of the Friedrichstadt;Plan der Friedrichstadt
 architectNote;planning;Planung
 architectNote;rebuilding, 1955;Wiederaufbau, 1955
+architectNote;rebuilding, 1957;Wiederaufbau, 1957
 architectNote;rebuilding, 1999;Wiederaufbau, 1999
 architectNote;rebuilding, 2009;Wiederaufbau, 2009
+architectNote;redesign, 1840;Neugestaltung, 1840
 architectNote;renovation, 2004;Sanierung, 2004
 architectNote;renovation, 2021;Sanierung, 2021
 architectNote;sculptor;Bildhauer
 architectNote;setting;Platzgestaltung
 architectNote;spire, 1790;Turmhelm, 1790
 architectNote;tower;Turm
+architectNote;tower, 1897;Turm, 1897
 architectNote;towers, 1878;Türme, 1878
+architectNote;transept, 1896;Querhaus, 1896
+built;1436–1442, tower 1558;1436–1442, Turm 1558
+built;1459–1464, tower 1823–1824;1459–1464, Turm 1823–1824
+built;14th century, roof tower 1844–1846;14. Jahrhundert, Dachturm 1844–1846
+built;15th century, extended 1857–1859;15. Jahrhundert, erweitert 1857–1859
+built;15th century, tower 1713;15. Jahrhundert, Turm 1713
 built;1691–1693 (manor of 1664), rebuilt 1763–1764;1691–1693 (Herrenhaus von 1664), Wiederaufbau 1763–1764
 built;1695, rebuilt 1719 and 1785–1786;1695, Umbau 1719 und 1785–1786
+built;1695–1703, tower 1713–1714;1695–1703, Turm 1713–1714
 built;1695–1713, New Wing 1740–1746;1695–1713, Neuer Flügel 1740–1746
 built;1695–1730 (Zeughaus);1695–1730 (Zeughaus)
 built;1701–1705, tower 1780–1785;1701–1705, Turm 1780–1785
 built;1701–1708, tower 1780–1785, rebuilt 1983–1996;1701–1708, Turm 1780–1785, Wiederaufbau 1983–1996
+built;1712–1713, tower 1732–1734;1712–1713, Turm 1732–1734
+built;1712–1716, tower 1823–1826, rebuilt 1950–1956;1712–1716, Turm 1823–1826, Wiederaufbau 1950–1956
 built;1748–1766 (Prince Henry's Palace);1748–1766 (Prinz-Heinrich-Palais)
 built;1818–1821, rebuilt 1979–1984;1818–1821, Wiederaufbau 1979–1984
 built;1820–1824 (manor of 1558);1820–1824 (Herrenhaus von 1558)
 built;1824–1827 (manor of 1753);1824–1827 (Herrenhaus von 1753)
+built;1824–1831, rebuilt 1982–1987;1824–1831, Wiederaufbau 1982–1987
+built;1832–1834, restored 1990–2001;1832–1834, Wiederherstellung 1990–2001
+built;1832–1835, extended 1851–1857 and 1895–1896;1832–1835, erweitert 1851–1857 und 1895–1896
+built;1832–1835, rebuilt by 1957;1832–1835, Wiederaufbau bis 1957
 built;1843–1855, rebuilt 2003–2009;1843–1855, Wiederaufbau 2003–2009
+built;1844–1846, rebuilt 1956–1960;1844–1846, Wiederaufbau 1956–1960
+built;1846–1848, extended 1874–1875;1846–1848, erweitert 1874–1875
+built;1851–1856, partly rebuilt after 1945;1851–1856, nach 1945 teilweise wiederaufgebaut
 built;1856–1864, public since 1907;1856–1864, öffentlich seit 1907
 built;1864–1873, moved 1938–1939;1864–1873, versetzt 1938–1939
+built;1865–1869, rebuilt 1956–1963;1865–1869, Wiederaufbau 1956–1963
 built;1877, moved here 1902;1877, hierher versetzt 1902
 built;1884–1894, rebuilt 1995–1999;1884–1894, Wiederaufbau 1995–1999
 built;1887–1891, extended until 1910;1887–1891, erweitert bis 1910
+built;1888–1894, extended 1913–1916;1888–1894, erweitert 1913–1916
+built;1890–1893, new nave 1957–1959;1890–1893, neues Kirchenschiff 1957–1959
+built;1891–1892, extended 1905–1906;1891–1892, erweitert 1905–1906
 built;1891–1892, moved several times;1891–1892, mehrfach versetzt
 built;1891–1895, new church 1959–1963;1891–1895, Neubau 1959–1963
 built;1894–1896, middle span 1994–1995;1894–1896, Mittelteil 1994–1995
+built;1903–1905, Coptic since 1998;1903–1905, koptisch seit 1998
 built;1906–1907, rebuilt 1949;1906–1907, Wiederaufbau 1949
 built;1912, extended until the 1980s;1912, erweitert bis in die 1980er-Jahre
+built;1913–1920, middle part 1933–1936;1913–1920, Mittelteil 1933–1936
 built;1920, rebuilt 2008–2009 by Union fans;1920, Umbau 2008–2009 durch Union-Fans
+built;1924–1932, Pioneer Park (today FEZ) from 1950;1924–1932, Pionierpark (heute FEZ) ab 1950
 built;1934–1936, rebuilt 1960–1962;1934–1936, Wiederaufbau 1960–1962
 built;1934–1936, renovated 2000–2004;1934–1936, Sanierung 2000–2004
 built;1936–1941 (airport since 1923);1936–1941 (Flughafen seit 1923)
@@ -237,6 +289,8 @@ built;1987 (garden show), gardens of the world from 2000;1987 (Gartenschau), Gä
 built;1993–1999 (Libeskind building);1993–1999 (Libeskind-Bau)
 built;1994 (a replica of the mill of 1815);1994 (Nachbau der Mühle von 1815)
 built;2001 (founded 1980 in a tent near Potsdamer Platz);2001 (gegründet 1980 in einem Zelt nahe dem Potsdamer Platz)
+built;2005, on the site of VEB Elektrokohle (a Siemens works from 1872);2005, auf dem Gelände des VEB Elektrokohle (ab 1872 ein Siemens-Werk)
+built;2011–2014, on the old Anhalt and Potsdam freight yards;2011–2014, auf dem alten Anhalter und Potsdamer Güterbahnhof
 built;2014 (after Bar 25 and Kater Holzig);2014 (Nachfolger von Bar 25 und Kater Holzig)
 built;Johannisthal airfield from 1909, wind tunnels and test stands 1920s–1930s;Flugplatz Johannisthal ab 1909, Windkanäle und Prüfstände 1920er–1930er-Jahre
 built;Monbijou Palace from 1703, razed 1959, then a park;Schloss Monbijou ab 1703, abgerissen 1959, danach ein Park
@@ -247,8 +301,17 @@ built;airfield 1948 (built during the Airlift), terminal 1970–1974;Flugplatz 1
 built;an oak said to have sprouted in 1107;eine Eiche, die 1107 gekeimt sein soll
 built;around 2000;um 2000
 built;beer gardens from 1867, the Neue Welt from 1880;Biergärten ab 1867, die Neue Welt ab 1880
+built;bought by Berlin-Cölln with Stralau in 1358, new quarters on its shores since the 1990s;1358 mit Stralau von Berlin-Cölln gekauft, neue Wohnviertel an seinen Ufern seit den 1990er-Jahren
 built;c. 1230, hall church c. 1380–1470;um 1230, Hallenkirche um 1380–1470
+built;c. 1240;um 1240
+built;c. 1245–1255;um 1245–1255
+built;c. 1250, tower 1875–1876;um 1250, Turm 1875–1876
+built;c. 1260, nave late 15th century;um 1260, Langhaus Ende des 15. Jahrhunderts
 built;c. 1270–1290, rebuilt after the fire of 1380;um 1270–1290, nach dem Brand von 1380 wiederaufgebaut
+built;c. 1280;um 1280
+built;c. 1300, chancel c. 1490;um 1300, Chor um 1490
+built;c. 1310;um 1310
+built;c. 1400, rebuilt after the fire of 1639;um 1400, nach dem Brand von 1639 wiederaufgebaut
 built;c. 1706, rebuilt 1880–1883;um 1706, Umbau 1880–1883
 built;c. 1815, rebuilt from 1869;um 1815, Umbau ab 1869
 built;c. 1895 (ballroom since 1913);um 1895 (Ballhaus seit 1913)
@@ -258,13 +321,19 @@ built;club since 1978 (in a former cinema);Club seit 1978 (in einem ehemaligen K
 built;club since 1991, here since 2007 (a former power station);Club seit 1991, hier seit 2007 (in einem ehemaligen Kraftwerk)
 built;club since 1994;Club seit 1994
 built;club since 2004, in a former power station;Club seit 2004, in einem ehemaligen Kraftwerk
+built;court garden from 1679, botanic garden until 1910, park since 1911;Hofgarten ab 1679, Botanischer Garten bis 1910, Park seit 1911
 built;exhibition from 1987, building 2007–2010;Ausstellung ab 1987, Neubau 2007–2010
+built;first half of the 14th century, rebuilt after 1945;erste Hälfte des 14. Jahrhunderts, nach 1945 wiederaufgebaut
+built;fishing village, first recorded in 1358;Fischerdorf, erstmals 1358 urkundlich erwähnt
 built;flak tower 1941–1942 (park 1869–1876);Flakturm 1941–1942 (Park 1869–1876)
 built;founded 1975, in a converted warehouse since 2004;gegründet 1975, seit 2004 in einem umgebauten Lagerhaus
 built;founded 1982 in the former Anhalter freight yard;gegründet 1982 auf dem ehemaligen Anhalter Güterbahnhof
 built;founded 1996 in a former US Army cinema;gegründet 1996 in einem ehemaligen Kino der US-Armee
 built;from 1922 (bathing here since 1824);ab 1922 (Badebetrieb hier seit 1824)
 built;from 1936 (fortress engineers' school);ab 1936 (Festungspionierschule)
+built;from the 1970s, with the Fennpfuhl housing estate (1972–1984);ab den 1970er-Jahren, mit dem Neubaugebiet Fennpfuhl (1972–1984)
+built;hare enclosure from 1678, Jahn's gymnastics ground 1811, people's park 1936–1954;Hasengehege ab 1678, Jahns Turnplatz 1811, Volkspark 1936–1954
+built;hunting ground from 1527, pleasure park from 1742, redesigned 1833–1840;Jagdrevier ab 1527, Lustpark ab 1742, Neugestaltung 1833–1840
 built;in the 14th century (first church c. 1240);im 14. Jahrhundert (erste Kirche um 1240)
 built;laid out 1875 as Wörther Platz, renamed 1947;angelegt 1875 als Wörther Platz, umbenannt 1947
 built;laid out 1890, named 1893;angelegt 1890, benannt 1893
@@ -273,8 +342,13 @@ built;laid out c. 1750, named 1840;angelegt um 1750, benannt 1840
 built;laid out for the Federal Garden Show 1985;angelegt für die Bundesgartenschau 1985
 built;laid out from 1688;angelegt ab 1688
 built;laid out from 1741;angelegt ab 1741
+built;landscape park from 2004 (on the farmland of the Herzberge hospital);Landschaftspark ab 2004 (auf dem Ackerland des Krankenhauses Herzberge)
+built;last quarter of the 13th century, tower 1896–1897, rebuilt from 1950;letztes Viertel des 13. Jahrhunderts, Turm 1896–1897, Wiederaufbau ab 1950
+built;late 1980s to early 1990s, on the site of the Görlitzer Bahnhof;späte 1980er- bis frühe 1990er-Jahre, auf dem Gelände des Görlitzer Bahnhofs
 built;lido 1912;Strandbad 1912
 built;lido from 1907, buildings 1929–1930;Strandbad ab 1907, Gebäude 1929–1930
+built;manor park from 1798, public park from 1907;Gutspark ab 1798, öffentlicher Park ab 1907
+built;marshalling yard from 1889, nature park since 1999;Rangierbahnhof ab 1889, Naturpark seit 1999
 built;named 1805, rebuilt 1966–1971;benannt 1805, Wiederaufbau 1966–1971
 built;named 1831, rebuilt 1994–2000;benannt 1831, Wiederaufbau 1994–2000
 built;painted 1990 on the Wall's inner section;bemalt 1990 auf der Hinterlandmauer
@@ -283,7 +357,15 @@ built;parade ground from 1722, airfield 1923–2008, park since 2010;Exerzierpla
 built;park from 1913, lido 1929;Park ab 1913, Strandbad 1929
 built;prison 1868–1879, memorial 1952;Gefängnis 1868–1879, Gedenkstätte 1952
 built;rowing regattas since 1880, Olympic venue 1936;Ruderregatten seit 1880, olympische Wettkampfstätte 1936
+built;rubble piled 1948–1950, park 1955;Trümmerschutt aufgeschüttet 1948–1950, Park 1955
 built;rubble piled 1950–1972, listening station from 1963;Trümmerschutt aufgeschüttet 1950–1972, Abhörstation ab 1963
+built;rubble tip (Oderbruchkippe) from 1945, park 1969;Trümmerkippe (Oderbruchkippe) ab 1945, Park 1969
+built;school 1910–1911, theatre since 1950;Schule 1910–1911, Theater seit 1950
+built;second half of the 13th century, extended 1909;zweite Hälfte des 13. Jahrhunderts, erweitert 1909
+built;second half of the 13th century, tower completed 1594;zweite Hälfte des 13. Jahrhunderts, Turm vollendet 1594
+built;second half of the 13th century, vaulted c. 1500;zweite Hälfte des 13. Jahrhunderts, eingewölbt um 1500
+built;second quarter of the 13th century, tower top 1737;zweites Viertel des 13. Jahrhunderts, Turmaufsatz 1737
+built;second third of the 13th century, rebuilt 1954–1956;zweites Drittel des 13. Jahrhunderts, Wiederaufbau 1954–1956
 built;telescope 1896, observatory building 1909;Fernrohr 1896, Sternwartengebäude 1909
 built;the Wall 1961, memorial 1998–2014;die Mauer 1961, Gedenkstätte 1998–2014
 built;zoo laid out 1841–1844, Elephant Gate 1899 (rebuilt 1984);Zoo angelegt 1841–1844, Elefantentor 1899 (Wiederaufbau 1984)
@@ -291,6 +373,8 @@ opened;1810 (university);1810 (Universität)
 opened;1893 (museum since 1987);1893 (Museum seit 1987)
 opened;1899 (Berlin parliament since 1993);1899 (Berliner Landesparlament seit 1993)
 opened;1904 (Bundesrat since 2000);1904 (Bundesrat seit 2000)
+opened;1950 (theatre);1950 (Theater)
+opened;1954 (people's park);1954 (Volkspark)
 opened;1960 (museum);1960 (Museum)
 opened;1974 (closed 2020);1974 (geschlossen 2020)
 opened;1990 (museum);1990 (Museum)
